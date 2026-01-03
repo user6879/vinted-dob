@@ -1,0 +1,3209 @@
+{
+  "extName": {
+    "message": "Vinted Bot - Automatisiere Deine Vinted Garderobe"
+  },
+  "extDescription": {
+    "message": "Vinted: Automatisiere das Wiedereinstellen, Nachrichten und Angebote, um Deine Verkäufe zu steigern 📈"
+  },
+  "tracking_heads_up": {
+    "message": "Achtung!"
+  },
+  "task_error_not_vinted_connected": {
+    "message": "Es scheint, als seien Sie nicht mit Vinted verbunden. Melden Sie sich an und kommen Sie hierher zurück."
+  },
+  "task_error_login": {
+    "message": "Anmelden"
+  },
+  "task_error_not_vinted_connected_refresh": {
+    "message": "Ich bin verbunden, versuchen Sie die Seite zu aktualisieren"
+  },
+  "action_price_round_none": {
+    "message": "Keine Rundung"
+  },
+  "action_price_round_to_10_cents": {
+    "message": "Auf 10 Cent runden"
+  },
+  "action_price_round_to_unit": {
+    "message": "Auf Einheit runden"
+  },
+  "tracking_state_idle": {
+    "message": "Inaktiv"
+  },
+  "tracking_state_running": {
+    "message": "Läuft"
+  },
+  "tracking_state_paused": {
+    "message": "Pausiert"
+  },
+  "tracking_state_stopped": {
+    "message": "Gestoppt"
+  },
+  "tracking_do_not_quit": {
+    "message": "Verlassen Sie nicht den Tab, während der Status läuft."
+  },
+  "tracking_btn_start": {
+    "message": "Starten"
+  },
+  "tracking_btn_settings": {
+    "message": "Einstellungen"
+  },
+  "tracking_btn_resume": {
+    "message": "Fortsetzen"
+  },
+  "tracking_btn_restart": {
+    "message": "Neustarten"
+  },
+  "tracking_btn_pause": {
+    "message": "Pausieren"
+  },
+  "tracking_will_pause_message": {
+    "message": "Es wird am Ende des aktuellen Ereignisses pausieren..."
+  },
+  "tracking_card_title_mode": {
+    "message": "Modus"
+  },
+  "tracking_card_title_last_event": {
+    "message": "Letztes Ereignis"
+  },
+  "automations_title": {
+    "message": "Automatisierungen"
+  },
+  "dashboard": {
+    "message": "Dashboard"
+  },
+  "automations": {
+    "message": "Automatisierungen"
+  },
+  "settings": {
+    "message": "Einstellungen"
+  },
+  "item_likes_settings": {
+    "message": "Artikel-Likes Einstellungen"
+  },
+  "item_likes": {
+    "message": "Artikel-Likes"
+  },
+  "smart_offers_settings": {
+    "message": "Intelligente Angebote Einstellungen"
+  },
+  "smart_offers": {
+    "message": "Intelligente Angebote"
+  },
+  "automation_time_range_new_only": {
+    "message": "Nur neue Benachrichtigungen behandeln"
+  },
+  "automation_time_range_2_hours": {
+    "message": "Letzte 2 Stunden behandeln"
+  },
+  "automation_time_range_6_hours": {
+    "message": "Letzte 6 Stunden behandeln"
+  },
+  "automation_time_range_12_hours": {
+    "message": "Letzte 12 Stunden behandeln"
+  },
+  "automation_time_range_1_day": {
+    "message": "Letzten Tag behandeln"
+  },
+  "automation_time_range_2_days": {
+    "message": "Letzte 2 Tage behandeln"
+  },
+  "automation_time_range_3_days": {
+    "message": "Letzte 3 Tage behandeln"
+  },
+  "automation_time_range_4_days": {
+    "message": "Letzte 4 Tage behandeln"
+  },
+  "automation_time_range_5_days": {
+    "message": "Letzte 5 Tage behandeln"
+  },
+  "automation_time_range_6_days": {
+    "message": "Letzte 6 Tage behandeln"
+  },
+  "automation_time_range_7_days": {
+    "message": "Letzte 7 Tage behandeln"
+  },
+  "automation_item_likes_title": {
+    "message": "Artikel-Likes"
+  },
+  "automation_item_likes_description": {
+    "message": "Automatisch auf Benutzer antworten, die deine Artikel liken"
+  },
+  "automation_fetching": {
+    "message": "Benachrichtigungen abrufen..."
+  },
+  "automation_processed": {
+    "message": "Benachrichtigung verarbeitet"
+  },
+  "automation_message_sent": {
+    "message": "Nachricht gesendet"
+  },
+  "automation_offer_sent": {
+    "message": "Angebot gesendet"
+  },
+  "automation_offer_failed": {
+    "message": "Angebot fehlgeschlagen"
+  },
+  "automation_waiting": {
+    "message": "Warten..."
+  },
+  "automation_captcha": {
+    "message": "Captcha erkannt"
+  },
+  "automation_messages": {
+    "message": "Nachrichten"
+  },
+  "automation_discounts": {
+    "message": "Rabatte"
+  },
+  "automation_time_range_label": {
+    "message": "Zeitbereich für Unterhaltungen"
+  },
+  "automation_time_range_placeholder": {
+    "message": "Zeitbereich auswählen"
+  },
+  "automation_start": {
+    "message": "Starten"
+  },
+  "automation_pause": {
+    "message": "Pausieren"
+  },
+  "automation_resume": {
+    "message": "Fortsetzen"
+  },
+  "automation_stop": {
+    "message": "Stoppen"
+  },
+  "started": {
+    "message": "Gestartet"
+  },
+  "fetch_backlog": {
+    "message": "Rückstand abrufen"
+  },
+  "fetch_live": {
+    "message": "Live abrufen"
+  },
+  "notification_skipped": {
+    "message": "Benachrichtigung übersprungen"
+  },
+  "message_sent": {
+    "message": "Nachricht gesendet"
+  },
+  "offer_sent": {
+    "message": "Angebot gesendet"
+  },
+  "offer_failed": {
+    "message": "Angebot fehlgeschlagen"
+  },
+  "delay": {
+    "message": "Verzögerung"
+  },
+  "captcha_required": {
+    "message": "Captcha erforderlich"
+  },
+  "upgrade_required": {
+    "message": "Upgrade erforderlich"
+  },
+  "event_type": {
+    "message": "Ereignistyp"
+  },
+  "reset": {
+    "message": "Zurücksetzen"
+  },
+  "events_count": {
+    "message": "{COUNT} Ereignisse"
+  },
+  "open_conversation": {
+    "message": "Unterhaltung öffnen"
+  },
+  "conversation": {
+    "message": "Unterhaltung"
+  },
+  "item": {
+    "message": "Artikel"
+  },
+  "no_notifier": {
+    "message": "Kein Benachrichtiger"
+  },
+  "message_limit_per_user_reached": {
+    "message": "Nachrichtenlimit pro Benutzer erreicht"
+  },
+  "message_limit_per_item_reached": {
+    "message": "Nachrichtenlimit pro Artikel erreicht"
+  },
+  "messages_disabled_for_item": {
+    "message": "Nachrichten für diesen Artikel deaktiviert"
+  },
+  "no_rating": {
+    "message": "Keine Bewertung"
+  },
+  "low_rating": {
+    "message": "Bewertung zu niedrig"
+  },
+  "user_blocked_you": {
+    "message": "Benutzer hat dich blockiert"
+  },
+  "conversation_exists": {
+    "message": "Unterhaltung existiert bereits"
+  },
+  "user_is_blocked": {
+    "message": "Benutzer ist blockiert"
+  },
+  "automation_started": {
+    "message": "Automatisierung gestartet"
+  },
+  "delay_seconds": {
+    "message": "{SECONDS}s"
+  },
+  "found_filtered": {
+    "message": "Gefunden: {FOUND}, Gefiltert: {FILTERED}"
+  },
+  "plan_limit_exceeded": {
+    "message": "Plan-Limit überschritten - Jetzt upgraden"
+  },
+  "time": {
+    "message": "Zeit"
+  },
+  "details": {
+    "message": "Details"
+  },
+  "no_item_likes_events_found": {
+    "message": "Keine Artikel-Likes-Ereignisse gefunden."
+  },
+  "loading_settings": {
+    "message": "Lade Einstellungen..."
+  },
+  "item_likes_automation_title": {
+    "message": "Artikel-Likes Automatisierung"
+  },
+  "item_likes_automation_description": {
+    "message": "Konfiguriere automatische Antworten wenn Benutzer deine Artikel liken"
+  },
+  "how_it_works": {
+    "message": "Wie funktioniert es?"
+  },
+  "messages_sent_in_order": {
+    "message": "Nachrichten werden in der Reihenfolge an jeden Benutzer-Like gesendet."
+  },
+  "user_bob_example_1": {
+    "message": "Benutzer Bob liked Artikel A → erhält Nachricht 1."
+  },
+  "user_bob_example_2": {
+    "message": "Benutzer Bob liked Artikel B → erhält Nachricht 2."
+  },
+  "rotation_stops_explanation": {
+    "message": "Wenn nur 2 Nachrichten konfiguriert sind, stoppt die Rotation bei Nachricht 2."
+  },
+  "no_more_messages_explanation": {
+    "message": "Keine weiteren Nachrichten werden an denselben Benutzer für die konfigurierten Tage gesendet."
+  },
+  "add_message": {
+    "message": "Nachricht hinzufügen"
+  },
+  "max_messages": {
+    "message": "(Max {COUNT})"
+  },
+  "message_count": {
+    "message": "({CURRENT}/{MAX})"
+  },
+  "rules": {
+    "message": "Regeln"
+  },
+  "item_settings": {
+    "message": "Artikel-Einstellungen"
+  },
+  "limit_messages_per_item": {
+    "message": "Nachrichten pro Artikel begrenzen auf"
+  },
+  "messages": {
+    "message": "Nachrichten"
+  },
+  "user_settings": {
+    "message": "Benutzer-Einstellungen"
+  },
+  "days_before_sending_again": {
+    "message": "Tage bevor automatische Nachrichten an denselben Benutzer erneut gesendet werden"
+  },
+  "days_before_sending_description": {
+    "message": "Nach dem Senden automatischer Nachrichten an einen Benutzer, warte so viele Tage bevor eine weitere Nachricht an denselben Benutzer gesendet wird"
+  },
+  "skip_users_low_rating": {
+    "message": "Benutzer mit Bewertung unter"
+  },
+  "skip_users_without_ratings": {
+    "message": "Benutzer ohne Bewertungen überspringen"
+  },
+  "ignored_users": {
+    "message": "Ignorierte Benutzer"
+  },
+  "ignored_users_description": {
+    "message": "Geben Sie Benutzernamen ein, die keine automatischen Nachrichten erhalten sollen."
+  },
+  "username_to_ignore_placeholder": {
+    "message": "Benutzername zu ignorieren ..."
+  },
+  "add_user": {
+    "message": "Benutzer hinzufügen"
+  },
+  "save_settings": {
+    "message": "Einstellungen speichern"
+  },
+  "first": {
+    "message": "ersten"
+  },
+  "second": {
+    "message": "zweiten"
+  },
+  "nth_item": {
+    "message": "{INDEX}ten"
+  },
+  "item_liked_by_user": {
+    "message": "Artikel der von einem Benutzer geliked wurde"
+  },
+  "message": {
+    "message": "Nachricht"
+  },
+  "message_placeholder": {
+    "message": "Hallo @username! Ich sah, dass du mein Artikel geliked hast und wollte dir sofort einen besonderen Rabatt anbieten! 💸 Wenn du interessiert bist, schnappe es dir bevor es weg ist! Habe einen fantastischen Tag! 🌟"
+  },
+  "message_description": {
+    "message": "Die Nachricht, die an Benutzer gesendet wird. @username wird durch den Benutzernamen des Benutzers ersetzt."
+  },
+  "discount_options": {
+    "message": "Rabatt-Optionen"
+  },
+  "no_discount": {
+    "message": "Kein Rabatt"
+  },
+  "simple_discount": {
+    "message": "Einfacher Rabatt"
+  },
+  "tiered_discount": {
+    "message": "Gestufter Rabatt"
+  },
+  "discount_options_description": {
+    "message": "Wählen Sie, wie Rabatte für diese Nachricht behandelt werden sollen"
+  },
+  "discount_amount": {
+    "message": "Rabattbetrag"
+  },
+  "discount_tiers": {
+    "message": "Rabattstufen"
+  },
+  "add_tier": {
+    "message": "Stufe hinzufügen"
+  },
+  "min_amount_euro": {
+    "message": "Mindestbetrag (€)"
+  },
+  "max_amount_euro": {
+    "message": "Höchstbetrag (€)"
+  },
+  "discount": {
+    "message": "Rabatt"
+  },
+  "file_type_error": {
+    "message": "Nur PNG-, JPEG- und WebP-Bilder sind erlaubt."
+  },
+  "upload_failed": {
+    "message": "Upload fehlgeschlagen"
+  },
+  "failed_to_upload_file": {
+    "message": "Fehler beim Hochladen von {FILENAME}"
+  },
+  "photos_optional": {
+    "message": "Fotos (optional)"
+  },
+  "existing_photo_alt": {
+    "message": "Vorhandenes Foto {INDEX}"
+  },
+  "new_photo_alt": {
+    "message": "Neues Foto {INDEX}"
+  },
+  "add_photo": {
+    "message": "Foto hinzufügen"
+  },
+  "photo_upload_info": {
+    "message": "Maximal {MAXPHOTOS} Fotos pro Nachricht. Nur PNG-, JPEG- und WebP-Dateien unter 2 MiB sind erlaubt."
+  },
+  "automation_time_range_new_messages_only": {
+    "message": "Nur neue Nachrichten behandeln"
+  },
+  "automation_smart_offers_title": {
+    "message": "Intelligente Angebote"
+  },
+  "automation_smart_offers_description": {
+    "message": "Automatisch auf Posteingangs-Nachrichten mit intelligenten Angeboten antworten"
+  },
+  "automation_fetching_conversations": {
+    "message": "Unterhaltungen abrufen..."
+  },
+  "automation_monitoring": {
+    "message": "Überwache neue Unterhaltungen..."
+  },
+  "automation_conversation_processed": {
+    "message": "Unterhaltung verarbeitet"
+  },
+  "automation_max_acceptations_reached": {
+    "message": "Maximale Annahmen für Unterhaltung erreicht"
+  },
+  "automation_max_counter_offers_reached": {
+    "message": "Maximale Gegenangebote für Unterhaltung erreicht"
+  },
+  "automation_offers_accepted": {
+    "message": "Angenommen"
+  },
+  "automation_counter_offers": {
+    "message": "Gegenangebote"
+  },
+  "automation_messages_sent": {
+    "message": "Nachrichten"
+  },
+  "conversation_checked": {
+    "message": "Unterhaltung geprüft"
+  },
+  "conversation_skipped": {
+    "message": "Unterhaltung übersprungen"
+  },
+  "offer_accepted": {
+    "message": "Angebot angenommen"
+  },
+  "counter_offer_sent": {
+    "message": "Gegenangebot gesendet"
+  },
+  "user_rating_too_low": {
+    "message": "Benutzerbewertung zu niedrig"
+  },
+  "user_no_rating": {
+    "message": "Benutzer hat keine Bewertung"
+  },
+  "user_is_hated": {
+    "message": "Benutzer ist blockiert"
+  },
+  "user_is_moderator": {
+    "message": "Benutzer ist Moderator"
+  },
+  "user_in_ignored_list": {
+    "message": "Benutzer in Ignore-Liste"
+  },
+  "no_pending_offer": {
+    "message": "Kein wartendes Angebot"
+  },
+  "condition_not_met": {
+    "message": "Bedingungen nicht erfüllt"
+  },
+  "no_smart_offers_events_found": {
+    "message": "Keine intelligenten Angebots-Ereignisse gefunden."
+  },
+  "offer_accepted_automation": {
+    "message": "Angebot-angenommen Automatisierung"
+  },
+  "enable_automatic_accept_message": {
+    "message": "Automatische Nachricht senden wenn ein Angebot angenommen wird."
+  },
+  "accept_message": {
+    "message": "Annahme-Nachricht"
+  },
+  "accept_message_placeholder": {
+    "message": "Hallo @username. Ich habe dein Angebot angenommen! Bitte fahre mit der Zahlung fort, damit ich deinen Artikel so schnell wie möglich versenden kann."
+  },
+  "counter_offer_automation": {
+    "message": "Gegenangebot-Automatisierung"
+  },
+  "enable_counter_offer_message": {
+    "message": "Automatische Nachricht senden wenn ein Gegenangebot gemacht wird"
+  },
+  "counter_offer_message": {
+    "message": "Gegenangebot-Nachricht"
+  },
+  "counter_offer_message_placeholder": {
+    "message": "Hallo @username! Danke für dein Angebot. Ich habe ein Gegenangebot gemacht - lass mich wissen was du denkst!"
+  },
+  "counter_offer_message_description": {
+    "message": "Diese Nachricht wird automatisch gesendet wenn du ein Gegenangebot machst. @username wird durch den Benutzernamen des Benutzers ersetzt."
+  },
+  "automation_no_settings_title": {
+    "message": "Konfiguration erforderlich"
+  },
+  "automation_no_settings_item_likes_description": {
+    "message": "Bitte konfiguriere deine Artikel-Likes Automatisierungs-Einstellungen bevor du startest."
+  },
+  "automation_no_settings_smart_offers_description": {
+    "message": "Bitte konfiguriere deine intelligenten Angebote Automatisierungs-Einstellungen bevor du startest."
+  },
+  "task_error_not_dotb_connected": {
+    "message": "Es scheint, als seien Sie nicht mit Dotb verbunden. Melden Sie sich an und kommen Sie hierher zurück."
+  },
+  "smart_offers_title": {
+    "message": "Intelligente Angebote"
+  },
+  "smart_offers_description": {
+    "message": "Konfiguriere automatische Nachrichten für Angebot-Annahme und Gegenangebote"
+  },
+  "operation_cancelled": {
+    "message": "Vorgang abgebrochen"
+  },
+  "operation_was_cancelled_by_user": {
+    "message": "Der Vorgang wurde vom Benutzer abgebrochen"
+  },
+  "error": {
+    "message": "Fehler"
+  },
+  "please_enter_valid_user_id": {
+    "message": "Bitte geben Sie eine gültige Benutzer-ID ein"
+  },
+  "no_users_found": {
+    "message": "Keine Benutzer gefunden"
+  },
+  "already_following_all": {
+    "message": "Folgt bereits allen"
+  },
+  "operation_completed": {
+    "message": "Vorgang abgeschlossen"
+  },
+  "users_processed": {
+    "message": "{COUNT} Benutzer verarbeitet"
+  },
+  "something_went_wrong": {
+    "message": "Oh nein! Etwas ist schief gelaufen."
+  },
+  "operation_error_occurred": {
+    "message": "Ein Fehler ist während des Vorgangs aufgetreten"
+  },
+  "not_following_anyone": {
+    "message": "Du folgst niemandem"
+  },
+  "unfollowed_all_users": {
+    "message": "Allen Benutzern, denen du gefolgt bist, entfolgt"
+  },
+  "no_followers_to_follow_back": {
+    "message": "Du hast keine Follower denen du zurückfolgen kannst"
+  },
+  "all_followers_already_followed": {
+    "message": "Alle deine Follower werden bereits zurückverfolgt"
+  },
+  "followed_back_all_followers": {
+    "message": "Allen Followern zurückgefolgt"
+  },
+  "user_no_followers_or_invalid_id": {
+    "message": "Benutzer hat keine Follower oder ungültige Benutzer-ID"
+  },
+  "already_following_all_user_followers": {
+    "message": "Du folgst bereits allen Followern dieses Benutzers"
+  },
+  "followed_all_user_followers": {
+    "message": "Allen Followern des angegebenen Benutzers gefolgt"
+  },
+  "user_no_following_or_invalid_id": {
+    "message": "Benutzer folgt niemandem oder ungültige Benutzer-ID"
+  },
+  "already_following_all_user_following": {
+    "message": "Du folgst bereits allen Benutzern denen dieser Benutzer folgt"
+  },
+  "followed_all_user_following": {
+    "message": "Allen Benutzern gefolgt denen der angegebene Benutzer folgt"
+  },
+  "unfollowing_all_users": {
+    "message": "Entfolge allen Benutzern..."
+  },
+  "following_back_followers": {
+    "message": "Folge Followern zurück..."
+  },
+  "following_user_followers": {
+    "message": "Folge Benutzer-Followern..."
+  },
+  "following_user_following": {
+    "message": "Folge Benutzer-Following..."
+  },
+  "cancel": {
+    "message": "Abbrechen"
+  },
+  "unfollow_all_following": {
+    "message": "Allen meinen Gefolgten entfolgen"
+  },
+  "follow_back_all_followers": {
+    "message": "Allen meinen Followern zurückfolgen"
+  },
+  "user_id_follow_followers": {
+    "message": "Benutzer-ID um ihren Followern zu folgen:"
+  },
+  "auto_fill_tip": {
+    "message": "Tipp: Navigiere zu einem Benutzerprofil (/member/12345) um die Benutzer-ID automatisch auszufüllen"
+  },
+  "enter_user_id": {
+    "message": "Benutzer-ID eingeben"
+  },
+  "follow_all_followers_user": {
+    "message": "Allen Followern dieses Benutzers folgen"
+  },
+  "follow_all_following_user": {
+    "message": "Allen Benutzern folgen denen dieser Benutzer folgt"
+  },
+  "captcha_dialog_title": {
+    "message": "Captcha erkannt"
+  },
+  "captcha_information_1": {
+    "message": "Ein CAPTCHA wurde erkannt. Um fortzufahren müssen Sie es möglicherweise manuell lösen. Je nach der Aktion die Sie ausführten, kann der Auslöser unterschiedlich sein."
+  },
+  "captcha_information_2": {
+    "message": "AutoMessage verwenden? Senden Sie manuell eine Nachricht an einen beliebigen Benutzer um das CAPTCHA auszulösen."
+  },
+  "captcha_information_3": {
+    "message": "Bulk Edit verwenden? Bearbeiten Sie manuell einen Artikel um das CAPTCHA auszulösen."
+  },
+  "captcha_information_4": {
+    "message": "Einen Artikel wiedereinstellen? Stellen Sie manuell einen Artikel ein um das CAPTCHA auszulösen."
+  },
+  "more_information": {
+    "message": "Weitere Informationen"
+  },
+  "columns_price": {
+    "message": "Preis"
+  },
+  "sort_price": {
+    "message": "Nach Preis sortieren"
+  },
+  "sort_asc": {
+    "message": "Niedrigster zu Höchster"
+  },
+  "sort_desc": {
+    "message": "Höchster zu Niedrigster"
+  },
+  "select_all": {
+    "message": "Alle auswählen"
+  },
+  "select_row": {
+    "message": "Zeile auswählen"
+  },
+  "columns_updated_at": {
+    "message": "Aktualisiert am"
+  },
+  "sort_updated_at": {
+    "message": "Nach Letztem Gespeichert Am sortieren"
+  },
+  "sort_date_asc": {
+    "message": "Älteste zu Neueste"
+  },
+  "sort_date_desc": {
+    "message": "Neueste zu Älteste"
+  },
+  "data_table_faceted_filter_clear_filters": {
+    "message": "Filter löschen"
+  },
+  "data_table_pagination_selected_rows": {
+    "message": "{SELECTED} von {TOTAL} Zeile(n) ausgewählt."
+  },
+  "data_table_pagination_rows_per_page": {
+    "message": "Zeilen pro Seite"
+  },
+  "data_table_pagination_current_page_of_total_pages": {
+    "message": "Seite {INDEX} von {COUNT}"
+  },
+  "data_table_columns_options": {
+    "message": "Spalten"
+  },
+  "data_table_toggle_columns": {
+    "message": "Spalten umschalten"
+  },
+  "data_table_reset_columns": {
+    "message": "Auf Standard zurücksetzen"
+  },
+  "action_dialog_title_delete": {
+    "message": "Sind Sie absolut sicher?"
+  },
+  "action_dialog_description_delete_backup": {
+    "message": "Diese Aktion kann nicht rückgängig gemacht werden. Dies wird diese Anzeige dauerhaft aus Ihrem Dotb-Backup löschen."
+  },
+  "action_cancel": {
+    "message": "Abbrechen"
+  },
+  "action_delete": {
+    "message": "Löschen"
+  },
+  "action_dialog_description_delete": {
+    "message": "Diese Aktion kann nicht rückgängig gemacht werden. Dies wird diese Anzeige dauerhaft löschen."
+  },
+  "2fa_error_description": {
+    "message": "Ihr Konto muss die 2FA-Verifikation durchführen. Erstellen Sie einen Entwurf-Artikel um dies zu tun."
+  },
+  "2fa_error_open_form": {
+    "message": "Formular öffnen"
+  },
+  "error_article_repost_outdated": {
+    "message": "Es sieht so aus, als wäre der gespeicherte Artikel veraltet. Bitte stellen Sie den Artikel \"{TITLE}\" zuerst als Entwurf wieder ein, dann aktualisieren Sie die erforderlichen Felder bevor Sie ihn mit dem Dotb-Speichern-Button speichern. Zusätzlich werden Sie wahrscheinlich die Kategorie manuell zurücksetzen müssen, da Vinted sie aktualisiert hat."
+  },
+  "error_outdated_article_open_video": {
+    "message": "Video öffnen"
+  },
+  "action_repost_item_title": {
+    "message": "Wiedereinstellen"
+  },
+  "action_repost_fetching_data": {
+    "message": "Daten abrufen..."
+  },
+  "action_repost_reposting_wip": {
+    "message": "Wiedereinstellung in Bearbeitung..."
+  },
+  "action_repost_item_1_modifications_button": {
+    "message": "Editor öffnen"
+  },
+  "action_repost_item_publish_as_draft": {
+    "message": "Als Entwurf veröffentlichen"
+  },
+  "action_repost_item_delete_after_publish": {
+    "message": "Nach Veröffentlichung löschen"
+  },
+  "add_text_at": {
+    "message": "Text hinzufügen bei"
+  },
+  "beginning": {
+    "message": "Anfang"
+  },
+  "end": {
+    "message": "Ende"
+  },
+  "action_repost_item_submit": {
+    "message": "Wiedereinstellen"
+  },
+  "columns_accept_offers_enabled": {
+    "message": "Angebote annehmen"
+  },
+  "sort_has_accept_offers_enabled": {
+    "message": "Nach Angebote annehmen sortieren"
+  },
+  "sort_boolean_asc": {
+    "message": "Aktiviert zuerst"
+  },
+  "sort_boolean_desc": {
+    "message": "Deaktiviert zuerst"
+  },
+  "not_saved": {
+    "message": "Nicht gespeichert"
+  },
+  "action_delete_backup": {
+    "message": "Backup löschen"
+  },
+  "action_unhide": {
+    "message": "Anzeigen"
+  },
+  "action_hide": {
+    "message": "Verstecken"
+  },
+  "action_edit": {
+    "message": "Bearbeiten"
+  },
+  "action_publish": {
+    "message": "Veröffentlichen"
+  },
+  "action_repost": {
+    "message": "Wiedereinstellen"
+  },
+  "action_refresh": {
+    "message": "Aktualisieren"
+  },
+  "action_save": {
+    "message": "Speichern"
+  },
+  "columns_brand": {
+    "message": "Marke"
+  },
+  "columns_counter_offer_price": {
+    "message": "Gegenangebot"
+  },
+  "sort_counter_offer_price": {
+    "message": "Nach Gegenangebot sortieren"
+  },
+  "sort_number_asc": {
+    "message": "Niedrigste zuerst"
+  },
+  "sort_number_desc": {
+    "message": "Höchste zuerst"
+  },
+  "counter_offer_placeholder": {
+    "message": "Gegenangebot"
+  },
+  "failed_to_update_counter_offer": {
+    "message": "Fehler beim Aktualisieren des Gegenangebot-Preises"
+  },
+  "columns_custom_status": {
+    "message": "Benutzerdefinierter Status"
+  },
+  "columns_favourites": {
+    "message": "Favoriten"
+  },
+  "sort_favourites": {
+    "message": "Nach Favoriten sortieren"
+  },
+  "columns_first_photo_created_at": {
+    "message": "Erstellt am"
+  },
+  "sort_first_photo_created_at": {
+    "message": "Nach Erstellt am sortieren"
+  },
+  "sort_id": {
+    "message": "Nach ID sortieren"
+  },
+  "columns_impressions": {
+    "message": "Impressionen"
+  },
+  "sort_impressions": {
+    "message": "Nach Impressionen sortieren"
+  },
+  "columns_last_reposted_at": {
+    "message": "Zuletzt wiedereingestellt am"
+  },
+  "sort_last_reposted_at": {
+    "message": "Nach Zuletzt wiedereingestellt am sortieren"
+  },
+  "columns_last_saved_at": {
+    "message": "Zuletzt gespeichert am"
+  },
+  "columns_location": {
+    "message": "Standort"
+  },
+  "sort_location": {
+    "message": "Nach Standort sortieren"
+  },
+  "sort_text_asc": {
+    "message": "A bis Z"
+  },
+  "sort_text_desc": {
+    "message": "Z bis A"
+  },
+  "failed_to_update_location": {
+    "message": "Fehler beim Aktualisieren des Standorts"
+  },
+  "location_placeholder": {
+    "message": "Standort eingeben"
+  },
+  "columns_login": {
+    "message": "Anmeldung"
+  },
+  "sort_login": {
+    "message": "Nach Anmeldung sortieren"
+  },
+  "sort_alphabetic_asc": {
+    "message": "A-Z"
+  },
+  "sort_alphabetic_desc": {
+    "message": "Z-A"
+  },
+  "columns_messages_enabled": {
+    "message": "Nachrichten aktiviert"
+  },
+  "sort_has_messages_enabled": {
+    "message": "Nach Nachrichten aktiviert sortieren"
+  },
+  "columns_messages": {
+    "message": "Nachrichten"
+  },
+  "sort_messages": {
+    "message": "Nach Nachrichten sortieren"
+  },
+  "columns_minimum_offer_amount": {
+    "message": "Min Angebot"
+  },
+  "sort_minimum_offer_amount": {
+    "message": "Nach Min Angebot sortieren"
+  },
+  "minimum_offer_placeholder": {
+    "message": "Min Angebot"
+  },
+  "failed_to_update_minimum_offer": {
+    "message": "Fehler beim Aktualisieren des Mindestangebots"
+  },
+  "columns_purchase_price": {
+    "message": "Einkaufspreis"
+  },
+  "sort_purchase_price": {
+    "message": "Nach Einkaufspreis sortieren"
+  },
+  "purchase_price_placeholder": {
+    "message": "Einkaufspreis"
+  },
+  "failed_to_update_purchase_price": {
+    "message": "Fehler beim Aktualisieren des Einkaufspreises"
+  },
+  "columns_reposts_count": {
+    "message": "Wiedereinstellungen"
+  },
+  "sort_reposts_count": {
+    "message": "Nach Wiedereinstellungen sortieren"
+  },
+  "columns_restock_enabled": {
+    "message": "Nachbestellung"
+  },
+  "sort_has_restock_enabled": {
+    "message": "Nach Nachbestellung sortieren"
+  },
+  "columns_restock_quantity": {
+    "message": "Nachbestellungsanzahl"
+  },
+  "sort_restock_quantity": {
+    "message": "Nach Nachbestellungsanzahl sortieren"
+  },
+  "unlimited": {
+    "message": "Unbegrenzt"
+  },
+  "columns_saved_at": {
+    "message": "Gespeichert am"
+  },
+  "sort_saved_at": {
+    "message": "Nach Gespeichert am sortieren"
+  },
+  "columns_size": {
+    "message": "Größe"
+  },
+  "columns_sku": {
+    "message": "SKU"
+  },
+  "sort_sku": {
+    "message": "Nach SKU sortieren"
+  },
+  "sku_already_exists": {
+    "message": "Diese SKU existiert bereits für Ihr Konto"
+  },
+  "failed_to_update_sku": {
+    "message": "Fehler beim Aktualisieren der SKU"
+  },
+  "sku_placeholder": {
+    "message": "SKU eingeben"
+  },
+  "columns_status": {
+    "message": "Status"
+  },
+  "columns_title": {
+    "message": "Titel"
+  },
+  "sort_title": {
+    "message": "Nach Titel sortieren"
+  },
+  "no_title": {
+    "message": "Kein Titel"
+  },
+  "columns_views": {
+    "message": "Aufrufe"
+  },
+  "sort_views": {
+    "message": "Nach Aufrufe sortieren"
+  },
+  "sort_views_asc": {
+    "message": "Niedrigste zu Höchste"
+  },
+  "sort_views_desc": {
+    "message": "Höchste zu Niedrigste"
+  },
+  "search_titles": {
+    "message": "Titel suchen..."
+  },
+  "search_logins": {
+    "message": "Anmeldungen suchen..."
+  },
+  "search_skus": {
+    "message": "SKUs suchen..."
+  },
+  "search_locations": {
+    "message": "Standorte suchen..."
+  },
+  "bulk_edit_title_delete": {
+    "message": "Sind Sie absolut sicher?"
+  },
+  "bulk_edit_description_delete_backup": {
+    "message": "Diese Aktion kann nicht rückgängig gemacht werden. Dies wird diese Anzeigen dauerhaft aus Ihrem Dotb-Backup löschen."
+  },
+  "bulk_edit_description_deleting": {
+    "message": "Lösche..."
+  },
+  "bulk_edit_description_delete": {
+    "message": "Diese Aktion kann nicht rückgängig gemacht werden. Dies wird diese Anzeigen dauerhaft löschen."
+  },
+  "duplicate_repost_error_sold_item_not_saved": {
+    "message": "Sie können nur Artikel duplizieren die Entwurf, aktiv oder versteckt sind. Entfernen Sie den \"{TITLE}\" aus dem Batch und versuchen Sie es erneut."
+  },
+  "prepare_repost_error_generic": {
+    "message": "Einer der Artikel im Batch konnte nicht geladen werden. Bitte versuchen Sie es später erneut."
+  },
+  "bulk_duplicate_title_publish": {
+    "message": "Massenduplicierung"
+  },
+  "bulk_duplicate_description_publish": {
+    "message": "Dies wird {DUPLICATE} Anzeigen {COUNT} mal duplizieren."
+  },
+  "duplicate_count_label": {
+    "message": "Anzahl der Duplikate pro Artikel:"
+  },
+  "bulk_duplicate_description_posting": {
+    "message": "Veröffentliche..."
+  },
+  "action_duplicate": {
+    "message": "Duplizieren"
+  },
+  "bulk_edit_catalog_title": {
+    "message": "Katalog-Details bearbeiten"
+  },
+  "bulk_edit_loading_items": {
+    "message": "Lade Artikel..."
+  },
+  "bulk_edit_updating_items": {
+    "message": "Aktualisiere Artikel..."
+  },
+  "bulk_edit_catalog_operations": {
+    "message": "Massen-Bearbeitungs-Vorgänge"
+  },
+  "bulk_edit_catalog_tooltip": {
+    "message": "Sie können Katalog und andere Attribute nur auf Werte setzen die in den ausgewählten Artikeln vorhanden sind."
+  },
+  "bulk_edit_catalog": {
+    "message": "Katalog"
+  },
+  "bulk_edit_select_catalog": {
+    "message": "Katalog auswählen"
+  },
+  "bulk_edit_brand": {
+    "message": "Marke"
+  },
+  "bulk_edit_select_brand": {
+    "message": "Marke auswählen"
+  },
+  "bulk_edit_color1": {
+    "message": "Farbe 1"
+  },
+  "bulk_edit_select_color": {
+    "message": "Farbe auswählen"
+  },
+  "bulk_edit_color2": {
+    "message": "Farbe 2"
+  },
+  "bulk_edit_size": {
+    "message": "Größe"
+  },
+  "bulk_edit_select_size": {
+    "message": "Größe auswählen"
+  },
+  "bulk_edit_package_size": {
+    "message": "Paketgröße"
+  },
+  "bulk_edit_select_package_size": {
+    "message": "Paketgröße auswählen"
+  },
+  "bulk_edit_status": {
+    "message": "Status"
+  },
+  "bulk_edit_select_status": {
+    "message": "Status auswählen"
+  },
+  "bulk_edit_attributes": {
+    "message": "Eigenschaften"
+  },
+  "bulk_edit_select_attributes": {
+    "message": "Eigenschaften auswählen"
+  },
+  "bulk_edit_no_attributes": {
+    "message": "Keine Eigenschaften gefunden"
+  },
+  "bulk_edit_apply_to_all": {
+    "message": "Auf alle anwenden"
+  },
+  "bulk_edit_reset_item": {
+    "message": "Zurücksetzen"
+  },
+  "bulk_edit_update_items": {
+    "message": "Aktualisieren"
+  },
+  "bulk_edit_action_replace": {
+    "message": "Ersetzen"
+  },
+  "bulk_edit_action_append": {
+    "message": "Anhängen"
+  },
+  "bulk_edit_action_prepend": {
+    "message": "Voranstellen"
+  },
+  "bulk_edit_action_reset": {
+    "message": "Zurücksetzen"
+  },
+  "bulk_edit_field_title": {
+    "message": "Titel"
+  },
+  "bulk_edit_field_description": {
+    "message": "Beschreibung"
+  },
+  "bulk_edit_items_title": {
+    "message": "Artikel bearbeiten"
+  },
+  "bulk_edit_mass_operations": {
+    "message": "Massenvorgänge"
+  },
+  "bulk_edit_action": {
+    "message": "Aktion"
+  },
+  "bulk_edit_field": {
+    "message": "Feld"
+  },
+  "bulk_edit_text": {
+    "message": "Text"
+  },
+  "bulk_edit_text_placeholder": {
+    "message": "Text eingeben..."
+  },
+  "bulk_edit_replacement": {
+    "message": "Ersetzen mit"
+  },
+  "bulk_edit_replacement_placeholder": {
+    "message": "Ersetzungstext..."
+  },
+  "bulk_edit_apply": {
+    "message": "Anwenden"
+  },
+  "action_export_item_title": {
+    "message": "Artikel exportieren"
+  },
+  "action_export_item_description": {
+    "message": "Exportieren Sie die ausgewählten Artikel als JSON-Datei. Sie können diese Datei dann mit dem DotB-Plugin in Google Sheets importieren."
+  },
+  "action_export_item_checkout_doc": {
+    "message": "Siehe die Dokumentation für detaillierte Anweisungen."
+  },
+  "action_export_wip": {
+    "message": "Exportiere..."
+  },
+  "action_export_item_export": {
+    "message": "Exportieren"
+  },
+  "data_table_bulk_edit_actions": {
+    "message": "Massenaktionen"
+  },
+  "action_export": {
+    "message": "Exportieren"
+  },
+  "action_edit_items_title_desc": {
+    "message": "Titel/Beschr. bearbeiten"
+  },
+  "action_edit_catalog": {
+    "message": "Katalog bearbeiten"
+  },
+  "label_menu_automations_actions": {
+    "message": "Automatisierungen"
+  },
+  "action_restocker": {
+    "message": "Nachbesteller"
+  },
+  "action_messages_enabled": {
+    "message": "Nachrichten aktiviert"
+  },
+  "action_messages_items_title": {
+    "message": "Nachrichten"
+  },
+  "action_messages_items_description": {
+    "message": "Nachrichten-Automatisierung für ausgewählte Artikel aktivieren oder deaktivieren"
+  },
+  "action_messages_table_title": {
+    "message": "Titel"
+  },
+  "action_messages_table_enabled": {
+    "message": "Aktiviert"
+  },
+  "yes": {
+    "message": "Ja"
+  },
+  "no": {
+    "message": "Nein"
+  },
+  "action_messages_items_submit": {
+    "message": "Aktualisieren"
+  },
+  "action_price_item_lower": {
+    "message": "Niedriger"
+  },
+  "action_price_item_raise": {
+    "message": "Erhöhen"
+  },
+  "action_price_item_set": {
+    "message": "Setzen"
+  },
+  "action_price_items_title": {
+    "message": "Preis-Änderungen"
+  },
+  "action_price_item_modification": {
+    "message": "Ändere..."
+  },
+  "action_price_item_subtitle": {
+    "message": "Änderungen"
+  },
+  "action_price_table_title": {
+    "message": "Titel"
+  },
+  "action_price_table_price": {
+    "message": "Preis"
+  },
+  "action_price_table_new_price": {
+    "message": "Neuer Preis"
+  },
+  "action_price_item_submit": {
+    "message": "Ändern"
+  },
+  "bulk_edit_title_publish": {
+    "message": "Massenveröffentlichung"
+  },
+  "bulk_edit_description_publish": {
+    "message": "Dies wird {COUNT} Anzeigen veröffentlichen."
+  },
+  "bulk_edit_description_publishing": {
+    "message": "Veröffentliche..."
+  },
+  "prepare_repost_error_sold_item_not_saved_on_dotb": {
+    "message": "Sie können nur verkaufte Artikel wiedereinstellen die von Dotb gespeichert wurden. Entfernen Sie den \"{TITLE}\" aus dem Batch. Verkaufte Artikel die nicht von Dotb gespeichert wurden müssen dupliziert und mit dem Vinted-Formular vervollständigt werden."
+  },
+  "add_text_placeholder": {
+    "message": "Etwas Text oder Emoji 🐯 ..."
+  },
+  "action_restocker_items_title": {
+    "message": "Nachbesteller"
+  },
+  "action_restocker_table_title": {
+    "message": "Titel"
+  },
+  "action_restocker_table_enabled": {
+    "message": "Aktiviert"
+  },
+  "action_restocker_table_quantity": {
+    "message": "Anzahl"
+  },
+  "action_restocker_items_submit": {
+    "message": "Aktualisieren"
+  },
+  "bulk_edit_title_save": {
+    "message": "Massenspeicherung"
+  },
+  "bulk_edit_description_save": {
+    "message": "Dies wird {COUNT} Anzeigen speichern."
+  },
+  "bulk_edit_description_saving": {
+    "message": "Speichere..."
+  },
+  "extra_searchs": {
+    "message": "Suchvorgänge"
+  },
+  "sold_but_inactive": {
+    "message": "Verkauft aber inaktiv"
+  },
+  "sold_filter_tooltip_1": {
+    "message": "Wenn Sie einen Artikel wiedereinstellen möchten den Sie bereits verkauft haben."
+  },
+  "sold_filter_tooltip_2": {
+    "message": "Prüfen Sie auf verkauft-Status wenn es einen aktiven Artikel mit demselben Titel gibt."
+  },
+  "repost_filter": {
+    "message": "Wiedereinstellungsfilter"
+  },
+  "repost_filter_tooltip_1": {
+    "message": "Sie sollten die ältesten Artikel zuerst wiedereinstellen."
+  },
+  "repost_filter_tooltip_2": {
+    "message": "Wenden Sie einen Filter für aktiven Status an und sortieren Sie nach Erstellungsdatum."
+  },
+  "import_items_error_invalid_headers": {
+    "message": "Ungültige Kopfzeilen in CSV-Datei"
+  },
+  "import_items_error_vinted": {
+    "message": "Unbekannter Fehler"
+  },
+  "import_items_button": {
+    "message": "Artikel importieren"
+  },
+  "import_items_title": {
+    "message": "Artikel importieren"
+  },
+  "import_items_label_csv": {
+    "message": "CSV-Datei (Dotb- oder Shopify-Format)"
+  },
+  "import_items_wip": {
+    "message": "Import läuft..."
+  },
+  "import_errors": {
+    "message": "Import-Fehler:"
+  },
+  "import_items_submit": {
+    "message": "Importieren"
+  },
+  "search_simple": {
+    "message": "Einfach"
+  },
+  "search_advanced": {
+    "message": "Erweitert"
+  },
+  "datatable_toolbar_filter_title": {
+    "message": "Titel filtern..."
+  },
+  "data_table_toolbar_status": {
+    "message": "Status"
+  },
+  "created_at": {
+    "message": "Erstellt am"
+  },
+  "reset_filters": {
+    "message": "Zurücksetzen"
+  },
+  "load_backup_button": {
+    "message": "Backup laden"
+  },
+  "load_backup_loading": {
+    "message": "Lädt..."
+  },
+  "load_backup_loaded": {
+    "message": "geladen"
+  },
+  "load_backup_not_loaded": {
+    "message": "nicht geladen"
+  },
+  "data_table_no_results": {
+    "message": "Keine Ergebnisse."
+  },
+  "fetch_dressing_error": {
+    "message": "Wir konnten Ihre Anzeigen nicht abrufen. Bitte versuchen Sie es später erneut."
+  },
+  "dressing_fetching_data": {
+    "message": "Daten abrufen..."
+  },
+  "image_editor_navigation_frame": {
+    "message": "Rahmen"
+  },
+  "image_editor_navigation_crop": {
+    "message": "Zuschneiden"
+  },
+  "image_editor_navigation_rotate": {
+    "message": "Drehen"
+  },
+  "image_editor_navigation_skew": {
+    "message": "Schräg stellen"
+  },
+  "image_editor_navigation_adjust": {
+    "message": "Anpassen"
+  },
+  "image_editor_navigation_save": {
+    "message": "Speichern"
+  },
+  "image_editor_navigation_upload": {
+    "message": "Hochladen"
+  },
+  "image_editor_navigation_download": {
+    "message": "Herunterladen"
+  },
+  "image_editor_navigation_rotate_right": {
+    "message": "Rechts drehen"
+  },
+  "image_editor_navigation_rotate_left": {
+    "message": "Links drehen"
+  },
+  "image_editor_navigation_flip_horizontal": {
+    "message": "Horizontal spiegeln"
+  },
+  "image_editor_navigation_flip_vertical": {
+    "message": "Vertikal spiegeln"
+  },
+  "image_editor_navigation_brightness": {
+    "message": "Helligkeit"
+  },
+  "image_editor_navigation_contrast": {
+    "message": "Kontrast"
+  },
+  "image_editor_navigation_saturation": {
+    "message": "Sättigung"
+  },
+  "image_editor_navigation_skew_x": {
+    "message": "X schräg stellen"
+  },
+  "image_editor_navigation_skew_y": {
+    "message": "Y schräg stellen"
+  },
+  "image_editor_navigation_simple_frame_size": {
+    "message": "Einfache Rahmengröße"
+  },
+  "image_editor_navigation_simple_2_frame_size": {
+    "message": "Einfacher Rahmen vertikal: {VERTICAL}%, horizontal: {HORIZONTAL}%"
+  },
+  "image_editor_utils_date": {
+    "message": "Datum"
+  },
+  "image_editor_utils_preset": {
+    "message": "Änderungen"
+  },
+  "image_editor_utils_title": {
+    "message": "Titel"
+  },
+  "action_dialog_description_delete_conversation": {
+    "message": "Diese Aktion kann nicht rückgängig gemacht werden. Dies wird diese Unterhaltung dauerhaft löschen."
+  },
+  "inbox_item_note_form_schema_note_error": {
+    "message": "Notiz muss zwischen 1 und 400 Zeichen lang sein"
+  },
+  "action_inbox_note_title": {
+    "message": "Notiz posten..."
+  },
+  "action_inbox_note_label": {
+    "message": "Notiz"
+  },
+  "action_inbox_note_placeholder": {
+    "message": "Schreiben Sie eine private Notiz zu dieser Unterhaltung..."
+  },
+  "action_inbox_note_submit": {
+    "message": "Absenden"
+  },
+  "action_inbox_note_reset": {
+    "message": "Formular zurücksetzen"
+  },
+  "toast_error": {
+    "message": "Fehler"
+  },
+  "toast_delete_conversation_error": {
+    "message": "Unterhaltung konnte nicht gelöscht werden. Bitte versuchen Sie es später erneut."
+  },
+  "toast_refresh_conversation_error": {
+    "message": "Unterhaltung konnte nicht aktualisiert werden. Bitte versuchen Sie es später erneut."
+  },
+  "action_see": {
+    "message": "Anzeigen"
+  },
+  "action_note": {
+    "message": "Notiz"
+  },
+  "columns_custom_labels": {
+    "message": "Etiketten"
+  },
+  "columns_last_event": {
+    "message": "Letztes Ereignis"
+  },
+  "columns_extra_status": {
+    "message": "Status"
+  },
+  "inbox_column_set_status": {
+    "message": "+ Status setzen"
+  },
+  "columns_items": {
+    "message": "Artikel"
+  },
+  "columns_opposite_user": {
+    "message": "Anderer Benutzer"
+  },
+  "sort_opposite_user": {
+    "message": "Nach Benutzer sortieren"
+  },
+  "bulk_edit_description_delete_conversations": {
+    "message": "Diese Aktion kann nicht rückgängig gemacht werden. Dies wird diese Unterhaltungen dauerhaft löschen."
+  },
+  "toast_refresh_conversations_error": {
+    "message": "Unterhaltungen konnten nicht aktualisiert werden. Bitte versuchen Sie es später erneut."
+  },
+  "data_table_bulk_actions": {
+    "message": "Aktionen"
+  },
+  "inbox_reloading_messages": {
+    "message": "Posteingang wird neu geladen..."
+  },
+  "inbox_reloading_description": {
+    "message": "Dies kann einige Minuten dauern."
+  },
+  "inbox_reloaded_success": {
+    "message": "Posteingang erfolgreich neu geladen."
+  },
+  "fetch_inbox_error": {
+    "message": "Wir konnten Ihre Unterhaltungen nicht abrufen. Bitte versuchen Sie es später erneut."
+  },
+  "data_table_toolbar_custom_statuses": {
+    "message": "Benutzerdefinierter Status"
+  },
+  "data_table_toolbar_extra_status": {
+    "message": "Status"
+  },
+  "reload_inbox_button": {
+    "message": "Posteingang neu laden"
+  },
+  "inbox_reload_messages_description": {
+    "message": "Standardmäßig werden maximal 10 Seiten geladen, wobei jede Seite 100 Unterhaltungen enthält."
+  },
+  "inbox_maximum_page": {
+    "message": "Max Seiten"
+  },
+  "inbox_reload_button": {
+    "message": "Neu laden"
+  },
+  "inbox_filterable_search": {
+    "message": "Suchen..."
+  },
+  "inbox_item_extra_status_backlog": {
+    "message": "rückstand"
+  },
+  "inbox_item_extra_status_todo": {
+    "message": "zu erledigen"
+  },
+  "inbox_item_extra_status_in_progress": {
+    "message": "in bearbeitung"
+  },
+  "inbox_item_extra_status_done": {
+    "message": "erledigt"
+  },
+  "inbox_item_extra_status_cancelled": {
+    "message": "abgebrochen"
+  },
+  "inbox_fetching_conversations": {
+    "message": "Unterhaltungen abrufen..."
+  },
+  "toast_download_shipping_label_error": {
+    "message": "Versandetikett konnte nicht heruntergeladen werden. Bitte versuchen Sie es später erneut."
+  },
+  "toast_info": {
+    "message": "Info"
+  },
+  "toast_download_shipping_label_crop_info": {
+    "message": "Dieses Versandetikett unterstützt noch kein Zuschneiden. Lade stattdessen das vollständige Etikett herunter."
+  },
+  "label_button_tooltip": {
+    "message": "Laden Sie das Vinted-Etikett mit einem klareren, benutzerfreundlichen Dateinamen basierend auf den Artikeldetails und SKU/Standort-Einstellungen in Dotb herunter."
+  },
+  "label_button_crop_tooltip": {
+    "message": "Laden Sie das Vinted-Etikett mit einem benutzerfreundlichen Namen herunter, automatisch zugeschnitten auf 10x15 cm (A6) Etiketten, falls vom Spediteur unterstützt."
+  },
+  "item_status_backup": {
+    "message": "backup"
+  },
+  "item_status_active": {
+    "message": "aktiv"
+  },
+  "item_status_reserved": {
+    "message": "reserviert"
+  },
+  "item_status_draft": {
+    "message": "entwurf"
+  },
+  "item_status_delayed_publication": {
+    "message": "verzögert"
+  },
+  "item_status_sold": {
+    "message": "verkauft"
+  },
+  "item_status_hidden": {
+    "message": "versteckt"
+  },
+  "item_custom_status_shadowed": {
+    "message": "schattiert"
+  },
+  "item_custom_status_reposted": {
+    "message": "wiedereingestellt"
+  },
+  "transaction_user_status_failed": {
+    "message": "fehlgeschlagen"
+  },
+  "transaction_user_status_needs_action": {
+    "message": "benötigt aktion"
+  },
+  "transaction_user_status_waiting": {
+    "message": "wartend"
+  },
+  "transaction_user_status_completed": {
+    "message": "abgeschlossen"
+  },
+  "csv_title": {
+    "message": "titel"
+  },
+  "csv_transaction_status": {
+    "message": "transaktionsstatus"
+  },
+  "csv_price": {
+    "message": "preis"
+  },
+  "csv_date": {
+    "message": "datum"
+  },
+  "csv_updated_at": {
+    "message": "transaktionsstatus aktualisiert am"
+  },
+  "csv_carrier_name": {
+    "message": "spediteur name"
+  },
+  "csv_country_code": {
+    "message": "ländercode"
+  },
+  "csv_country_vat_rate": {
+    "message": "mehrwertsteuersatz des landes"
+  },
+  "csv_thumbnail_url": {
+    "message": "vorschaubild url"
+  },
+  "csv_skus": {
+    "message": "skus"
+  },
+  "csv_locations": {
+    "message": "standorte"
+  },
+  "custom_inbox_list_item_status_unread": {
+    "message": "ungelesen"
+  },
+  "custom_inbox_list_item_status_no_items": {
+    "message": "keine artikel"
+  },
+  "custom_inbox_list_item_status_deleted_user": {
+    "message": "gelöschter benutzer"
+  },
+  "custom_inbox_list_item_status_has_note": {
+    "message": "notiz"
+  },
+  "limits_dialog_title": {
+    "message": "Limits erreicht"
+  },
+  "limits_information_reposts": {
+    "message": "Sie haben die Limits für Wiedereinstellungen für Ihren aktuellen Plan erreicht."
+  },
+  "limits_information_auto_messages": {
+    "message": "Sie haben die Limits für automatische Nachrichten für Ihren aktuellen Plan erreicht."
+  },
+  "limits_dialog_upgrade": {
+    "message": "Plan upgraden"
+  },
+  "limits_dialog_dashboard": {
+    "message": "Dashboard"
+  },
+  "action_feedback_order_completed_title": {
+    "message": "Erfolg!"
+  },
+  "action_feedback_order_completed_description": {
+    "message": "Bewertung erfolgreich abgegeben"
+  },
+  "action_feedback_order_title": {
+    "message": "Bewertung für {COUNT} Bestellungen abgeben"
+  },
+  "action_feedback_order_posting_feedback": {
+    "message": "Bewertung abgeben..."
+  },
+  "toast_download_shipping_label_error_please_report": {
+    "message": "Download des Versandetiketts fehlgeschlagen. Öffnen Sie die Konsole und melden Sie das Problem."
+  },
+  "action_transaction_loaded": {
+    "message": "Transaktion geladen"
+  },
+  "action_load_transaction": {
+    "message": "Transaktion laden"
+  },
+  "action_get_shipping_label": {
+    "message": "Versandetikett abrufen"
+  },
+  "action_get_shipping_label_crop": {
+    "message": "Versandetikett zugeschnitten abrufen"
+  },
+  "action_leave_feedback": {
+    "message": "Bewertung abgeben"
+  },
+  "not_loaded": {
+    "message": "Nicht geladen"
+  },
+  "columns_carrier_name": {
+    "message": "Spediteur Name"
+  },
+  "buyer_deleted": {
+    "message": "Käufer gelöscht"
+  },
+  "columns_country_code": {
+    "message": "Ländercode"
+  },
+  "columns_country_vat_rate": {
+    "message": "Mehrwertsteuersatz des Landes"
+  },
+  "columns_country": {
+    "message": "Land"
+  },
+  "columns_date": {
+    "message": "Datum"
+  },
+  "sort_date": {
+    "message": "Nach Datum sortieren"
+  },
+  "columns_has_feedback": {
+    "message": "Hat Bewertung"
+  },
+  "sort_has_feedback": {
+    "message": "Nach Bewertung sortieren"
+  },
+  "columns_locations": {
+    "message": "Standorte"
+  },
+  "columns_skus": {
+    "message": "SKUs"
+  },
+  "columns_transaction_status_updated_at": {
+    "message": "Transaktion zuletzt aktualisiert am"
+  },
+  "columns_transaction_status": {
+    "message": "Transaktionsstatus"
+  },
+  "toast_shipping_label_error_please_report": {
+    "message": "Versandetikett-Erstellung fehlgeschlagen. Öffnen Sie die Konsole und melden Sie das Problem."
+  },
+  "action_download_labels_title": {
+    "message": "Etiketten herunterladen"
+  },
+  "action_download_fetching_data": {
+    "message": "Daten abrufen..."
+  },
+  "action_download_downloading": {
+    "message": "Herunterladen..."
+  },
+  "action_download_labels_summary": {
+    "message": "Dies wird {ORDER} Versandetikett bestellen und insgesamt {DOWNLOAD} Versandetiketten herunterladen."
+  },
+  "action_download_labels_crop": {
+    "message": "Etiketten zuschneiden (nur PDF)"
+  },
+  "action_download_labels_some_carriers_require_options": {
+    "message": "Einige Etiketten erfordern Optionen"
+  },
+  "action_download_labels_drop_off": {
+    "message": "Abgabe"
+  },
+  "action_download_labels_label_type": {
+    "message": "Etikettentyp"
+  },
+  "action_feedback_order_posting_feedbacks": {
+    "message": "Bewertung abgeben..."
+  },
+  "action_feedback_orders_completed_title": {
+    "message": "Erfolg!"
+  },
+  "toast_shipping_label_success_feedback": {
+    "message": "Bewertung erfolgreich abgegeben"
+  },
+  "action_load_transactions": {
+    "message": "Transaktionen laden"
+  },
+  "action_csv_export": {
+    "message": "Als CSV exportieren"
+  },
+  "action_csv_download_shipping_labels": {
+    "message": "Versandetiketten erstellen & herunterladen"
+  },
+  "action_leave_feedbacks": {
+    "message": "Bewertungen abgeben"
+  },
+  "date": {
+    "message": "Datum"
+  },
+  "settings_feedback_form_loading": {
+    "message": "Lade vorherige Einstellungen..."
+  },
+  "settings_feedback_form_message_label": {
+    "message": "Bewertungsnachricht"
+  },
+  "settings_feedback_form_message_placeholder": {
+    "message": "Alles ist perfekt! 👍"
+  },
+  "settings_feedback_form_message_description": {
+    "message": "Ihre Bewertungsnachricht"
+  },
+  "settings_feedback_form_extra_message_label": {
+    "message": "Zusätzliche Nachricht"
+  },
+  "settings_feedback_form_submit": {
+    "message": "Absenden"
+  },
+  "settings_feedback_form_reset": {
+    "message": "Formular zurücksetzen"
+  },
+  "fetch_orders_error": {
+    "message": "Wir konnten Ihre Bestellungen nicht abrufen. Bitte versuchen Sie es später erneut."
+  },
+  "dressing_fetching_orders": {
+    "message": "Bestellungen abrufen..."
+  },
+  "panel_auth_card_password_min_length": {
+    "message": "Passwort muss mindestens 8 Zeichen lang sein"
+  },
+  "panel_auth_card_password_max_length": {
+    "message": "Passwort darf höchstens 72 Zeichen lang sein"
+  },
+  "panel_auth_card_invalid_email_or_password": {
+    "message": "Ungültige E-Mail oder Passwort"
+  },
+  "panel_auth_card_title": {
+    "message": "Dotb-Anmeldung"
+  },
+  "panel_auth_card_description": {
+    "message": "Geben Sie Ihre E-Mail unten ein um sich in Ihr Konto anzumelden"
+  },
+  "panel_auth_card_email_label": {
+    "message": "E-Mail"
+  },
+  "panel_auth_card_email_placeholder": {
+    "message": "m@beispiel.com"
+  },
+  "panel_auth_card_password_label": {
+    "message": "Passwort"
+  },
+  "panel_auth_card_forgot_password": {
+    "message": "Passwort vergessen?"
+  },
+  "panel_auth_card_login": {
+    "message": "Anmelden"
+  },
+  "panel_auth_card_login_via_website": {
+    "message": "Über Website anmelden"
+  },
+  "panel_auth_card_no_account_yet": {
+    "message": "Haben Sie noch kein Konto?"
+  },
+  "panel_auth_card_sign_up": {
+    "message": "Registrieren"
+  },
+  "panel_duplicate_card_description_1": {
+    "message": "Dieses Vinted-Konto ist bereits mit einem Dotb-Konto verknüpft. Sie können dasselbe Vinted-Konto nicht mit mehreren Dotb-Konten verknüpfen."
+  },
+  "panel_duplicate_card_description_2": {
+    "message": "Bitte melden Sie sich ab und melden Sie sich mit dem Dotb-Konto an, das mit diesem Vinted-Konto verknüpft ist."
+  },
+  "panel_duplicate_card_description_3": {
+    "message": "Wenn Sie nicht auf dieses Dotb-Konto zugreifen können, wenden Sie sich bitte an den Support."
+  },
+  "duplicate_card_support": {
+    "message": "Support"
+  },
+  "duplicate_card_logout": {
+    "message": "abmelden"
+  },
+  "panel_menu_smart_dressing": {
+    "message": "Garderobe"
+  },
+  "panel_menu_inbox": {
+    "message": "Posteingang"
+  },
+  "panel_menu_automations": {
+    "message": "Automatisierungen"
+  },
+  "panel_menu_orders": {
+    "message": "Bestellungen"
+  },
+  "panel_menu_restocker": {
+    "message": "Nachbesteller"
+  },
+  "panel_menu_bulk_follow": {
+    "message": "Massenfolgen"
+  },
+  "panel_menu_settings": {
+    "message": "Einstellungen"
+  },
+  "panel_menu_dashboard": {
+    "message": "Dashboard"
+  },
+  "panel_menu_tools": {
+    "message": "Werkzeuge"
+  },
+  "panel_menu_affiliate": {
+    "message": "Partner-Programm"
+  },
+  "panel_menu_vinted_fee_calculator": {
+    "message": "Vinted-Gebühren-Rechner"
+  },
+  "panel_menu_shopify_to_vinted": {
+    "message": "Shopify zu Vinted CSV-Konverter"
+  },
+  "panel_menu_smart_support": {
+    "message": "Support"
+  },
+  "panel_menu_logout": {
+    "message": "Abmelden"
+  },
+  "support_dialog_title": {
+    "message": "Support"
+  },
+  "support_current_version": {
+    "message": "Aktuelle Version:"
+  },
+  "support_latest_version": {
+    "message": "Neueste Version:"
+  },
+  "support_update_note": {
+    "message": "Wenn Sie nicht die neueste Version verwenden, können Sie Dotb entfernen und neu installieren um es zu aktualisieren."
+  },
+  "support_dialog_explore": {
+    "message": "Erkunden Sie unsere umfassenden Anleitungen auf der"
+  },
+  "support_dialog_documentation_website": {
+    "message": "Dokumentations-Website"
+  },
+  "support_dialog_having_an_issue": {
+    "message": "Haben Sie ein Problem? Schauen Sie in den"
+  },
+  "support_dialog_troubleshooting_guide": {
+    "message": "Problembehandlungsguide"
+  },
+  "support_dialog_website_chat_with_us": {
+    "message": "Sie können auch direkt mit uns auf unserer"
+  },
+  "support_dialog_website_chat": {
+    "message": "Website-Chat"
+  },
+  "support_dialog_join_community": {
+    "message": "Treten Sie unserer Community auf unserem"
+  },
+  "support_dialog_join_community_to_ask": {
+    "message": "bei um Fragen zu stellen und Support zu erhalten."
+  },
+  "panel_unlogged_vinted_card_description": {
+    "message": "Bitte melden Sie sich zuerst in Ihrem Vinted-Konto an um die dotb-Erweiterung verwenden zu können."
+  },
+  "panel_unlogged_vinted_card_login": {
+    "message": "Anmelden"
+  },
+  "panel_unsubscribed_card_description": {
+    "message": "Bitte abonnieren Sie einen Plan oder aktivieren Sie die Testversion um die dotb-Erweiterung verwenden zu können."
+  },
+  "panel_unsubscribed_card_description_2": {
+    "message": "Wenn Sie abonniert sind, können Sie versuchen sich abzumelden und dann wieder anzumelden. Wenn das Problem weiterhin besteht, wenden Sie sich an den Support."
+  },
+  "panel_unsubscribed_vinted_card_login": {
+    "message": "Abonnieren"
+  },
+  "panel_unsubscribed_vinted_card_logout": {
+    "message": "Abmelden"
+  },
+  "order": {
+    "message": "Bestellung"
+  },
+  "restocker": {
+    "message": "Nachbesteller"
+  },
+  "loading_previous_settings": {
+    "message": "Lade vorherige Einstellungen..."
+  },
+  "no_items_to_restock": {
+    "message": "Es scheint, als hätten Sie keine Artikel für die Nachbestellung konfiguriert. Gehen Sie zu Ihrer Garderobe, fügen Sie welche hinzu und aktualisieren Sie dann diese Seite."
+  },
+  "refresh_page": {
+    "message": "Seite aktualisieren"
+  },
+  "restocker_settings_form_subtitle": {
+    "message": "Konfigurieren Sie, wie Dotb verkaufte Anzeigen wiedereingestellt."
+  },
+  "action_restocker_table_items": {
+    "message": "Artikel"
+  },
+  "restocker_settings_form_delay_label": {
+    "message": "Verzögerung vor Wiedereinstellung"
+  },
+  "restocker_settings_form_delay_description": {
+    "message": "Wie lange in Minuten warten bevor eine verkaufte Anzeige wiedereingestellt wird."
+  },
+  "restocker_settings_form_backlog_orders_label": {
+    "message": "Rückstand Bestellungen"
+  },
+  "restocker_settings_form_backlog_orders_description": {
+    "message": "Wie viele vergangene Bestellungen überprüft werden sollen bevor in Echtzeit gegangen wird."
+  },
+  "restocker_settings_form_repost_settings_label": {
+    "message": "Wiedereinstellungs-Einstellungen"
+  },
+  "actions": {
+    "message": "Aktionen"
+  },
+  "restocker_settings_form_repost_add_repost_settings": {
+    "message": "Wiedereinstellungs-Einstellungen hinzufügen"
+  },
+  "restocker_settings_form_repost_settings_description": {
+    "message": "Änderungen die auf den wiedereingestellten Artikel angewendet werden. Es wird empfohlen so viele Änderungen wie die Anzahl der Artikel die Sie zu verkaufen erwarten vorzubereiten."
+  },
+  "restocker_settings_form_submit": {
+    "message": "Nachbesteller starten"
+  },
+  "reset_form": {
+    "message": "Formular zurücksetzen"
+  },
+  "tracking_event_restock": {
+    "message": "Nachbestellung"
+  },
+  "restocker_tracking": {
+    "message": "Anzahl der Nachbestellungen"
+  },
+  "max_acceptations_reached": {
+    "message": "Maximale Akzeptierungen erreicht"
+  },
+  "max_counter_offers_reached": {
+    "message": "Maximale Gegenangebote erreicht"
+  },
+  "accept_message_description": {
+    "message": "Diese Nachricht wird automatisch gesendet, wenn jemand Ihr Angebot akzeptiert. @username wird durch den Benutzernamen des Benutzers ersetzt."
+  },
+  "counter_offer_limits": {
+    "message": "Gegenangebot-Limits"
+  },
+  "counter_offers_per": {
+    "message": "Gegenangebote pro"
+  },
+  "days_period": {
+    "message": "Tage"
+  },
+  "counter_offer_limits_description": {
+    "message": "Begrenzen Sie die Anzahl der Gegenangebote, die jedem Benutzer innerhalb eines bestimmten Zeitraums gemacht werden. Nach Erreichen des Limits warten Sie, bis sich der Zeitraum zurücksetzt, bevor Sie dem gleichen Benutzer neue Gegenangebote machen."
+  },
+  "accepted_offer_limits": {
+    "message": "Akzeptierte Angebot-Limits"
+  },
+  "accepted_offers_per": {
+    "message": "akzeptierte Angebote pro"
+  },
+  "accepted_offer_limits_description": {
+    "message": "Begrenzen Sie die Anzahl der akzeptierten Angebote, die pro Benutzer innerhalb eines bestimmten Zeitraums verarbeitet werden. Nach Erreichen des Limits warten Sie, bis sich der Zeitraum zurücksetzt, bevor Sie weitere akzeptierte Angebote vom gleichen Benutzer verarbeiten."
+  },
+  "action_smart_offers": {
+    "message": "Intelligente Angebote"
+  },
+  "action_smart_offers_title": {
+    "message": "Intelligente Angebote"
+  },
+  "enable_accept_offers": {
+    "message": "Angebote akzeptieren aktivieren"
+  },
+  "min_offer_percentage": {
+    "message": "Min. Angebot"
+  },
+  "counter_offer_percentage": {
+    "message": "Gegenangebot"
+  },
+  "action_price_round_label": {
+    "message": "Rundung"
+  },
+  "action_smart_offers_table_title": {
+    "message": "Titel"
+  },
+  "action_smart_offers_table_price": {
+    "message": "Preis"
+  },
+  "action_smart_offers_table_enabled": {
+    "message": "Aktiviert"
+  },
+  "action_smart_offers_table_min_offer": {
+    "message": "Min. Angebot"
+  },
+  "action_smart_offers_table_counter_offer": {
+    "message": "Gegenangebot"
+  },
+  "action_smart_offers_updating": {
+    "message": "Aktualisiere..."
+  },
+  "action_smart_offers_submit": {
+    "message": "Aktualisieren"
+  },
+  "automations_local_warning": {
+    "message": "Automatisierungen laufen lokal in Ihrem Browser. Wenn Sie diese Seite schließen, werden sie gestoppt."
+  },
+  "automation_feature_not_available": {
+    "message": "Funktion nicht verfügbar"
+  },
+  "automation_upgrade_required": {
+    "message": "Diese Funktion ist in Ihrem Plan nicht verfügbar. Wenn Sie bereits ein Upgrade durchgeführt haben, aktualisieren Sie bitte die Automatisierungsseite."
+  },
+  "columns_transaction_id": {
+    "message": "Transaktions-ID"
+  },
+  "sort_transaction_id": {
+    "message": "Nach Transaktions-ID sortieren"
+  },
+  "action_download_labels_annotate": {
+    "message": "Zusätzliche Informationen auf die Etiketten schreiben (nur PDF)"
+  },
+  "loading_items": {
+    "message": "Artikel werden geladen..."
+  },
+  "smart_offers_no_items": {
+    "message": "Keine Artikel mit aktivierten Smart Offers gefunden. Konfigurieren Sie Smart Offers in Ihrer Garderobe, um sie hier zu sehen."
+  },
+  "title": {
+    "message": "Titel"
+  },
+  "sku": {
+    "message": "SKU"
+  },
+  "price": {
+    "message": "Preis"
+  },
+  "min_offer": {
+    "message": "Min. Angebot"
+  },
+  "counter_offer": {
+    "message": "Gegenangebot"
+  },
+  "refresh": {
+    "message": "Aktualisieren"
+  },
+  "global_offer_settings": {
+    "message": "Globale Angebotseinstellungen"
+  },
+  "enable_global_offer_settings": {
+    "message": "Globale Angebotsautomatisierungseinstellungen aktivieren"
+  },
+  "global_offer_settings_description": {
+    "message": "Standard-Akzeptanz-/Gegenangebotsprozentwerte global statt pro Artikel konfigurieren"
+  },
+  "warning": {
+    "message": "Warnung"
+  },
+  "global_settings_override_warning": {
+    "message": "Wenn globale Einstellungen aktiviert sind, werden artikelspezifische Gegenangebotseinstellungen ignoriert. Die globalen Prozentwerte werden für alle Artikel verwendet."
+  },
+  "offer_type": {
+    "message": "Angebotstyp"
+  },
+  "simple_settings": {
+    "message": "Einfache Einstellungen"
+  },
+  "tiered_by_price": {
+    "message": "Gestaffelt nach Preisbereich"
+  },
+  "offer_type_description": {
+    "message": "Wählen Sie einfache Prozentwerte oder preisbasierte Stufen"
+  },
+  "enable_offer_accept_automation": {
+    "message": "Automatische Angebotsannahme aktivieren"
+  },
+  "offer_accept_automation_description": {
+    "message": "Angebote automatisch basierend auf konfigurierten Einstellungen und Schwellenwerten akzeptieren"
+  },
+  "enable_counter_offer_automation": {
+    "message": "Automatische Gegenangebote aktivieren"
+  },
+  "counter_offer_automation_description": {
+    "message": "Automatisch Gegenangebote basierend auf konfigurierten Einstellungen und Schwellenwerten machen"
+  },
+  "simple_global_settings": {
+    "message": "Einfache globale Einstellungen"
+  },
+  "accept_offer_percentage": {
+    "message": "Angebote mit % Rabatt akzeptieren"
+  },
+  "accept_offer_percentage_description": {
+    "message": "Angebote mit diesem % Rabatt oder weniger automatisch akzeptieren (z.B. 15% = 15% Rabatt akzeptieren)"
+  },
+  "counter_offer_percentage_description": {
+    "message": "Mit diesem % Rabatt kontern, wenn Angebot Akzeptanzschwelle überschreitet (z.B. 15% = Gegenangebot mit 15% Rabatt)"
+  },
+  "tiered_global_settings": {
+    "message": "Gestaffelte globale Einstellungen"
+  },
+  "accept_discount": {
+    "message": "% Rabatt akzeptieren"
+  },
+  "counter_discount": {
+    "message": "% Rabatt kontern"
+  },
+  "settings_saved": {
+    "message": "Einstellungen gespeichert"
+  },
+  "smart_offers_settings_saved_description": {
+    "message": "Ihre Smart-Angebots-Automatisierungseinstellungen wurden erfolgreich gespeichert."
+  },
+  "failed_to_save_settings": {
+    "message": "Fehler beim Speichern der Einstellungen. Bitte versuchen Sie es erneut."
+  },
+  "message_must_be_between_min_and_max_characters": {
+    "message": "Nachricht muss zwischen {MIN} und {MAX} Zeichen lang sein"
+  },
+  "see_template_examples": {
+    "message": "See more advanced templates here"
+  },
+  "panel_menu_message_template": {
+    "message": "Nachrichtenvorlagen Vorschau"
+  },
+  "support_dialog_check_announcements": {
+    "message": "Probleme? Überprüfen Sie unsere Ankündigungsseite für laufende Probleme und Dienststatus."
+  },
+  "support_dialog_view_announcements": {
+    "message": "Ankündigungen anzeigen"
+  },
+  "error_article_repost_title_issue": {
+    "message": "Titelmodifikator-Problem für Artikel {TITLE}. Vinted erlaubt bestimmte Emojis oder wiederholte Satzzeichen (z.B. ..., ?.\\!) nicht. Bitte passen Sie Ihren Titelmodifikator-Text an."
+  },
+  "captcha_resolved": {
+    "message": "Captcha aufgelöst"
+  },
+  "replace_photos_downloading": {
+    "message": "Fotos von Dotb werden heruntergeladen..."
+  },
+  "replace_photos_downloaded": {
+    "message": "Foto {CURRENT} von {TOTAL} heruntergeladen"
+  },
+  "replace_photos_uploading": {
+    "message": "Fotos werden zu Vinted hochgeladen..."
+  },
+  "replace_photos_uploaded": {
+    "message": "Foto {CURRENT} von {TOTAL} hochgeladen"
+  },
+  "replace_photos_updating": {
+    "message": "Artikel wird aktualisiert..."
+  },
+  "replace_photos_complete": {
+    "message": "Fertig!"
+  },
+  "edit_pictures_deleting_saved": {
+    "message": "Gespeicherte Fotos werden gelöscht ({CURRENT}/{TOTAL})..."
+  },
+  "edit_pictures_saving_vinted": {
+    "message": "Vinted-Fotos werden gespeichert ({CURRENT}/{TOTAL})..."
+  },
+  "edit_pictures_title": {
+    "message": "Fotos bearbeiten"
+  },
+  "edit_pictures_loading": {
+    "message": "Fotos werden geladen..."
+  },
+  "edit_pictures_processing": {
+    "message": "Verarbeitung läuft..."
+  },
+  "edit_pictures_item": {
+    "message": "Artikel"
+  },
+  "edit_pictures_saved_dotb": {
+    "message": "Gespeicherte Dotb-Fotos"
+  },
+  "edit_pictures_used_when_reposting": {
+    "message": "Wird beim Erneuten Posten verwendet"
+  },
+  "edit_pictures_delete_warning": {
+    "message": "Warnung: Das Löschen gespeicherter Fotos ist dauerhaft und kann nicht rückgängig gemacht werden."
+  },
+  "edit_pictures_vinted": {
+    "message": "Aktive Vinted-Fotos"
+  },
+  "edit_pictures_no_vinted_photos": {
+    "message": "Keine Vinted-Fotos"
+  },
+  "edit_pictures_dotb_to_vinted": {
+    "message": "Dotb zu Vinted hochladen"
+  },
+  "edit_pictures_vinted_to_dotb": {
+    "message": "Vinted zu Dotb hochladen"
+  },
+  "action_edit_saved_pictures": {
+    "message": "Gespeicherte Fotos bearbeiten"
+  },
+  "support_how_to_update": {
+    "message": "Wie aktualisiere ich?"
+  },
+  "edit_pictures_downloading": {
+    "message": "Herunterladen {CURRENT} von {TOTAL}..."
+  },
+  "edit_pictures_download_dotb": {
+    "message": "Dotb-Bilder herunterladen"
+  },
+  "file_size_error": {
+    "message": "Die Dateigröße muss kleiner als {MB} MiB sein."
+  },
+  "operation_success": {
+    "message": "Vorgang erfolgreich"
+  },
+  "item_pictures_updated": {
+    "message": "Fotos des Artikels {TITLE} aktualisiert"
+  },
+  "load_backup_refresh": {
+    "message": "Liste aktualisieren"
+  },
+  "bulk_edit_title_hide": {
+    "message": "Massenausblendung"
+  },
+  "bulk_edit_title_show": {
+    "message": "Masseneinblendung"
+  },
+  "bulk_edit_description_hide": {
+    "message": "Dies wird {COUNT} Anzeigen ausblenden."
+  },
+  "bulk_edit_description_show": {
+    "message": "Dies wird {COUNT} Anzeigen einblenden."
+  },
+  "bulk_edit_description_hiding": {
+    "message": "Ausblenden..."
+  },
+  "bulk_edit_description_showing": {
+    "message": "Einblenden..."
+  },
+  "settings_feedback_form_extra_message_placeholder": {
+    "message": "Hallo @username! 😊. Vielen Dank für deinen Kauf! 😊 Ich habe dir eine 5-Sterne-Bewertung hinterlassen ⭐⭐⭐⭐⭐, und wenn du mehr aus meiner Garderobe kaufen möchtest, würde ich dir gerne einen kleinen Rabatt anbieten! 🛍️"
+  },
+  "settings_feedback_form_extra_message_description": {
+    "message": "Optionale zusätzliche Nachricht, die in der Konversation gesendet wird. @username wird durch den Benutzernamen des Käufers ersetzt"
+  },
+  "tiered_by_price_advanced": {
+    "message": "Preisstufen Erweitert"
+  },
+  "tiered_advanced_global_settings": {
+    "message": "Erweiterte Globale Einstellungen für Preisstufen"
+  },
+  "tier": {
+    "message": "Stufe"
+  },
+  "counter_offers": {
+    "message": "Gegenangebote"
+  },
+  "counter_1st_percentage": {
+    "message": "1. Gegenangebot %"
+  },
+  "counter_2nd_percentage": {
+    "message": "2. Gegenangebot %"
+  },
+  "counter_3rd_percentage": {
+    "message": "3. Gegenangebot %"
+  },
+  "counter_4th_percentage": {
+    "message": "4. Gegenangebot %"
+  },
+  "counter_nth_percentage": {
+    "message": "{NUMBER}. Gegenangebot %"
+  },
+  "action_download_labels_merge": {
+    "message": "PDF-Etiketten in eine einzelne Datei zusammenführen (max. 25 pro Datei)"
+  },
+  "action_edit_price": {
+    "message": "Preis bearbeiten"
+  },
+  "verification_complete_title": {
+    "message": "Verifizierung abgeschlossen"
+  },
+  "verification_complete_description": {
+    "message": "Verifizierung erfolgreich. Bitte versuchen Sie erneut zu duplizieren."
+  },
+  "verification_iframe_message": {
+    "message": "Verifizierung läuft. Dies schließt sich automatisch in {SECONDS} Sekunden."
+  },
+  "action_repost_tab_photos_titles": {
+    "message": "Fotos & Titel"
+  },
+  "action_repost_tab_options_price": {
+    "message": "Optionen und Preisreduzierung"
+  },
+  "action_repost_photo_modifications": {
+    "message": "Fotoänderungen"
+  },
+  "action_repost_backup_warning": {
+    "message": "Vorsicht! Beim Reposten von einem anderen Konto müssen Sie einige Änderungen an den Bildern vornehmen. Schauen Sie sich diesen"
+  },
+  "guide": {
+    "message": "Leitfaden"
+  },
+  "action_repost_photo_tooltip": {
+    "message": "Die gewählte Änderung wird auf alle Fotos aller ausgewählten Anzeigen angewendet"
+  },
+  "no_modification_selected": {
+    "message": "Keine Änderung ausgewählt"
+  },
+  "action_repost_title_modifications": {
+    "message": "Titeländerungen"
+  },
+  "action_repost_item_history": {
+    "message": "Repost-Verlauf"
+  },
+  "action_repost_item_4_price_reduction": {
+    "message": "Preisreduzierung"
+  },
+  "action_repost_item_reduce_price": {
+    "message": "Preis reduzieren"
+  },
+  "action_repost_item_publication_options": {
+    "message": "Veröffentlichungsoptionen"
+  },
+  "price_preview": {
+    "message": "Preisvorschau"
+  },
+  "action_previous": {
+    "message": "Zurück"
+  },
+  "action_next": {
+    "message": "Weiter"
+  },
+  "action_repost_item_2_options": {
+    "message": "Veröffentlichungsoptionen"
+  },
+  "no_modifications": {
+    "message": "Keine Änderungen"
+  },
+  "reupload_warning_dotb": {
+    "message": "Dotb: Verwenden Sie nicht den Vinted-Reupload"
+  },
+  "reupload_warning_tooltip": {
+    "message": "Verwenden Sie nicht die Vinted-Schaltfläche zum erneuten Hochladen von Artikeln. Posten Sie stattdessen den verkauften Artikel aus der Dotb-Garderobe erneut, da Sie sonst die Nachverfolgung verlieren."
+  },
+  "action_repost_warning_duplicate_check": {
+    "message": "Achtung: Wenn Sie Ihr ursprüngliches aktives Inserat nicht löschen, bevor Sie es erneut einstellen, wird Vinted die neu eingestellten Angebote als Duplikat markieren, es sei denn, Sie richten einen Titelmodifikator ein und ändern die Bilder erheblich im Editor."
+  },
+  "action_price_table_last_change": {
+    "message": "Letzte Änderung"
+  },
+  "csv_shipping_fee": {
+    "message": "Versandkosten"
+  },
+  "csv_purchase_price": {
+    "message": "Kaufpreis"
+  },
+  "csv_offer_price": {
+    "message": "Angebotspreis (ohne Versand-MwSt.)"
+  },
+  "csv_buyer_id": {
+    "message": "Käufer-ID"
+  },
+  "csv_buyer_login": {
+    "message": "Käufer-Login"
+  },
+  "csv_items_titles": {
+    "message": "Artikeltitel"
+  },
+  "csv_buyer_email": {
+    "message": "Käufer-E-Mail"
+  },
+  "csv_buyer_name": {
+    "message": "Käufername"
+  },
+  "csv_buyer_postal_code": {
+    "message": "Postleitzahl des Käufers"
+  },
+  "csv_buyer_city": {
+    "message": "Stadt des Käufers"
+  },
+  "csv_buyer_country": {
+    "message": "Land des Käufers"
+  },
+  "csv_buyer_line1": {
+    "message": "Adresszeile 1 des Käufers"
+  },
+  "csv_buyer_line2": {
+    "message": "Adresszeile 2 des Käufers"
+  },
+  "columns_buyer_city": {
+    "message": "Käufer Stadt"
+  },
+  "columns_buyer_country": {
+    "message": "Käufer Land"
+  },
+  "columns_buyer_email": {
+    "message": "Käufer E-Mail"
+  },
+  "columns_buyer_id": {
+    "message": "Käufer ID"
+  },
+  "columns_buyer_line1": {
+    "message": "Käufer Adresszeile 1"
+  },
+  "columns_buyer_line2": {
+    "message": "Käufer Adresszeile 2"
+  },
+  "columns_buyer_login": {
+    "message": "Käufer Login"
+  },
+  "columns_buyer_name": {
+    "message": "Käufer Name"
+  },
+  "columns_buyer_postal_code": {
+    "message": "Käufer Postleitzahl"
+  },
+  "columns_items_titles": {
+    "message": "Artikeltitel"
+  },
+  "columns_offer_price": {
+    "message": "Preis ohne Versand-MwSt."
+  },
+  "sort_offer_price": {
+    "message": "Nach Angebotspreis sortieren"
+  },
+  "one_item_missing_purchase_price": {
+    "message": "Bei einem Artikel fehlt der Kaufwert."
+  },
+  "columns_shipping_fee": {
+    "message": "Versandkosten"
+  },
+  "sort_shipping_fee": {
+    "message": "Nach Versandkosten sortieren"
+  },
+  "action_load_transactions_completed_title": {
+    "message": "Transaktionen geladen"
+  },
+  "action_load_transactions_completed_description": {
+    "message": "{COUNT} Transaktion(en) erfolgreich geladen."
+  },
+  "action_load_transactions_loading": {
+    "message": "Transaktionen werden geladen..."
+  },
+  "search_brands": {
+    "message": "Marken suchen..."
+  },
+  "import_items_success": {
+    "message": "Erfolgreich {COUNT} Artikel importiert"
+  },
+  "import_items_error_sku": {
+    "message": "CSV Z{LINE} SKU \"{SKU}\" {ERROR}"
+  },
+  "import_items_error_image_download": {
+    "message": "CSV Z{LINE} Fehler beim Herunterladen der Bilder: {URLS}"
+  },
+  "import_items_save_to_dotb": {
+    "message": "Nach dem Import in Dotb speichern (aktiviert SKU, Wiederauffüllung und andere Dotb-Funktionen)"
+  },
+  "delay_between_bulk_action": {
+    "message": "Verzögerung zwischen jeder Aktion"
+  },
+  "delay_between_bulk_action_description": {
+    "message": "Für jede Veröffentlichungsaktion wird eine zufällige Verzögerung zwischen diesen beiden Werten gewählt."
+  },
+  "delay_between_repost": {
+    "message": "Verzögerung zwischen Neuveröffentlichungen"
+  },
+  "delay_between_repost_description": {
+    "message": "Für jede Neuveröffentlichung wird eine zufällige Verzögerung zwischen diesen beiden Werten gewählt."
+  },
+  "delay_between_import_action_description": {
+    "message": "Für jede Entwurfserstellung wird eine zufällige Verzögerung zwischen diesen beiden Werten gewählt."
+  },
+  "verification_open_new_tab": {
+    "message": "In neuem Tab öffnen"
+  },
+  "rate_limited": {
+    "message": "Ratenbegrenzung"
+  },
+  "rate_limit_exceeded": {
+    "message": "Max. Anzahl Gespräche erreicht (Vinted-Limit) - Wiederholung in Kürze"
+  },
+  "message_optional": {
+    "message": "Nachricht (optional)"
+  },
+  "message_description_optional": {
+    "message": "Optionale Nachricht an Benutzer. Leer lassen, um nur ein Rabattangebot zu senden. @username wird durch den Benutzernamen ersetzt."
+  },
+  "message_or_offer_will_be_sent": {
+    "message": "Diese Nachricht/Angebot wird gesendet am"
+  },
+  "tip_message_optional_with_discount": {
+    "message": "Tipp: Sie können die Nachricht leer lassen, um nur ein Rabattangebot zu senden"
+  },
+  "either_message_or_discount_required": {
+    "message": "Entweder eine Nachricht oder ein Rabattangebot muss konfiguriert werden"
+  },
+  "toast_mark_as_read_error": {
+    "message": "Konversation konnte nicht als gelesen markiert werden. Bitte versuchen Sie es später erneut."
+  },
+  "action_mark_as_read": {
+    "message": "Als gelesen markieren"
+  },
+  "toast_success": {
+    "message": "Erfolgreich"
+  },
+  "toast_mark_as_read_success": {
+    "message": "{COUNT} Konversation(en) als gelesen markiert."
+  },
+  "bulk_edit_title_mark_as_read": {
+    "message": "Konversationen als gelesen markieren?"
+  },
+  "bulk_edit_description_mark_as_read": {
+    "message": "Dadurch werden {COUNT} Konversation(en) als gelesen markiert."
+  },
+  "bulk_edit_description_marking_as_read": {
+    "message": "Als gelesen markieren..."
+  },
+  "label_type_printable_label": {
+    "message": "Druckbares Etikett"
+  },
+  "label_type_digital_label": {
+    "message": "Digitales Etikett"
+  },
+  "drop_off_type_parcel_shop": {
+    "message": "Paketshop"
+  },
+  "drop_off_type_locker": {
+    "message": "Schließfach"
+  },
+  "drop_off_type_social_point": {
+    "message": "Abholpunkt"
+  },
+  "drop_off_type_post_office": {
+    "message": "Postamt"
+  },
+  "drop_off_type_mailbox": {
+    "message": "Briefkasten"
+  },
+  "drop_off_type_home": {
+    "message": "Zuhause"
+  },
+  "drop_off_type_point": {
+    "message": "Abholpunkt"
+  },
+  "sort_size": {
+    "message": "Nach Größe sortieren"
+  },
+  "search_sizes": {
+    "message": "Größen suchen..."
+  },
+  "item_status_boosted": {
+    "message": "geboostet"
+  },
+  "item_refreshed": {
+    "message": "Artikel {TITLE} aktualisiert"
+  },
+  "operation_failed": {
+    "message": "Vorgang fehlgeschlagen"
+  },
+  "item_refresh_failed": {
+    "message": "Artikel konnte nicht aktualisiert werden"
+  },
+  "item_saved": {
+    "message": "Artikel {TITLE} gespeichert"
+  },
+  "item_save_failed": {
+    "message": "Artikel konnte nicht gespeichert werden"
+  },
+  "link_copied": {
+    "message": "Link in Zwischenablage kopiert"
+  },
+  "link_copy_failed": {
+    "message": "Link konnte nicht kopiert werden"
+  },
+  "action_copy_link": {
+    "message": "Link kopieren"
+  },
+  "items_refreshed": {
+    "message": "{COUNT} Artikel aktualisiert"
+  },
+  "items_saved": {
+    "message": "{COUNT} Artikel gespeichert"
+  },
+  "alert_select_all_label_options": {
+    "message": "Bitte wählen Sie alle erforderlichen Optionen vor dem Herunterladen aus."
+  },
+  "select_placeholder": {
+    "message": "Auswählen..."
+  },
+  "action_download_labels_carrier": {
+    "message": "Spediteur"
+  },
+  "action_download": {
+    "message": "Herunterladen"
+  },
+  "action_download_labels_crop_digital": {
+    "message": "Digitale Etiketten zuschneiden (QR-Code PDF)"
+  },
+  "action_download_progress_starting": {
+    "message": "Starten... ({TOORDER} zu bestellen, {TODOWNLOAD} herunterzuladen)"
+  },
+  "action_download_progress_processing": {
+    "message": "Verarbeite {CURRENT}/{TOTAL}..."
+  },
+  "action_download_progress_ordering": {
+    "message": "Etikett bestellen..."
+  },
+  "action_download_progress_ordered": {
+    "message": "Etikett bestellt"
+  },
+  "action_download_progress_downloading": {
+    "message": "Herunterladen..."
+  },
+  "action_download_progress_downloaded": {
+    "message": "Heruntergeladen"
+  },
+  "action_download_progress_waiting": {
+    "message": "Warten {DELAY}s..."
+  },
+  "action_download_progress_retry": {
+    "message": "Wiederholung {ATTEMPT}/{MAX}..."
+  },
+  "action_download_progress_merging": {
+    "message": "Zusammenführen von {COUNT} PDFs..."
+  },
+  "action_download_progress_error": {
+    "message": "Fehler: {ERROR}"
+  },
+  "action_download_progress_complete": {
+    "message": "Fertig! {DOWNLOADED} heruntergeladen, {FAILED} fehlgeschlagen"
+  },
+  "columns_active_listing": {
+    "message": "Aktive Anzeige"
+  },
+  "not_stocked": {
+    "message": "Nicht auf Lager"
+  },
+  "filter_stock_status": {
+    "message": "Lagerstatus"
+  },
+  "filter_all": {
+    "message": "Alle"
+  },
+  "filter_stocked": {
+    "message": "Auf Lager"
+  },
+  "filter_not_stocked": {
+    "message": "Nicht auf Lager"
+  },
+  "status_success": {
+    "message": "Erfolgreich"
+  },
+  "status_error": {
+    "message": "Fehler"
+  },
+  "status_skipped": {
+    "message": "Übersprungen"
+  },
+  "status_pending": {
+    "message": "Ausstehend"
+  },
+  "error_type_captcha": {
+    "message": "Captcha erforderlich"
+  },
+  "error_type_2fa": {
+    "message": "2FA-Verifizierung erforderlich"
+  },
+  "error_type_title": {
+    "message": "Titelproblem"
+  },
+  "error_type_outdated": {
+    "message": "Veralteter Artikel"
+  },
+  "error_type_not_saved": {
+    "message": "Artikel nicht gespeichert"
+  },
+  "error_type_generic": {
+    "message": "Fehler"
+  },
+  "error_msg_captcha": {
+    "message": "Captcha-Verifizierung erforderlich"
+  },
+  "error_msg_2fa": {
+    "message": "Ihr Konto benötigt eine 2FA-Verifizierung. Erstellen Sie einen Entwurfsartikel, um sie abzuschließen."
+  },
+  "error_msg_title_issue": {
+    "message": "Titelproblem. Vinted erlaubt bestimmte Emojis oder wiederholte Satzzeichen nicht."
+  },
+  "error_msg_outdated_article": {
+    "message": "Der gespeicherte Artikel ist veraltet. Bitte zuerst als Entwurf neu einstellen und die erforderlichen Felder aktualisieren."
+  },
+  "error_msg_not_saved": {
+    "message": "Sie können nur verkaufte Artikel neu einstellen, die von Dotb gespeichert wurden."
+  },
+  "error_msg_generic": {
+    "message": "Ein unbekannter Fehler ist aufgetreten"
+  },
+  "create_draft_item": {
+    "message": "Entwurfsartikel erstellen"
+  },
+  "affected_fields": {
+    "message": "Betroffene Felder"
+  },
+  "no_restock_events": {
+    "message": "Noch keine Nachfüllvorgänge"
+  },
+  "restocker_settings_form_repost_settings_description_2": {
+    "message": "Jede Modifikation wird einmal verwendet. Wenn keine Modifikationen mehr übrig sind, wird die erste wiederverwendet."
+  },
+  "image_editor_title": {
+    "message": "Bildbearbeitung"
+  },
+  "sold_listing": {
+    "message": "Verkauftes Angebot"
+  },
+  "restocked_listing": {
+    "message": "Wiedereingestelltes Angebot"
+  },
+  "sort_brand": {
+    "message": "Nach Marke sortieren"
+  },
+  "smart_agent_settings": {
+    "message": "KI-Agent Automatisierungseinstellungen"
+  },
+  "smart_agent": {
+    "message": "Smarter Agent"
+  },
+  "no_message": {
+    "message": "Keine Nachricht"
+  },
+  "defined_message": {
+    "message": "Definierte Nachricht"
+  },
+  "automation_smart_agent_title": {
+    "message": "Smarter Agent"
+  },
+  "automation_smart_agent_description": {
+    "message": "KI-gestützte Automatisierung für intelligente Konversationsführung"
+  },
+  "automation_action_taken": {
+    "message": "Aktion durchgeführt"
+  },
+  "automation_max_actions_reached": {
+    "message": "Maximale Aktionen für Konversation erreicht"
+  },
+  "automation_ai_answer_sent": {
+    "message": "KI-Antwort gesendet"
+  },
+  "automation_ai_answers": {
+    "message": "KI-Antworten"
+  },
+  "automation_accepted_offers": {
+    "message": "Akzeptiert"
+  },
+  "action_taken": {
+    "message": "Aktion durchgeführt"
+  },
+  "max_actions_reached": {
+    "message": "Maximale Aktionen erreicht"
+  },
+  "no_credit_remaining": {
+    "message": "Kein Guthaben mehr"
+  },
+  "ai_answer_sent": {
+    "message": "KI-Antwort gesendet"
+  },
+  "ai_llm_error": {
+    "message": "KI-Dienstfehler"
+  },
+  "ai_rate_limited": {
+    "message": "KI-Ratenbegrenzung"
+  },
+  "ai_internal_error": {
+    "message": "KI interner Fehler"
+  },
+  "captcha_detected": {
+    "message": "Captcha erkannt"
+  },
+  "captcha_resolved_successfully": {
+    "message": "Captcha erfolgreich gelöst"
+  },
+  "no_ai_credit_remaining": {
+    "message": "Kein KI-Guthaben mehr."
+  },
+  "buy_credits": {
+    "message": "Guthaben kaufen"
+  },
+  "ai_service_temporarily_unavailable": {
+    "message": "KI-Dienst vorübergehend nicht verfügbar"
+  },
+  "ai_rate_limited_try_later": {
+    "message": "KI-Ratenbegrenzung, wird später erneut versucht"
+  },
+  "ai_internal_error_occurred": {
+    "message": "KI interner Fehler aufgetreten"
+  },
+  "timestamp": {
+    "message": "Zeitstempel"
+  },
+  "no_smart_agent_events_found": {
+    "message": "Keine Ereignisse gefunden."
+  },
+  "monday_short": {
+    "message": "M"
+  },
+  "tuesday_short": {
+    "message": "D"
+  },
+  "wednesday_short": {
+    "message": "M"
+  },
+  "thursday_short": {
+    "message": "D"
+  },
+  "friday_short": {
+    "message": "F"
+  },
+  "saturday_short": {
+    "message": "S"
+  },
+  "sunday_short": {
+    "message": "S"
+  },
+  "ai_agent_settings": {
+    "message": "KI-Agent Einstellungen"
+  },
+  "enable_agent_automation": {
+    "message": "KI-Agent Automatisierung aktivieren"
+  },
+  "enable_agent_automation_description": {
+    "message": "Dem KI-Agent erlauben, automatisch auf Käufer zu antworten"
+  },
+  "tone_settings": {
+    "message": "Tonfall-Einstellungen"
+  },
+  "tone_professional": {
+    "message": "Professionell"
+  },
+  "tone_casual": {
+    "message": "Locker"
+  },
+  "tone_custom": {
+    "message": "Benutzerdefiniert"
+  },
+  "tone_preset_description": {
+    "message": "Wählen Sie, wie der KI-Agent mit Käufern kommuniziert"
+  },
+  "tone_custom_instructions": {
+    "message": "Benutzerdefinierte Tonfall-Anweisungen"
+  },
+  "tone_custom_instructions_placeholder": {
+    "message": ""
+  },
+  "tone_custom_instructions_description": {
+    "message": "Geben Sie detaillierte Anweisungen zum gewünschten Tonfall und Stil"
+  },
+  "behavior_settings": {
+    "message": "Verhaltenseinstellungen"
+  },
+  "behavior_mode": {
+    "message": "Antwortverhalten"
+  },
+  "behavior_strict": {
+    "message": "Strikt"
+  },
+  "behavior_safe": {
+    "message": "Sicher"
+  },
+  "behavior_balanced": {
+    "message": "Ausgewogen"
+  },
+  "behavior_guess": {
+    "message": "Raten"
+  },
+  "behavior_mode_description": {
+    "message": "Steuert, wie die KI mit Unsicherheit umgeht, wenn Informationen nicht verfügbar sind"
+  },
+  "shipping_policy": {
+    "message": "Versandrichtlinie"
+  },
+  "shipping_days": {
+    "message": "Versandtage"
+  },
+  "shipping_days_description": {
+    "message": "Wählen Sie die Tage, an denen Sie normalerweise versenden"
+  },
+  "same_day_shipping": {
+    "message": "Versand am selben Tag"
+  },
+  "same_day_shipping_description": {
+    "message": "Aktivieren Sie dies, wenn Sie am selben Tag versenden können. Die KI wird den Versand am selben Tag nur bestätigen, wenn die Anfrage früh genug am Tag erfolgt."
+  },
+  "language_settings": {
+    "message": "Spracheinstellungen"
+  },
+  "response_language": {
+    "message": "Antwortsprache"
+  },
+  "loading": {
+    "message": "Laden..."
+  },
+  "select_language": {
+    "message": "Sprache auswählen"
+  },
+  "response_language_description": {
+    "message": "Wählen Sie die Sprache für KI-generierte Antworten"
+  },
+  "product_type_settings": {
+    "message": "Produkttyp-Einstellungen"
+  },
+  "product_type": {
+    "message": "Produkttyp"
+  },
+  "product_type_clothing": {
+    "message": "Kleidung"
+  },
+  "product_type_other": {
+    "message": "Sonstiges"
+  },
+  "product_type_description": {
+    "message": "Wählen Sie den Produkttyp, den Sie verkaufen, für optimierte KI-Antworten"
+  },
+  "clothing_measurements_location": {
+    "message": "Maße-Standort"
+  },
+  "measurements_in_description": {
+    "message": "In der Beschreibung"
+  },
+  "measurements_last_photo": {
+    "message": "Letztes Foto"
+  },
+  "measurements_both": {
+    "message": "Beides"
+  },
+  "measurements_not_provided": {
+    "message": "Nicht angegeben"
+  },
+  "clothing_measurements_location_description": {
+    "message": "Wo Käufer die Maße in Ihren Angeboten finden können"
+  },
+  "clothing_has_wearing_photos": {
+    "message": "Tragefotos enthalten"
+  },
+  "clothing_has_wearing_photos_description": {
+    "message": "Aktivieren, wenn Ihre Angebote Modell-/Tragefotos enthalten"
+  },
+  "clothing_washing_policy": {
+    "message": "Wasch- und Pflegerichtlinie"
+  },
+  "clothing_washing_policy_placeholder": {
+    "message": "z.B. Alle Artikel vor dem Versand gewaschen und gebügelt"
+  },
+  "clothing_washing_policy_description": {
+    "message": "Beschreiben Sie Ihre Wasch- und Pflegerichtlinie für Kleidungsartikel"
+  },
+  "product_type_other_details": {
+    "message": "Produktdetails"
+  },
+  "product_type_other_details_placeholder": {
+    "message": "z.B. Handgemachter Schmuck, Vintage-Elektronik, Sammlerstücke, usw."
+  },
+  "product_type_other_details_description": {
+    "message": "Beschreiben Sie die Art der Produkte, die Sie verkaufen, um der KI bessere Antworten zu ermöglichen"
+  },
+  "additional_context": {
+    "message": "Zusätzlicher Kontext"
+  },
+  "additional_context_label": {
+    "message": "Zusätzliche Informationen"
+  },
+  "additional_context_placeholder": {
+    "message": "z.B. Derzeit im Urlaub bis 1. Dez., alle Artikel aus rauchfreiem Haushalt, usw."
+  },
+  "additional_context_description": {
+    "message": "Fügen Sie zusätzliche Informationen hinzu, die der KI-Agent wissen sollte"
+  },
+  "offer_settings": {
+    "message": "Angebotseinstellungen"
+  },
+  "enable_offer_settings": {
+    "message": "Angebotsautomatisierung aktivieren"
+  },
+  "enable_offer_settings_description": {
+    "message": "Automatisch Angebote basierend auf Ihren Einstellungen akzeptieren oder gegenbieten"
+  },
+  "auto_accept_offers": {
+    "message": "Angebote automatisch akzeptieren"
+  },
+  "enabled": {
+    "message": "Aktiviert"
+  },
+  "disabled": {
+    "message": "Deaktiviert"
+  },
+  "accept_offer_message": {
+    "message": "Angebotsannahme-Nachricht"
+  },
+  "accept_offer_message_placeholder": {
+    "message": "Hallo @username! Vielen Dank für Ihr Angebot. Ich nehme an!"
+  },
+  "accept_offer_message_description": {
+    "message": "Diese Nachricht wird gesendet, wenn ein Angebot angenommen wird. @username wird durch den Benutzernamen ersetzt."
+  },
+  "auto_counter_offers": {
+    "message": "Automatische Gegenangebote"
+  },
+  "smart_agent_ai_answer_limits": {
+    "message": "KI-Antwortlimits"
+  },
+  "ai_answers_per": {
+    "message": "KI-Antworten pro"
+  },
+  "smart_agent_ai_answer_limits_description": {
+    "message": "Begrenzen Sie die Anzahl der KI-generierten Antworten pro Benutzer innerhalb eines bestimmten Zeitraums. Nach Erreichen des Limits warten Sie auf das Zurücksetzen des Zeitraums, bevor Sie neue KI-Antworten an denselben Benutzer senden."
+  },
+  "saving": {
+    "message": "Speichern..."
+  },
+  "simple_offer_settings": {
+    "message": "Einfache Angebotseinstellungen"
+  },
+  "example": {
+    "message": "z.B.:"
+  },
+  "bundle_offer_accept_percentage_description": {
+    "message": "Angebote mit diesem Rabatt oder weniger für Bundles automatisch akzeptieren."
+  },
+  "tiered_offer_settings": {
+    "message": "Gestaffelte Angebotseinstellungen"
+  },
+  "counter_offer_steps": {
+    "message": "Gegenangebots-Stufen"
+  },
+  "counter_offer_steps_description": {
+    "message": "Definieren Sie Rabattstufen für Gegenangebote. Jede Stufe ist ein absoluter Prozentsatz (0-100%)."
+  },
+  "add_step": {
+    "message": "Stufe hinzufügen"
+  },
+  "counter_offer_explanation": {
+    "message": "Gegenangebote verhandeln schrittweise bis zu Ihrem minimal akzeptablen Rabatt. Beispiel mit 20% minimaler Akzeptanz und 2 Gegenstufen bei 50% und 100%:"
+  },
+  "counter_offer_step_1": {
+    "message": "Käufer schlägt 30% Rabatt vor (7€ für 10€ Artikel) - übersteigt Ihr 20% Limit"
+  },
+  "counter_offer_step_2": {
+    "message": "Sie gegenbieten bei 50% der Stufen = 10% Rabatt (9€)"
+  },
+  "counter_offer_step_3": {
+    "message": "Käufer kontert mit 25% Rabatt - immer noch über Ihrem Limit"
+  },
+  "counter_offer_step_4": {
+    "message": "Sie senden finales Angebot bei 100% der Stufen = 20% Rabatt (8€)"
+  },
+  "final_offer": {
+    "message": "Finales Angebot"
+  },
+  "step_number": {
+    "message": "Stufe {NUMBER}"
+  },
+  "final_offer_placeholder": {
+    "message": "Das ist mein finales Angebot. Bitte lassen Sie es mich wissen!"
+  },
+  "automation_blocked_title": {
+    "message": "Automatisierung kann nicht gestartet werden"
+  },
+  "automation_blocked_description": {
+    "message": "Bitte stoppen Sie {AUTOMATION} bevor Sie Smart Offers starten."
+  },
+  "automation_no_settings_smart_agent_description": {
+    "message": "Bitte konfigurieren Sie Ihre Smart Agent Automatisierungseinstellungen vor dem Start."
+  },
+  "automations_smart_agent_events": {
+    "message": "Smart Agent Ereignisse"
+  },
+  "smart_agent_settings_saved_description": {
+    "message": "Ihre Smart Agent Automatisierungseinstellungen wurden erfolgreich gespeichert."
+  },
+  "smart_agent_title": {
+    "message": "Smarter Agent"
+  },
+  "smart_agent_description": {
+    "message": "Konfigurieren Sie KI-gestützte Automatisierung für intelligente Konversationsführung"
+  },
+  "automation_settings": {
+    "message": "Automatisierungseinstellungen"
+  },
+  "delay_between_loops": {
+    "message": "Verzögerung zwischen Durchläufen"
+  },
+  "smart_offers_info_title": {
+    "message": "Smart Agent verwenden?"
+  },
+  "smart_offers_info_description": {
+    "message": "Wenn du Smart Agent verwendest, brauchst du Smart Offers nicht. Smart Agent übernimmt bereits die Angebotsannahme und Gegenangebote."
+  },
+  "language_required": {
+    "message": "Sprache ist erforderlich"
+  },
+  "no_automation_events": {
+    "message": "Noch keine Ereignisse. Starten Sie die Automatisierung, um Ereignisse hier zu sehen."
+  },
+  "delay_between_loops_description": {
+    "message": "Wartezeit zwischen der Suche nach neuen Unterhaltungen"
+  },
+  "automations_item_like_events": {
+    "message": "Artikel-Like-Ereignisse"
+  },
+  "automations_smart_offers_events": {
+    "message": "Smart-Angebote-Ereignisse"
+  },
+  "bulk_edit_none": {
+    "message": "Keine"
+  },
+  "per_listing_settings": {
+    "message": "Pro Artikel"
+  },
+  "smart_agent_no_items": {
+    "message": "Keine Artikel mit aktivierten Angebotseinstellungen gefunden. Konfiguriere die Angebotseinstellungen in deinem Kleiderschrank, um sie hier zu sehen."
+  },
+  "per_listing_offer_settings": {
+    "message": "Angebotseinstellungen pro Artikel"
+  },
+  "per_listing_offer_settings_description": {
+    "message": "Die Annahmeschwellen für Angebote werden pro Artikel in deinem Kleiderschrank konfiguriert. Der für jeden Artikel festgelegte Mindestangebotspreis wird verwendet, um zu entscheiden, ob ein Angebot angenommen werden soll und für Gegenangebote."
+  }
+}

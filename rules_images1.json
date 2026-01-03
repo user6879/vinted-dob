@@ -1,0 +1,45 @@
+[
+  {
+    "id": 2,
+    "priority": 1,
+    "action": {
+      "type": "modifyHeaders",
+      "responseHeaders": [
+        {
+          "header": "Access-Control-Allow-Origin",
+          "operation": "set",
+          "value": "*"
+        }
+      ]
+    },
+    "condition": {
+      "urlFilter": "https://images1.vinted.net/*",
+      "initiatorDomains": [
+        "vinted.at",
+        "vinted.be",
+        "vinted.cz",
+        "vinted.de",
+        "vinted.dk",
+        "vinted.es",
+        "vinted.fi",
+        "vinted.fr",
+        "vinted.gr",
+        "vinted.hr",
+        "vinted.hu",
+        "vinted.ie",
+        "vinted.it",
+        "vinted.lt",
+        "vinted.lu",
+        "vinted.nl",
+        "vinted.pl",
+        "vinted.pt",
+        "vinted.ro",
+        "vinted.se",
+        "vinted.sk",
+        "vinted.co.uk",
+        "vinted.com"
+      ],
+      "resourceTypes": ["xmlhttprequest"]
+    }
+  }
+]

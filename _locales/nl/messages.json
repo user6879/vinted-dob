@@ -1,0 +1,3209 @@
+{
+  "extName": {
+    "message": "Vinted Bot - Automatiseer je Vinted Kledingkast"
+  },
+  "extDescription": {
+    "message": "Vinted: Automatiseer opnieuw aanbieden, berichten en biedingen om je verkopen te boosten 📈"
+  },
+  "tracking_heads_up": {
+    "message": "Let op!"
+  },
+  "task_error_not_vinted_connected": {
+    "message": "Het lijkt erop dat je niet verbonden bent met Vinted. Log in en kom terug."
+  },
+  "task_error_login": {
+    "message": "Inloggen"
+  },
+  "task_error_not_vinted_connected_refresh": {
+    "message": "Ik ben verbonden, probeer de pagina te vernieuwen"
+  },
+  "action_price_round_none": {
+    "message": "Geen afronding"
+  },
+  "action_price_round_to_10_cents": {
+    "message": "Afronden naar 10 cent"
+  },
+  "action_price_round_to_unit": {
+    "message": "Afronden naar eenheid"
+  },
+  "tracking_state_idle": {
+    "message": "Inactief"
+  },
+  "tracking_state_running": {
+    "message": "Actief"
+  },
+  "tracking_state_paused": {
+    "message": "Gepauzeerd"
+  },
+  "tracking_state_stopped": {
+    "message": "Gestopt"
+  },
+  "tracking_do_not_quit": {
+    "message": "Sluit het tabblad niet terwijl de status actief is."
+  },
+  "tracking_btn_start": {
+    "message": "Start"
+  },
+  "tracking_btn_settings": {
+    "message": "Instellingen"
+  },
+  "tracking_btn_resume": {
+    "message": "Hervatten"
+  },
+  "tracking_btn_restart": {
+    "message": "Herstarten"
+  },
+  "tracking_btn_pause": {
+    "message": "Pauzeren"
+  },
+  "tracking_will_pause_message": {
+    "message": "Het zal pauzeren aan het einde van de huidige gebeurtenis..."
+  },
+  "tracking_card_title_mode": {
+    "message": "Modus"
+  },
+  "tracking_card_title_last_event": {
+    "message": "Laatste gebeurtenis"
+  },
+  "automations_title": {
+    "message": "Automatiseringen"
+  },
+  "dashboard": {
+    "message": "Dashboard"
+  },
+  "automations": {
+    "message": "Automatiseringen"
+  },
+  "settings": {
+    "message": "Instellingen"
+  },
+  "item_likes_settings": {
+    "message": "Item likes instellingen"
+  },
+  "item_likes": {
+    "message": "Item likes"
+  },
+  "smart_offers_settings": {
+    "message": "Slimme aanbiedingen afhandeling instellingen"
+  },
+  "smart_offers": {
+    "message": "Slimme aanbiedingen"
+  },
+  "automation_time_range_new_only": {
+    "message": "Alleen nieuwe meldingen behandelen"
+  },
+  "automation_time_range_2_hours": {
+    "message": "Laatste 2 uur behandelen"
+  },
+  "automation_time_range_6_hours": {
+    "message": "Laatste 6 uur behandelen"
+  },
+  "automation_time_range_12_hours": {
+    "message": "Laatste 12 uur behandelen"
+  },
+  "automation_time_range_1_day": {
+    "message": "Laatste dag behandelen"
+  },
+  "automation_time_range_2_days": {
+    "message": "Laatste 2 dagen behandelen"
+  },
+  "automation_time_range_3_days": {
+    "message": "Laatste 3 dagen behandelen"
+  },
+  "automation_time_range_4_days": {
+    "message": "Laatste 4 dagen behandelen"
+  },
+  "automation_time_range_5_days": {
+    "message": "Laatste 5 dagen behandelen"
+  },
+  "automation_time_range_6_days": {
+    "message": "Laatste 6 dagen behandelen"
+  },
+  "automation_time_range_7_days": {
+    "message": "Laatste 7 dagen behandelen"
+  },
+  "automation_item_likes_title": {
+    "message": "Item likes"
+  },
+  "automation_item_likes_description": {
+    "message": "Automatisch reageren op gebruikers die je items leuk vinden"
+  },
+  "automation_fetching": {
+    "message": "Meldingen ophalen..."
+  },
+  "automation_processed": {
+    "message": "Melding verwerkt"
+  },
+  "automation_message_sent": {
+    "message": "Bericht verstuurd"
+  },
+  "automation_offer_sent": {
+    "message": "Aanbieding verstuurd"
+  },
+  "automation_offer_failed": {
+    "message": "Aanbieding mislukt"
+  },
+  "automation_waiting": {
+    "message": "Wachten..."
+  },
+  "automation_captcha": {
+    "message": "Captcha gedetecteerd"
+  },
+  "automation_messages": {
+    "message": "Berichten"
+  },
+  "automation_discounts": {
+    "message": "Kortingen"
+  },
+  "automation_time_range_label": {
+    "message": "Conversatie tijdsbereik"
+  },
+  "automation_time_range_placeholder": {
+    "message": "Selecteer tijdsbereik"
+  },
+  "automation_start": {
+    "message": "Start"
+  },
+  "automation_pause": {
+    "message": "Pauzeren"
+  },
+  "automation_resume": {
+    "message": "Hervatten"
+  },
+  "automation_stop": {
+    "message": "Stoppen"
+  },
+  "started": {
+    "message": "Gestart"
+  },
+  "fetch_backlog": {
+    "message": "Backlog ophalen"
+  },
+  "fetch_live": {
+    "message": "Live ophalen"
+  },
+  "notification_skipped": {
+    "message": "Melding overgeslagen"
+  },
+  "message_sent": {
+    "message": "Bericht verstuurd"
+  },
+  "offer_sent": {
+    "message": "Aanbieding verstuurd"
+  },
+  "offer_failed": {
+    "message": "Aanbieding mislukt"
+  },
+  "delay": {
+    "message": "Vertraging"
+  },
+  "captcha_required": {
+    "message": "Captcha vereist"
+  },
+  "upgrade_required": {
+    "message": "Upgrade vereist"
+  },
+  "event_type": {
+    "message": "Gebeurtenistype"
+  },
+  "reset": {
+    "message": "Resetten"
+  },
+  "events_count": {
+    "message": "{COUNT} gebeurtenissen"
+  },
+  "open_conversation": {
+    "message": "Conversatie openen"
+  },
+  "conversation": {
+    "message": "Conversatie"
+  },
+  "item": {
+    "message": "Item"
+  },
+  "no_notifier": {
+    "message": "Geen melding"
+  },
+  "message_limit_per_user_reached": {
+    "message": "Berichtlimiet per gebruiker bereikt"
+  },
+  "message_limit_per_item_reached": {
+    "message": "Berichtlimiet per item bereikt"
+  },
+  "messages_disabled_for_item": {
+    "message": "Berichten uitgeschakeld voor dit item"
+  },
+  "no_rating": {
+    "message": "Geen beoordeling"
+  },
+  "low_rating": {
+    "message": "Beoordeling te laag"
+  },
+  "user_blocked_you": {
+    "message": "Gebruiker heeft je geblokkeerd"
+  },
+  "conversation_exists": {
+    "message": "Conversatie bestaat al"
+  },
+  "user_is_blocked": {
+    "message": "Gebruiker is geblokkeerd"
+  },
+  "automation_started": {
+    "message": "Automatisering gestart"
+  },
+  "delay_seconds": {
+    "message": "{SECONDS}s"
+  },
+  "found_filtered": {
+    "message": "Gevonden: {FOUND}, Gefilterd: {FILTERED}"
+  },
+  "plan_limit_exceeded": {
+    "message": "Planlimiet overschreden - Upgrade nu"
+  },
+  "time": {
+    "message": "Tijd"
+  },
+  "details": {
+    "message": "Details"
+  },
+  "no_item_likes_events_found": {
+    "message": "Geen item likes gebeurtenissen gevonden."
+  },
+  "loading_settings": {
+    "message": "Instellingen laden..."
+  },
+  "item_likes_automation_title": {
+    "message": "Item likes automatisering"
+  },
+  "item_likes_automation_description": {
+    "message": "Configureer automatische reacties wanneer gebruikers je items leuk vinden"
+  },
+  "how_it_works": {
+    "message": "Hoe werkt het?"
+  },
+  "messages_sent_in_order": {
+    "message": "Berichten worden op volgorde verstuurd naar elke gebruiker die iets leuk vindt."
+  },
+  "user_bob_example_1": {
+    "message": "Gebruiker Bob vindt item A leuk → krijgt bericht 1."
+  },
+  "user_bob_example_2": {
+    "message": "Gebruiker Bob vindt item B leuk → krijgt bericht 2."
+  },
+  "rotation_stops_explanation": {
+    "message": "Als er slechts 2 berichten zijn geconfigureerd, stopt de rotatie bij bericht 2."
+  },
+  "no_more_messages_explanation": {
+    "message": "Er worden geen berichten meer verstuurd naar dezelfde gebruiker voor de geconfigureerde dagen."
+  },
+  "add_message": {
+    "message": "Bericht toevoegen"
+  },
+  "max_messages": {
+    "message": "(Max {COUNT})"
+  },
+  "message_count": {
+    "message": "({CURRENT}/{MAX})"
+  },
+  "rules": {
+    "message": "Regels"
+  },
+  "item_settings": {
+    "message": "Item instellingen"
+  },
+  "limit_messages_per_item": {
+    "message": "Berichten per item beperken tot"
+  },
+  "messages": {
+    "message": "berichten"
+  },
+  "user_settings": {
+    "message": "Gebruiker instellingen"
+  },
+  "days_before_sending_again": {
+    "message": "Dagen voordat automatische berichten opnieuw naar dezelfde gebruiker worden verstuurd"
+  },
+  "days_before_sending_description": {
+    "message": "Na het versturen van automatische berichten naar een gebruiker, wacht dit aantal dagen voordat er nog een bericht naar dezelfde gebruiker wordt verstuurd"
+  },
+  "skip_users_low_rating": {
+    "message": "Gebruikers overslaan met een beoordeling lager dan"
+  },
+  "skip_users_without_ratings": {
+    "message": "Gebruikers zonder beoordelingen overslaan"
+  },
+  "ignored_users": {
+    "message": "Genegeerde gebruikers"
+  },
+  "ignored_users_description": {
+    "message": "Voer gebruikersnamen in om uit te sluiten van het ontvangen van automatische berichten."
+  },
+  "username_to_ignore_placeholder": {
+    "message": "Gebruikersnaam om te negeren ..."
+  },
+  "add_user": {
+    "message": "Gebruiker toevoegen"
+  },
+  "save_settings": {
+    "message": "Instellingen opslaan"
+  },
+  "first": {
+    "message": "eerste"
+  },
+  "second": {
+    "message": "tweede"
+  },
+  "nth_item": {
+    "message": "{INDEX}de"
+  },
+  "item_liked_by_user": {
+    "message": "item dat door een gebruiker leuk wordt gevonden"
+  },
+  "message": {
+    "message": "Bericht"
+  },
+  "message_placeholder": {
+    "message": "Hoi @username! Ik zag dat je mijn item leuk vond en wilde je meteen een speciale korting aanbieden! 💸 Als je geïnteresseerd bent, pak het dan voordat het weg is! Heb een fantastische dag! 🌟"
+  },
+  "message_description": {
+    "message": "Het bericht dat naar gebruikers wordt gestuurd. @username wordt vervangen door de gebruikersnaam van de gebruiker."
+  },
+  "discount_options": {
+    "message": "Kortingsopties"
+  },
+  "no_discount": {
+    "message": "Geen korting"
+  },
+  "simple_discount": {
+    "message": "Eenvoudige korting"
+  },
+  "tiered_discount": {
+    "message": "Gelaagde korting"
+  },
+  "discount_options_description": {
+    "message": "Kies hoe kortingen voor dit bericht worden afgehandeld"
+  },
+  "discount_amount": {
+    "message": "Kortingsbedrag"
+  },
+  "discount_tiers": {
+    "message": "Kortingslagen"
+  },
+  "add_tier": {
+    "message": "Laag toevoegen"
+  },
+  "min_amount_euro": {
+    "message": "Min bedrag (€)"
+  },
+  "max_amount_euro": {
+    "message": "Max bedrag (€)"
+  },
+  "discount": {
+    "message": "Korting"
+  },
+  "file_type_error": {
+    "message": "Alleen PNG, JPEG en WebP afbeeldingen zijn toegestaan."
+  },
+  "upload_failed": {
+    "message": "Upload mislukt"
+  },
+  "failed_to_upload_file": {
+    "message": "Uploaden van {FILENAME} mislukt"
+  },
+  "photos_optional": {
+    "message": "Foto's (optioneel)"
+  },
+  "existing_photo_alt": {
+    "message": "Bestaande foto {INDEX}"
+  },
+  "new_photo_alt": {
+    "message": "Nieuwe foto {INDEX}"
+  },
+  "add_photo": {
+    "message": "Foto toevoegen"
+  },
+  "photo_upload_info": {
+    "message": "Maximaal {MAXPHOTOS} foto's per bericht. Alleen PNG, JPEG en WebP bestanden onder 2 MiB zijn toegestaan."
+  },
+  "automation_time_range_new_messages_only": {
+    "message": "Alleen nieuwe berichten behandelen"
+  },
+  "automation_smart_offers_title": {
+    "message": "Slimme aanbiedingen"
+  },
+  "automation_smart_offers_description": {
+    "message": "Automatisch reageren op inbox berichten met slimme aanbiedingen"
+  },
+  "automation_fetching_conversations": {
+    "message": "Conversaties ophalen..."
+  },
+  "automation_monitoring": {
+    "message": "Nieuwe conversaties monitoren..."
+  },
+  "automation_conversation_processed": {
+    "message": "Conversatie verwerkt"
+  },
+  "automation_max_acceptations_reached": {
+    "message": "Max acceptaties bereikt voor conversatie"
+  },
+  "automation_max_counter_offers_reached": {
+    "message": "Max tegenaanbiedingen bereikt voor conversatie"
+  },
+  "automation_offers_accepted": {
+    "message": "Geaccepteerd"
+  },
+  "automation_counter_offers": {
+    "message": "Tegenaanbiedingen"
+  },
+  "automation_messages_sent": {
+    "message": "Berichten"
+  },
+  "conversation_checked": {
+    "message": "Conversatie gecontroleerd"
+  },
+  "conversation_skipped": {
+    "message": "Conversatie overgeslagen"
+  },
+  "offer_accepted": {
+    "message": "Aanbieding geaccepteerd"
+  },
+  "counter_offer_sent": {
+    "message": "Tegenaanbieding verstuurd"
+  },
+  "user_rating_too_low": {
+    "message": "Gebruikersbeoordeling te laag"
+  },
+  "user_no_rating": {
+    "message": "Gebruiker heeft geen beoordeling"
+  },
+  "user_is_hated": {
+    "message": "Gebruiker is geblokkeerd"
+  },
+  "user_is_moderator": {
+    "message": "Gebruiker is moderator"
+  },
+  "user_in_ignored_list": {
+    "message": "Gebruiker in negeerlijst"
+  },
+  "no_pending_offer": {
+    "message": "Geen openstaande aanbieding"
+  },
+  "condition_not_met": {
+    "message": "Voorwaarden niet vervuld"
+  },
+  "no_smart_offers_events_found": {
+    "message": "Geen slimme aanbiedingen gebeurtenissen gevonden."
+  },
+  "offer_accepted_automation": {
+    "message": "Aanbieding geaccepteerd automatisering"
+  },
+  "enable_automatic_accept_message": {
+    "message": "Automatisch bericht versturen wanneer een aanbieding wordt geaccepteerd."
+  },
+  "accept_message": {
+    "message": "Acceptatie bericht"
+  },
+  "accept_message_placeholder": {
+    "message": "Hoi @username. Ik heb je aanbieding geaccepteerd! Ga door naar de betaling zodat ik je item zo snel mogelijk kan verzenden."
+  },
+  "counter_offer_automation": {
+    "message": "Tegenaanbieding automatisering"
+  },
+  "enable_counter_offer_message": {
+    "message": "Automatisch bericht versturen bij het doen van een tegenaanbieding"
+  },
+  "counter_offer_message": {
+    "message": "Tegenaanbieding bericht"
+  },
+  "counter_offer_message_placeholder": {
+    "message": "Hoi @username! Bedankt voor je aanbieding. Ik heb een tegenaanbieding gedaan - laat me weten wat je ervan vindt!"
+  },
+  "counter_offer_message_description": {
+    "message": "Dit bericht wordt automatisch verstuurd wanneer je een tegenaanbieding doet. @username wordt vervangen door de gebruikersnaam van de gebruiker."
+  },
+  "automation_no_settings_title": {
+    "message": "Configuratie vereist"
+  },
+  "automation_no_settings_item_likes_description": {
+    "message": "Configureer je item likes automatiseringsinstellingen voordat je start."
+  },
+  "automation_no_settings_smart_offers_description": {
+    "message": "Configureer je slimme aanbiedingen automatiseringsinstellingen voordat je start."
+  },
+  "task_error_not_dotb_connected": {
+    "message": "Het lijkt erop dat je niet verbonden bent met Dotb. Log in en kom terug."
+  },
+  "smart_offers_title": {
+    "message": "Slimme aanbiedingen"
+  },
+  "smart_offers_description": {
+    "message": "Configureer automatische berichten voor aanbieding acceptatie en tegenaanbiedingen"
+  },
+  "operation_cancelled": {
+    "message": "Operatie geannuleerd"
+  },
+  "operation_was_cancelled_by_user": {
+    "message": "De operatie werd geannuleerd door de gebruiker"
+  },
+  "error": {
+    "message": "Fout"
+  },
+  "please_enter_valid_user_id": {
+    "message": "Voer een geldig gebruikers-ID in"
+  },
+  "no_users_found": {
+    "message": "Geen gebruikers gevonden"
+  },
+  "already_following_all": {
+    "message": "Volgt al iedereen"
+  },
+  "operation_completed": {
+    "message": "Operatie voltooid"
+  },
+  "users_processed": {
+    "message": "{COUNT} gebruikers verwerkt"
+  },
+  "something_went_wrong": {
+    "message": "Oeps! Er is iets misgegaan."
+  },
+  "operation_error_occurred": {
+    "message": "Er is een fout opgetreden tijdens de operatie"
+  },
+  "not_following_anyone": {
+    "message": "Je volgt niemand"
+  },
+  "unfollowed_all_users": {
+    "message": "Alle gebruikers die je volgde ontvolgd"
+  },
+  "no_followers_to_follow_back": {
+    "message": "Je hebt geen volgers om terug te volgen"
+  },
+  "all_followers_already_followed": {
+    "message": "Al je volgers worden al teruggevolgd"
+  },
+  "followed_back_all_followers": {
+    "message": "Alle volgers teruggevolgd"
+  },
+  "user_no_followers_or_invalid_id": {
+    "message": "Gebruiker heeft geen volgers of ongeldig gebruikers-ID"
+  },
+  "already_following_all_user_followers": {
+    "message": "Je volgt al alle volgers van deze gebruiker"
+  },
+  "followed_all_user_followers": {
+    "message": "Alle volgers van de opgegeven gebruiker gevolgd"
+  },
+  "user_no_following_or_invalid_id": {
+    "message": "Gebruiker volgt niemand of ongeldig gebruikers-ID"
+  },
+  "already_following_all_user_following": {
+    "message": "Je volgt al alle gebruikers die deze gebruiker volgt"
+  },
+  "followed_all_user_following": {
+    "message": "Alle gebruikers gevolgd die de opgegeven gebruiker volgt"
+  },
+  "unfollowing_all_users": {
+    "message": "Alle gebruikers ontvolgen..."
+  },
+  "following_back_followers": {
+    "message": "Volgers terugvolgen..."
+  },
+  "following_user_followers": {
+    "message": "Volgers van gebruiker volgen..."
+  },
+  "following_user_following": {
+    "message": "Gebruiker volgen volgen..."
+  },
+  "cancel": {
+    "message": "Annuleren"
+  },
+  "unfollow_all_following": {
+    "message": "Alle gevolgden ontvolgen"
+  },
+  "follow_back_all_followers": {
+    "message": "Alle volgers terugvolgen"
+  },
+  "user_id_follow_followers": {
+    "message": "Gebruikers-ID om hun volgers te volgen:"
+  },
+  "auto_fill_tip": {
+    "message": "Tip: Blader naar een gebruikersprofiel (/member/12345) om het gebruikers-ID automatisch in te vullen"
+  },
+  "enter_user_id": {
+    "message": "Gebruikers-ID invoeren"
+  },
+  "follow_all_followers_user": {
+    "message": "Alle volgers van deze gebruiker volgen"
+  },
+  "follow_all_following_user": {
+    "message": "Alle gebruikers volgen die deze gebruiker volgt"
+  },
+  "captcha_dialog_title": {
+    "message": "Captcha gedetecteerd"
+  },
+  "captcha_information_1": {
+    "message": "Er is een CAPTCHA gedetecteerd. Om door te gaan, moet je deze mogelijk handmatig oplossen. Afhankelijk van de actie die je uitvoerde, kan de trigger verschillen."
+  },
+  "captcha_information_2": {
+    "message": "AutoMessage gebruiken? Stuur handmatig een bericht naar een gebruiker om de CAPTCHA te activeren."
+  },
+  "captcha_information_3": {
+    "message": "Bulk bewerken gebruiken? Bewerk handmatig een item om de CAPTCHA te activeren."
+  },
+  "captcha_information_4": {
+    "message": "Een item opnieuw plaatsen? Plaats handmatig een item om de CAPTCHA te activeren."
+  },
+  "more_information": {
+    "message": "Meer informatie"
+  },
+  "columns_price": {
+    "message": "Prijs"
+  },
+  "sort_price": {
+    "message": "Sorteren op prijs"
+  },
+  "sort_asc": {
+    "message": "Laag naar hoog"
+  },
+  "sort_desc": {
+    "message": "Hoog naar laag"
+  },
+  "select_all": {
+    "message": "Alles selecteren"
+  },
+  "select_row": {
+    "message": "Rij selecteren"
+  },
+  "columns_updated_at": {
+    "message": "Bijgewerkt op"
+  },
+  "sort_updated_at": {
+    "message": "Sorteren op laatst opgeslagen"
+  },
+  "sort_date_asc": {
+    "message": "Oudste naar recente"
+  },
+  "sort_date_desc": {
+    "message": "Recente naar oudste"
+  },
+  "data_table_faceted_filter_clear_filters": {
+    "message": "Filters wissen"
+  },
+  "data_table_pagination_selected_rows": {
+    "message": "{SELECTED} van {TOTAL} rij(en) geselecteerd."
+  },
+  "data_table_pagination_rows_per_page": {
+    "message": "Rijen per pagina"
+  },
+  "data_table_pagination_current_page_of_total_pages": {
+    "message": "Pagina {INDEX} van {COUNT}"
+  },
+  "data_table_columns_options": {
+    "message": "Kolommen"
+  },
+  "data_table_toggle_columns": {
+    "message": "Kolommen weergeven/verbergen"
+  },
+  "data_table_reset_columns": {
+    "message": "Standaardinstellingen herstellen"
+  },
+  "action_dialog_title_delete": {
+    "message": "Weet je het zeker?"
+  },
+  "action_dialog_description_delete_backup": {
+    "message": "Deze actie kan niet ongedaan worden gemaakt. Dit zal deze advertentie permanent verwijderen uit je Dotb backup."
+  },
+  "action_cancel": {
+    "message": "Annuleren"
+  },
+  "action_delete": {
+    "message": "Verwijderen"
+  },
+  "action_dialog_description_delete": {
+    "message": "Deze actie kan niet ongedaan worden gemaakt. Dit zal deze advertentie permanent verwijderen."
+  },
+  "2fa_error_description": {
+    "message": "Je account moet 2fa-verificatie uitvoeren. Maak een conceptitem aan om dit te doen."
+  },
+  "2fa_error_open_form": {
+    "message": "Formulier openen"
+  },
+  "error_article_repost_outdated": {
+    "message": "Het lijkt erop dat het opgeslagen artikel verouderd is. Plaats het artikel \"{TITLE}\" eerst opnieuw als concept, werk vervolgens de benodigde velden bij voordat je het opslaat met de Dotb opslagknop. Daarnaast moet je waarschijnlijk de categorie handmatig resetten, omdat Vinted deze heeft bijgewerkt."
+  },
+  "error_outdated_article_open_video": {
+    "message": "Video openen"
+  },
+  "action_repost_item_title": {
+    "message": "Opnieuw plaatsen"
+  },
+  "action_repost_fetching_data": {
+    "message": "Gegevens ophalen..."
+  },
+  "action_repost_reposting_wip": {
+    "message": "Opnieuw plaatsen bezig..."
+  },
+  "action_repost_item_1_modifications_button": {
+    "message": "Editor openen"
+  },
+  "action_repost_item_publish_as_draft": {
+    "message": "Publiceren als concept"
+  },
+  "action_repost_item_delete_after_publish": {
+    "message": "Verwijderen na publicatie"
+  },
+  "add_text_at": {
+    "message": "Tekst toevoegen aan"
+  },
+  "beginning": {
+    "message": "Begin"
+  },
+  "end": {
+    "message": "Einde"
+  },
+  "action_repost_item_submit": {
+    "message": "Opnieuw plaatsen"
+  },
+  "columns_accept_offers_enabled": {
+    "message": "Aanbiedingen accepteren"
+  },
+  "sort_has_accept_offers_enabled": {
+    "message": "Sorteren op aanbiedingen accepteren"
+  },
+  "sort_boolean_asc": {
+    "message": "Ingeschakeld eerst"
+  },
+  "sort_boolean_desc": {
+    "message": "Uitgeschakeld eerst"
+  },
+  "not_saved": {
+    "message": "Niet opgeslagen"
+  },
+  "action_delete_backup": {
+    "message": "Backup verwijderen"
+  },
+  "action_unhide": {
+    "message": "Zichtbaar maken"
+  },
+  "action_hide": {
+    "message": "Verbergen"
+  },
+  "action_edit": {
+    "message": "Bewerken"
+  },
+  "action_publish": {
+    "message": "Publiceren"
+  },
+  "action_repost": {
+    "message": "Opnieuw plaatsen"
+  },
+  "action_refresh": {
+    "message": "Vernieuwen"
+  },
+  "action_save": {
+    "message": "Opslaan"
+  },
+  "columns_brand": {
+    "message": "Merk"
+  },
+  "columns_counter_offer_price": {
+    "message": "Tegenaanbieding"
+  },
+  "sort_counter_offer_price": {
+    "message": "Sorteren op tegenaanbieding"
+  },
+  "sort_number_asc": {
+    "message": "Laagste eerst"
+  },
+  "sort_number_desc": {
+    "message": "Hoogste eerst"
+  },
+  "counter_offer_placeholder": {
+    "message": "Tegenaanbieding"
+  },
+  "failed_to_update_counter_offer": {
+    "message": "Bijwerken van tegenaanbiedingsprijs mislukt"
+  },
+  "columns_custom_status": {
+    "message": "Aangepaste status"
+  },
+  "columns_favourites": {
+    "message": "Favorieten"
+  },
+  "sort_favourites": {
+    "message": "Sorteren op favorieten"
+  },
+  "columns_first_photo_created_at": {
+    "message": "Aangemaakt op"
+  },
+  "sort_first_photo_created_at": {
+    "message": "Sorteren op aangemaakt op"
+  },
+  "sort_id": {
+    "message": "Sorteren op ID"
+  },
+  "columns_impressions": {
+    "message": "Weergaven"
+  },
+  "sort_impressions": {
+    "message": "Sorteren op weergaven"
+  },
+  "columns_last_reposted_at": {
+    "message": "Laatst opnieuw geplaatst op"
+  },
+  "sort_last_reposted_at": {
+    "message": "Sorteren op laatst opnieuw geplaatst"
+  },
+  "columns_last_saved_at": {
+    "message": "Laatst opgeslagen op"
+  },
+  "columns_location": {
+    "message": "Locatie"
+  },
+  "sort_location": {
+    "message": "Sorteren op locatie"
+  },
+  "sort_text_asc": {
+    "message": "A tot Z"
+  },
+  "sort_text_desc": {
+    "message": "Z tot A"
+  },
+  "failed_to_update_location": {
+    "message": "Bijwerken van locatie mislukt"
+  },
+  "location_placeholder": {
+    "message": "Locatie invoeren"
+  },
+  "columns_login": {
+    "message": "Inloggen"
+  },
+  "sort_login": {
+    "message": "Sorteren op inloggen"
+  },
+  "sort_alphabetic_asc": {
+    "message": "A-Z"
+  },
+  "sort_alphabetic_desc": {
+    "message": "Z-A"
+  },
+  "columns_messages_enabled": {
+    "message": "Berichten ingeschakeld"
+  },
+  "sort_has_messages_enabled": {
+    "message": "Sorteren op berichten ingeschakeld"
+  },
+  "columns_messages": {
+    "message": "Berichten"
+  },
+  "sort_messages": {
+    "message": "Sorteren op berichten"
+  },
+  "columns_minimum_offer_amount": {
+    "message": "Min aanbieding"
+  },
+  "sort_minimum_offer_amount": {
+    "message": "Sorteren op min aanbieding"
+  },
+  "minimum_offer_placeholder": {
+    "message": "Min aanbieding"
+  },
+  "failed_to_update_minimum_offer": {
+    "message": "Bijwerken van minimum aanbiedingsbedrag mislukt"
+  },
+  "columns_purchase_price": {
+    "message": "Aankoopprijs"
+  },
+  "sort_purchase_price": {
+    "message": "Sorteren op aankoopprijs"
+  },
+  "purchase_price_placeholder": {
+    "message": "Aankoopprijs"
+  },
+  "failed_to_update_purchase_price": {
+    "message": "Bijwerken van aankoopprijs mislukt"
+  },
+  "columns_reposts_count": {
+    "message": "Herplaatsingen"
+  },
+  "sort_reposts_count": {
+    "message": "Sorteren op herplaatsingen"
+  },
+  "columns_restock_enabled": {
+    "message": "Hervoorraad"
+  },
+  "sort_has_restock_enabled": {
+    "message": "Sorteren op hervoorraad"
+  },
+  "columns_restock_quantity": {
+    "message": "Hervoorraad hoeveelheid"
+  },
+  "sort_restock_quantity": {
+    "message": "Sorteren op hervoorraad hoeveelheid"
+  },
+  "unlimited": {
+    "message": "Onbeperkt"
+  },
+  "columns_saved_at": {
+    "message": "Opgeslagen op"
+  },
+  "sort_saved_at": {
+    "message": "Sorteren op opgeslagen op"
+  },
+  "columns_size": {
+    "message": "Maat"
+  },
+  "columns_sku": {
+    "message": "SKU"
+  },
+  "sort_sku": {
+    "message": "Sorteren op SKU"
+  },
+  "sku_already_exists": {
+    "message": "Deze SKU bestaat al voor je account"
+  },
+  "failed_to_update_sku": {
+    "message": "Bijwerken van SKU mislukt"
+  },
+  "sku_placeholder": {
+    "message": "SKU invoeren"
+  },
+  "columns_status": {
+    "message": "Status"
+  },
+  "columns_title": {
+    "message": "Titel"
+  },
+  "sort_title": {
+    "message": "Sorteren op titel"
+  },
+  "no_title": {
+    "message": "Geen titel"
+  },
+  "columns_views": {
+    "message": "Bekeken"
+  },
+  "sort_views": {
+    "message": "Sorteren op bekeken"
+  },
+  "sort_views_asc": {
+    "message": "Laagste naar hoogste"
+  },
+  "sort_views_desc": {
+    "message": "Hoogste naar laagste"
+  },
+  "search_titles": {
+    "message": "Titels zoeken..."
+  },
+  "search_logins": {
+    "message": "Logins zoeken..."
+  },
+  "search_skus": {
+    "message": "SKUs zoeken..."
+  },
+  "search_locations": {
+    "message": "Locaties zoeken..."
+  },
+  "bulk_edit_title_delete": {
+    "message": "Weet je het zeker?"
+  },
+  "bulk_edit_description_delete_backup": {
+    "message": "Deze actie kan niet ongedaan worden gemaakt. Dit zal deze advertenties permanent verwijderen uit je Dotb backup."
+  },
+  "bulk_edit_description_deleting": {
+    "message": "Verwijderen..."
+  },
+  "bulk_edit_description_delete": {
+    "message": "Deze actie kan niet ongedaan worden gemaakt. Dit zal deze advertenties permanent verwijderen."
+  },
+  "duplicate_repost_error_sold_item_not_saved": {
+    "message": "Je kunt alleen items dupliceren die concept, actief of verborgen zijn. Verwijder de \"{TITLE}\" uit de batch en probeer opnieuw."
+  },
+  "prepare_repost_error_generic": {
+    "message": "Een van de items in de batch kon niet worden geladen. Probeer het later opnieuw."
+  },
+  "bulk_duplicate_title_publish": {
+    "message": "Bulk dupliceren"
+  },
+  "bulk_duplicate_description_publish": {
+    "message": "Dit zal {DUPLICATE} advertenties {COUNT} keer dupliceren."
+  },
+  "duplicate_count_label": {
+    "message": "Aantal duplicaten per item:"
+  },
+  "bulk_duplicate_description_posting": {
+    "message": "Plaatsen..."
+  },
+  "action_duplicate": {
+    "message": "Dupliceren"
+  },
+  "bulk_edit_catalog_title": {
+    "message": "Catalogus details bewerken"
+  },
+  "bulk_edit_loading_items": {
+    "message": "Items laden..."
+  },
+  "bulk_edit_updating_items": {
+    "message": "Items bijwerken..."
+  },
+  "bulk_edit_catalog_operations": {
+    "message": "Bulk bewerking operaties"
+  },
+  "bulk_edit_catalog_tooltip": {
+    "message": "Je kunt alleen catalogus en andere attributen instellen op waarden die aanwezig zijn in de geselecteerde items."
+  },
+  "bulk_edit_catalog": {
+    "message": "Catalogus"
+  },
+  "bulk_edit_select_catalog": {
+    "message": "Catalogus selecteren"
+  },
+  "bulk_edit_brand": {
+    "message": "Merk"
+  },
+  "bulk_edit_select_brand": {
+    "message": "Merk selecteren"
+  },
+  "bulk_edit_color1": {
+    "message": "Kleur 1"
+  },
+  "bulk_edit_select_color": {
+    "message": "Kleur selecteren"
+  },
+  "bulk_edit_color2": {
+    "message": "Kleur 2"
+  },
+  "bulk_edit_size": {
+    "message": "Maat"
+  },
+  "bulk_edit_select_size": {
+    "message": "Maat selecteren"
+  },
+  "bulk_edit_package_size": {
+    "message": "Pakketgrootte"
+  },
+  "bulk_edit_select_package_size": {
+    "message": "Pakketgrootte selecteren"
+  },
+  "bulk_edit_status": {
+    "message": "Status"
+  },
+  "bulk_edit_select_status": {
+    "message": "Status selecteren"
+  },
+  "bulk_edit_attributes": {
+    "message": "Attributen"
+  },
+  "bulk_edit_select_attributes": {
+    "message": "Attributen selecteren"
+  },
+  "bulk_edit_no_attributes": {
+    "message": "Geen attributen gevonden"
+  },
+  "bulk_edit_apply_to_all": {
+    "message": "Op alles toepassen"
+  },
+  "bulk_edit_reset_item": {
+    "message": "Resetten"
+  },
+  "bulk_edit_update_items": {
+    "message": "Bijwerken"
+  },
+  "bulk_edit_action_replace": {
+    "message": "Vervangen"
+  },
+  "bulk_edit_action_append": {
+    "message": "Toevoegen"
+  },
+  "bulk_edit_action_prepend": {
+    "message": "Voorvoegen"
+  },
+  "bulk_edit_action_reset": {
+    "message": "Resetten"
+  },
+  "bulk_edit_field_title": {
+    "message": "Titel"
+  },
+  "bulk_edit_field_description": {
+    "message": "Beschrijving"
+  },
+  "bulk_edit_items_title": {
+    "message": "Items bewerken"
+  },
+  "bulk_edit_mass_operations": {
+    "message": "Massa operaties"
+  },
+  "bulk_edit_action": {
+    "message": "Actie"
+  },
+  "bulk_edit_field": {
+    "message": "Veld"
+  },
+  "bulk_edit_text": {
+    "message": "Tekst"
+  },
+  "bulk_edit_text_placeholder": {
+    "message": "Tekst invoeren..."
+  },
+  "bulk_edit_replacement": {
+    "message": "Vervangen door"
+  },
+  "bulk_edit_replacement_placeholder": {
+    "message": "Vervangtekst..."
+  },
+  "bulk_edit_apply": {
+    "message": "Toepassen"
+  },
+  "action_export_item_title": {
+    "message": "Items exporteren"
+  },
+  "action_export_item_description": {
+    "message": "Exporteer de geselecteerde items als een JSON bestand. Je kunt dit bestand vervolgens importeren in Google Sheets met de DotB plugin."
+  },
+  "action_export_item_checkout_doc": {
+    "message": "Bekijk de documentatie voor gedetailleerde instructies."
+  },
+  "action_export_wip": {
+    "message": "Exporteren..."
+  },
+  "action_export_item_export": {
+    "message": "Exporteren"
+  },
+  "data_table_bulk_edit_actions": {
+    "message": "Bulk acties"
+  },
+  "action_export": {
+    "message": "Exporteren"
+  },
+  "action_edit_items_title_desc": {
+    "message": "Titel/Beschrijving bewerken"
+  },
+  "action_edit_catalog": {
+    "message": "Catalogus bewerken"
+  },
+  "label_menu_automations_actions": {
+    "message": "Automatiseringen"
+  },
+  "action_restocker": {
+    "message": "Hervoorraad"
+  },
+  "action_messages_enabled": {
+    "message": "Berichten ingeschakeld"
+  },
+  "action_messages_items_title": {
+    "message": "Berichten"
+  },
+  "action_messages_items_description": {
+    "message": "Schakel automatisering van berichten in of uit voor geselecteerde items"
+  },
+  "action_messages_table_title": {
+    "message": "Titel"
+  },
+  "action_messages_table_enabled": {
+    "message": "Ingeschakeld"
+  },
+  "yes": {
+    "message": "Ja"
+  },
+  "no": {
+    "message": "Nee"
+  },
+  "action_messages_items_submit": {
+    "message": "Bijwerken"
+  },
+  "action_price_item_lower": {
+    "message": "Verlagen"
+  },
+  "action_price_item_raise": {
+    "message": "Verhogen"
+  },
+  "action_price_item_set": {
+    "message": "Instellen"
+  },
+  "action_price_items_title": {
+    "message": "Prijs aanpassingen"
+  },
+  "action_price_item_modification": {
+    "message": "Aanpassen..."
+  },
+  "action_price_item_subtitle": {
+    "message": "Aanpassingen"
+  },
+  "action_price_table_title": {
+    "message": "Titel"
+  },
+  "action_price_table_price": {
+    "message": "Prijs"
+  },
+  "action_price_table_new_price": {
+    "message": "Nieuwe prijs"
+  },
+  "action_price_item_submit": {
+    "message": "Aanpassen"
+  },
+  "bulk_edit_title_publish": {
+    "message": "Bulk publiceren"
+  },
+  "bulk_edit_description_publish": {
+    "message": "Dit zal {COUNT} advertenties publiceren."
+  },
+  "bulk_edit_description_publishing": {
+    "message": "Publiceren..."
+  },
+  "prepare_repost_error_sold_item_not_saved_on_dotb": {
+    "message": "Je kunt alleen verkochte items opnieuw plaatsen die opgeslagen zijn vanuit Dotb. Verwijder de \"{TITLE}\" uit de batch. Verkochte items die niet opgeslagen zijn vanuit Dotb moeten gedupliceerd en ingevuld worden met het Vinted formulier."
+  },
+  "add_text_placeholder": {
+    "message": "Wat tekst of emoji 🐯 ..."
+  },
+  "action_restocker_items_title": {
+    "message": "Hervoorraad"
+  },
+  "action_restocker_table_title": {
+    "message": "Titel"
+  },
+  "action_restocker_table_enabled": {
+    "message": "Ingeschakeld"
+  },
+  "action_restocker_table_quantity": {
+    "message": "Hoeveelheid"
+  },
+  "action_restocker_items_submit": {
+    "message": "Bijwerken"
+  },
+  "bulk_edit_title_save": {
+    "message": "Bulk opslaan"
+  },
+  "bulk_edit_description_save": {
+    "message": "Dit zal {COUNT} advertenties opslaan."
+  },
+  "bulk_edit_description_saving": {
+    "message": "Opslaan..."
+  },
+  "extra_searchs": {
+    "message": "Zoekopdrachten"
+  },
+  "sold_but_inactive": {
+    "message": "Verkocht maar inactief"
+  },
+  "sold_filter_tooltip_1": {
+    "message": "Wanneer je een item opnieuw wilt plaatsen dat je al hebt verkocht."
+  },
+  "sold_filter_tooltip_2": {
+    "message": "Controleer op verkochte status als er een actief item is met dezelfde titel."
+  },
+  "repost_filter": {
+    "message": "Herplaatsingsfilter"
+  },
+  "repost_filter_tooltip_1": {
+    "message": "Je moet de oudste items eerst opnieuw plaatsen."
+  },
+  "repost_filter_tooltip_2": {
+    "message": "Pas een filter toe voor actieve status en sorteer op aanmaakdatum."
+  },
+  "import_items_error_invalid_headers": {
+    "message": "Ongeldige headers in CSV bestand"
+  },
+  "import_items_error_vinted": {
+    "message": "Onbekende fout"
+  },
+  "import_items_button": {
+    "message": "Items importeren"
+  },
+  "import_items_title": {
+    "message": "Items importeren"
+  },
+  "import_items_label_csv": {
+    "message": "CSV bestand (Dotb of Shopify formaat)"
+  },
+  "import_items_wip": {
+    "message": "Importeren bezig..."
+  },
+  "import_errors": {
+    "message": "Import fouten:"
+  },
+  "import_items_submit": {
+    "message": "Importeren"
+  },
+  "search_simple": {
+    "message": "Eenvoudig"
+  },
+  "search_advanced": {
+    "message": "Geavanceerd"
+  },
+  "datatable_toolbar_filter_title": {
+    "message": "Titels filteren..."
+  },
+  "data_table_toolbar_status": {
+    "message": "Status"
+  },
+  "created_at": {
+    "message": "Aangemaakt op"
+  },
+  "reset_filters": {
+    "message": "Resetten"
+  },
+  "load_backup_button": {
+    "message": "Backup laden"
+  },
+  "load_backup_loading": {
+    "message": "Laden..."
+  },
+  "load_backup_loaded": {
+    "message": "geladen"
+  },
+  "load_backup_not_loaded": {
+    "message": "niet geladen"
+  },
+  "data_table_no_results": {
+    "message": "Geen resultaten."
+  },
+  "fetch_dressing_error": {
+    "message": "We konden je advertenties niet ophalen. Probeer het later opnieuw."
+  },
+  "dressing_fetching_data": {
+    "message": "Gegevens ophalen..."
+  },
+  "image_editor_navigation_frame": {
+    "message": "Kader"
+  },
+  "image_editor_navigation_crop": {
+    "message": "Bijsnijden"
+  },
+  "image_editor_navigation_rotate": {
+    "message": "Roteren"
+  },
+  "image_editor_navigation_skew": {
+    "message": "Scheeftrekken"
+  },
+  "image_editor_navigation_adjust": {
+    "message": "Aanpassen"
+  },
+  "image_editor_navigation_save": {
+    "message": "Opslaan"
+  },
+  "image_editor_navigation_upload": {
+    "message": "Uploaden"
+  },
+  "image_editor_navigation_download": {
+    "message": "Downloaden"
+  },
+  "image_editor_navigation_rotate_right": {
+    "message": "Rechtsom draaien"
+  },
+  "image_editor_navigation_rotate_left": {
+    "message": "Linksom draaien"
+  },
+  "image_editor_navigation_flip_horizontal": {
+    "message": "Horizontaal spiegelen"
+  },
+  "image_editor_navigation_flip_vertical": {
+    "message": "Verticaal spiegelen"
+  },
+  "image_editor_navigation_brightness": {
+    "message": "Helderheid"
+  },
+  "image_editor_navigation_contrast": {
+    "message": "Contrast"
+  },
+  "image_editor_navigation_saturation": {
+    "message": "Verzadiging"
+  },
+  "image_editor_navigation_skew_x": {
+    "message": "X scheeftrekken"
+  },
+  "image_editor_navigation_skew_y": {
+    "message": "Y scheeftrekken"
+  },
+  "image_editor_navigation_simple_frame_size": {
+    "message": "Eenvoudige kadergrootte"
+  },
+  "image_editor_navigation_simple_2_frame_size": {
+    "message": "Eenvoudig kader verticaal: {VERTICAL}%, horizontaal: {HORIZONTAL}%"
+  },
+  "image_editor_utils_date": {
+    "message": "Datum"
+  },
+  "image_editor_utils_preset": {
+    "message": "Aanpassingen"
+  },
+  "image_editor_utils_title": {
+    "message": "Titel"
+  },
+  "action_dialog_description_delete_conversation": {
+    "message": "Deze actie kan niet ongedaan worden gemaakt. Dit zal deze conversatie permanent verwijderen."
+  },
+  "inbox_item_note_form_schema_note_error": {
+    "message": "Notitie moet tussen 1 en 400 karakters zijn"
+  },
+  "action_inbox_note_title": {
+    "message": "Notitie plaatsen..."
+  },
+  "action_inbox_note_label": {
+    "message": "Notitie"
+  },
+  "action_inbox_note_placeholder": {
+    "message": "Schrijf een privé notitie over deze conversatie..."
+  },
+  "action_inbox_note_submit": {
+    "message": "Verzenden"
+  },
+  "action_inbox_note_reset": {
+    "message": "Formulier resetten"
+  },
+  "toast_error": {
+    "message": "Fout"
+  },
+  "toast_delete_conversation_error": {
+    "message": "Kon conversatie niet verwijderen. Probeer het later opnieuw."
+  },
+  "toast_refresh_conversation_error": {
+    "message": "Kon conversatie niet vernieuwen. Probeer het later opnieuw."
+  },
+  "action_see": {
+    "message": "Bekijken"
+  },
+  "action_note": {
+    "message": "Notitie"
+  },
+  "columns_custom_labels": {
+    "message": "Labels"
+  },
+  "columns_last_event": {
+    "message": "Laatste gebeurtenis"
+  },
+  "columns_extra_status": {
+    "message": "Status"
+  },
+  "inbox_column_set_status": {
+    "message": "+ Status instellen"
+  },
+  "columns_items": {
+    "message": "Items"
+  },
+  "columns_opposite_user": {
+    "message": "Andere gebruiker"
+  },
+  "sort_opposite_user": {
+    "message": "Sorteren op gebruiker"
+  },
+  "bulk_edit_description_delete_conversations": {
+    "message": "Deze actie kan niet ongedaan worden gemaakt. Dit zal deze conversaties permanent verwijderen."
+  },
+  "toast_refresh_conversations_error": {
+    "message": "Kon conversaties niet vernieuwen. Probeer het later opnieuw."
+  },
+  "data_table_bulk_actions": {
+    "message": "Acties"
+  },
+  "inbox_reloading_messages": {
+    "message": "Inbox herladen..."
+  },
+  "inbox_reloading_description": {
+    "message": "Dit kan even duren."
+  },
+  "inbox_reloaded_success": {
+    "message": "Inbox succesvol herladen."
+  },
+  "fetch_inbox_error": {
+    "message": "We konden je conversaties niet ophalen. Probeer het later opnieuw."
+  },
+  "data_table_toolbar_custom_statuses": {
+    "message": "Aangepaste status"
+  },
+  "data_table_toolbar_extra_status": {
+    "message": "Status"
+  },
+  "reload_inbox_button": {
+    "message": "Inbox herladen"
+  },
+  "inbox_reload_messages_description": {
+    "message": "Standaard worden maximaal 10 pagina's geladen, met elke pagina 100 conversaties."
+  },
+  "inbox_maximum_page": {
+    "message": "Max pagina's"
+  },
+  "inbox_reload_button": {
+    "message": "Herladen"
+  },
+  "inbox_filterable_search": {
+    "message": "Zoeken..."
+  },
+  "inbox_item_extra_status_backlog": {
+    "message": "backlog"
+  },
+  "inbox_item_extra_status_todo": {
+    "message": "todo"
+  },
+  "inbox_item_extra_status_in_progress": {
+    "message": "bezig"
+  },
+  "inbox_item_extra_status_done": {
+    "message": "klaar"
+  },
+  "inbox_item_extra_status_cancelled": {
+    "message": "geannuleerd"
+  },
+  "inbox_fetching_conversations": {
+    "message": "Conversaties ophalen..."
+  },
+  "toast_download_shipping_label_error": {
+    "message": "Kon verzendlabel niet downloaden. Probeer het later opnieuw."
+  },
+  "toast_info": {
+    "message": "Info"
+  },
+  "toast_download_shipping_label_crop_info": {
+    "message": "Dit verzendlabel ondersteunt nog geen bijsnijden. Het volledige label wordt gedownload."
+  },
+  "label_button_tooltip": {
+    "message": "Download het Vinted label met een duidelijkere, gebruiksvriendelijke bestandsnaam gebaseerd op itemdetails en SKU/locatie instellingen in Dotb."
+  },
+  "label_button_crop_tooltip": {
+    "message": "Download het Vinted label met een gebruiksvriendelijke naam, automatisch bijgesneden naar 10x15 cm (A6) labels als ondersteund door de vervoerder."
+  },
+  "item_status_backup": {
+    "message": "backup"
+  },
+  "item_status_active": {
+    "message": "actief"
+  },
+  "item_status_reserved": {
+    "message": "gereserveerd"
+  },
+  "item_status_draft": {
+    "message": "concept"
+  },
+  "item_status_delayed_publication": {
+    "message": "uitgesteld"
+  },
+  "item_status_sold": {
+    "message": "verkocht"
+  },
+  "item_status_hidden": {
+    "message": "verborgen"
+  },
+  "item_custom_status_shadowed": {
+    "message": "schaduw"
+  },
+  "item_custom_status_reposted": {
+    "message": "herplaatst"
+  },
+  "transaction_user_status_failed": {
+    "message": "mislukt"
+  },
+  "transaction_user_status_needs_action": {
+    "message": "actie vereist"
+  },
+  "transaction_user_status_waiting": {
+    "message": "wachtend"
+  },
+  "transaction_user_status_completed": {
+    "message": "voltooid"
+  },
+  "csv_title": {
+    "message": "titel"
+  },
+  "csv_transaction_status": {
+    "message": "transactiestatus"
+  },
+  "csv_price": {
+    "message": "prijs"
+  },
+  "csv_date": {
+    "message": "datum"
+  },
+  "csv_updated_at": {
+    "message": "transactiestatus bijgewerkt op"
+  },
+  "csv_carrier_name": {
+    "message": "vervoerdernaam"
+  },
+  "csv_country_code": {
+    "message": "landcode"
+  },
+  "csv_country_vat_rate": {
+    "message": "land btw tarief"
+  },
+  "csv_thumbnail_url": {
+    "message": "miniatuur url"
+  },
+  "csv_skus": {
+    "message": "skus"
+  },
+  "csv_locations": {
+    "message": "locaties"
+  },
+  "custom_inbox_list_item_status_unread": {
+    "message": "ongelezen"
+  },
+  "custom_inbox_list_item_status_no_items": {
+    "message": "geen items"
+  },
+  "custom_inbox_list_item_status_deleted_user": {
+    "message": "verwijderde gebruiker"
+  },
+  "custom_inbox_list_item_status_has_note": {
+    "message": "notitie"
+  },
+  "limits_dialog_title": {
+    "message": "Limieten bereikt"
+  },
+  "limits_information_reposts": {
+    "message": "Je hebt de herplaatsingslimiet voor je huidige plan bereikt."
+  },
+  "limits_information_auto_messages": {
+    "message": "Je hebt de automatische berichtenlimiet voor je huidige plan bereikt."
+  },
+  "limits_dialog_upgrade": {
+    "message": "Plan upgraden"
+  },
+  "limits_dialog_dashboard": {
+    "message": "Dashboard"
+  },
+  "action_feedback_order_completed_title": {
+    "message": "Succes!"
+  },
+  "action_feedback_order_completed_description": {
+    "message": "Feedback succesvol verzonden"
+  },
+  "action_feedback_order_title": {
+    "message": "Feedback geven aan {COUNT} bestellingen"
+  },
+  "action_feedback_order_posting_feedback": {
+    "message": "Feedback plaatsen..."
+  },
+  "toast_download_shipping_label_error_please_report": {
+    "message": "Download van verzendlabel mislukt. Open de console en rapporteer het probleem."
+  },
+  "action_transaction_loaded": {
+    "message": "Transactie geladen"
+  },
+  "action_load_transaction": {
+    "message": "Transactie laden"
+  },
+  "action_get_shipping_label": {
+    "message": "Verzendlabel ophalen"
+  },
+  "action_get_shipping_label_crop": {
+    "message": "Verzendlabel bijgesneden ophalen"
+  },
+  "action_leave_feedback": {
+    "message": "Feedback achterlaten"
+  },
+  "not_loaded": {
+    "message": "Niet geladen"
+  },
+  "columns_carrier_name": {
+    "message": "Vervoerdernaam"
+  },
+  "buyer_deleted": {
+    "message": "Koper verwijderd"
+  },
+  "columns_country_code": {
+    "message": "Landcode"
+  },
+  "columns_country_vat_rate": {
+    "message": "Land BTW tarief"
+  },
+  "columns_country": {
+    "message": "Land"
+  },
+  "columns_date": {
+    "message": "Datum"
+  },
+  "sort_date": {
+    "message": "Sorteren op datum"
+  },
+  "columns_has_feedback": {
+    "message": "Heeft feedback"
+  },
+  "sort_has_feedback": {
+    "message": "Sorteren op feedback"
+  },
+  "columns_locations": {
+    "message": "Locaties"
+  },
+  "columns_skus": {
+    "message": "SKUs"
+  },
+  "columns_transaction_status_updated_at": {
+    "message": "Transactie laatst bijgewerkt op"
+  },
+  "columns_transaction_status": {
+    "message": "Transactiestatus"
+  },
+  "toast_shipping_label_error_please_report": {
+    "message": "Verzendlabel genereren mislukt. Open de console en rapporteer het probleem."
+  },
+  "action_download_labels_title": {
+    "message": "Labels downloaden"
+  },
+  "action_download_fetching_data": {
+    "message": "Gegevens ophalen..."
+  },
+  "action_download_downloading": {
+    "message": "Downloaden..."
+  },
+  "action_download_labels_summary": {
+    "message": "Dit zal {ORDER} verzendlabel bestellen en een totaal van {DOWNLOAD} verzendlabel downloaden."
+  },
+  "action_download_labels_crop": {
+    "message": "Labels bijsnijden (alleen PDF)"
+  },
+  "action_download_labels_some_carriers_require_options": {
+    "message": "Sommige labels vereisen opties"
+  },
+  "action_download_labels_drop_off": {
+    "message": "Afgiftepunt"
+  },
+  "action_download_labels_label_type": {
+    "message": "Labeltype"
+  },
+  "action_feedback_order_posting_feedbacks": {
+    "message": "Feedback plaatsen..."
+  },
+  "action_feedback_orders_completed_title": {
+    "message": "Succes!"
+  },
+  "toast_shipping_label_success_feedback": {
+    "message": "Feedback succesvol verzonden"
+  },
+  "action_load_transactions": {
+    "message": "Transacties laden"
+  },
+  "action_csv_export": {
+    "message": "Exporteren naar CSV"
+  },
+  "action_csv_download_shipping_labels": {
+    "message": "Verzendlabels genereren en downloaden"
+  },
+  "action_leave_feedbacks": {
+    "message": "Feedback achterlaten"
+  },
+  "date": {
+    "message": "Datum"
+  },
+  "settings_feedback_form_loading": {
+    "message": "Vorige instellingen laden..."
+  },
+  "settings_feedback_form_message_label": {
+    "message": "Feedback bericht"
+  },
+  "settings_feedback_form_message_placeholder": {
+    "message": "Alles is perfect! 👍"
+  },
+  "settings_feedback_form_message_description": {
+    "message": "Je feedback bericht"
+  },
+  "settings_feedback_form_extra_message_label": {
+    "message": "Extra bericht"
+  },
+  "settings_feedback_form_submit": {
+    "message": "Verzenden"
+  },
+  "settings_feedback_form_reset": {
+    "message": "Formulier resetten"
+  },
+  "fetch_orders_error": {
+    "message": "We konden je bestellingen niet ophalen. Probeer het later opnieuw."
+  },
+  "dressing_fetching_orders": {
+    "message": "Bestellingen ophalen..."
+  },
+  "panel_auth_card_password_min_length": {
+    "message": "Wachtwoord moet minimaal 8 karakters zijn"
+  },
+  "panel_auth_card_password_max_length": {
+    "message": "Wachtwoord mag maximaal 72 karakters zijn"
+  },
+  "panel_auth_card_invalid_email_or_password": {
+    "message": "Ongeldig e-mail of wachtwoord"
+  },
+  "panel_auth_card_title": {
+    "message": "Dotb inloggen"
+  },
+  "panel_auth_card_description": {
+    "message": "Voer je e-mail in om in te loggen op je account"
+  },
+  "panel_auth_card_email_label": {
+    "message": "E-mail"
+  },
+  "panel_auth_card_email_placeholder": {
+    "message": "m@voorbeeld.com"
+  },
+  "panel_auth_card_password_label": {
+    "message": "Wachtwoord"
+  },
+  "panel_auth_card_forgot_password": {
+    "message": "Wachtwoord vergeten?"
+  },
+  "panel_auth_card_login": {
+    "message": "Inloggen"
+  },
+  "panel_auth_card_login_via_website": {
+    "message": "Inloggen via website"
+  },
+  "panel_auth_card_no_account_yet": {
+    "message": "Nog geen account?"
+  },
+  "panel_auth_card_sign_up": {
+    "message": "Aanmelden"
+  },
+  "panel_duplicate_card_description_1": {
+    "message": "Dit Vinted account is al gekoppeld aan een Dotb account. Je kunt hetzelfde Vinted account niet koppelen aan meerdere Dotb accounts."
+  },
+  "panel_duplicate_card_description_2": {
+    "message": "Log uit en log in met het Dotb account dat gekoppeld is aan dit Vinted account."
+  },
+  "panel_duplicate_card_description_3": {
+    "message": "Als je geen toegang hebt tot dit Dotb account, neem dan contact op met ondersteuning."
+  },
+  "duplicate_card_support": {
+    "message": "Ondersteuning"
+  },
+  "duplicate_card_logout": {
+    "message": "uitloggen"
+  },
+  "panel_menu_smart_dressing": {
+    "message": "Garderobe"
+  },
+  "panel_menu_inbox": {
+    "message": "Inbox"
+  },
+  "panel_menu_automations": {
+    "message": "Automatiseringen"
+  },
+  "panel_menu_orders": {
+    "message": "Bestellingen"
+  },
+  "panel_menu_restocker": {
+    "message": "Hervoorraad"
+  },
+  "panel_menu_bulk_follow": {
+    "message": "Bulk volgen"
+  },
+  "panel_menu_settings": {
+    "message": "Instellingen"
+  },
+  "panel_menu_dashboard": {
+    "message": "Dashboard"
+  },
+  "panel_menu_tools": {
+    "message": "Hulpmiddelen"
+  },
+  "panel_menu_affiliate": {
+    "message": "Affiliate programma"
+  },
+  "panel_menu_vinted_fee_calculator": {
+    "message": "Vinted kosten calculator"
+  },
+  "panel_menu_shopify_to_vinted": {
+    "message": "Shopify naar Vinted CSV converter"
+  },
+  "panel_menu_smart_support": {
+    "message": "Ondersteuning"
+  },
+  "panel_menu_logout": {
+    "message": "Uitloggen"
+  },
+  "support_dialog_title": {
+    "message": "Ondersteuning"
+  },
+  "support_current_version": {
+    "message": "Huidige versie:"
+  },
+  "support_latest_version": {
+    "message": "Nieuwste versie:"
+  },
+  "support_update_note": {
+    "message": "Als je niet de nieuwste versie gebruikt, kun je Dotb verwijderen en opnieuw installeren om het bij te werken."
+  },
+  "support_dialog_explore": {
+    "message": "Verken onze uitgebreide handleidingen op de"
+  },
+  "support_dialog_documentation_website": {
+    "message": "documentatie website"
+  },
+  "support_dialog_having_an_issue": {
+    "message": "Heb je een probleem? Bekijk de "
+  },
+  "support_dialog_troubleshooting_guide": {
+    "message": "probleemoplossingshandleiding"
+  },
+  "support_dialog_website_chat_with_us": {
+    "message": "Je kunt ook direct met ons chatten op onze"
+  },
+  "support_dialog_website_chat": {
+    "message": "website chat"
+  },
+  "support_dialog_join_community": {
+    "message": "Word lid van onze gemeenschap op onze"
+  },
+  "support_dialog_join_community_to_ask": {
+    "message": "om vragen te stellen en ondersteuning te krijgen."
+  },
+  "panel_unlogged_vinted_card_description": {
+    "message": "Log eerst in op je Vinted account om de dotb extensie te kunnen gebruiken."
+  },
+  "panel_unlogged_vinted_card_login": {
+    "message": "Inloggen"
+  },
+  "panel_unsubscribed_card_description": {
+    "message": "Abonneer je op een plan of activeer de proefperiode om de dotb extensie te kunnen gebruiken."
+  },
+  "panel_unsubscribed_card_description_2": {
+    "message": "Als je al een abonnement hebt, kun je proberen uit te loggen en opnieuw in te loggen. Als het probleem aanhoudt, neem contact op met ondersteuning."
+  },
+  "panel_unsubscribed_vinted_card_login": {
+    "message": "Abonneren"
+  },
+  "panel_unsubscribed_vinted_card_logout": {
+    "message": "Uitloggen"
+  },
+  "order": {
+    "message": "Bestelling"
+  },
+  "restocker": {
+    "message": "Hervoorraad"
+  },
+  "loading_previous_settings": {
+    "message": "Vorige instellingen laden..."
+  },
+  "no_items_to_restock": {
+    "message": "Het lijkt erop dat je geen items hebt geconfigureerd om opnieuw op voorraad te zetten. Ga naar je garderobe, voeg wat toe en vernieuw deze pagina."
+  },
+  "refresh_page": {
+    "message": "Pagina vernieuwen"
+  },
+  "restocker_settings_form_subtitle": {
+    "message": "Configureer hoe Dotb verkochte advertenties opnieuw plaatst."
+  },
+  "action_restocker_table_items": {
+    "message": "Items"
+  },
+  "restocker_settings_form_delay_label": {
+    "message": "Vertraging voor opnieuw plaatsen"
+  },
+  "restocker_settings_form_delay_description": {
+    "message": "Hoelang wachten in minuten voordat een verkochte advertentie opnieuw wordt geplaatst."
+  },
+  "restocker_settings_form_backlog_orders_label": {
+    "message": "Backlog bestellingen"
+  },
+  "restocker_settings_form_backlog_orders_description": {
+    "message": "Hoeveel eerdere bestellingen moeten worden gecontroleerd voordat realtime wordt gegaan."
+  },
+  "restocker_settings_form_repost_settings_label": {
+    "message": "Herplaatsing instellingen"
+  },
+  "actions": {
+    "message": "Acties"
+  },
+  "restocker_settings_form_repost_add_repost_settings": {
+    "message": "Herplaatsing instellingen toevoegen"
+  },
+  "restocker_settings_form_repost_settings_description": {
+    "message": "Aanpassingen om toe te passen op het opnieuw geplaatste item. Het wordt aanbevolen om evenveel aanpassingen voor te bereiden als het aantal items dat je verwacht te verkopen."
+  },
+  "restocker_settings_form_submit": {
+    "message": "Hervoorraad starten"
+  },
+  "reset_form": {
+    "message": "Formulier resetten"
+  },
+  "tracking_event_restock": {
+    "message": "Hervoorraad"
+  },
+  "restocker_tracking": {
+    "message": "Aantal hervoorraden"
+  },
+  "max_acceptations_reached": {
+    "message": "Maximum acceptaties bereikt"
+  },
+  "max_counter_offers_reached": {
+    "message": "Maximum tegenaanbiedingen bereikt"
+  },
+  "accept_message_description": {
+    "message": "Dit bericht wordt automatisch verzonden wanneer iemand uw aanbod accepteert. @username wordt vervangen door de gebruikersnaam van de gebruiker."
+  },
+  "counter_offer_limits": {
+    "message": "Tegenaanbieding limieten"
+  },
+  "counter_offers_per": {
+    "message": "tegenaanbiedingen per"
+  },
+  "days_period": {
+    "message": "dagen"
+  },
+  "counter_offer_limits_description": {
+    "message": "Beperk het aantal tegenaanbiedingen dat aan elke gebruiker wordt gedaan binnen een specifieke tijdsperiode. Na het bereiken van de limiet, wacht tot de periode reset voordat je nieuwe tegenaanbiedingen doet aan dezelfde gebruiker."
+  },
+  "accepted_offer_limits": {
+    "message": "Geaccepteerde aanbod limieten"
+  },
+  "accepted_offers_per": {
+    "message": "geaccepteerde aanbiedingen per"
+  },
+  "accepted_offer_limits_description": {
+    "message": "Beperk het aantal geaccepteerde aanbiedingen dat per gebruiker wordt verwerkt binnen een specifieke tijdsperiode. Na het bereiken van de limiet, wacht tot de periode reset voordat je meer geaccepteerde aanbiedingen van dezelfde gebruiker verwerkt."
+  },
+  "action_smart_offers": {
+    "message": "Slimme Aanbiedingen"
+  },
+  "action_smart_offers_title": {
+    "message": "Slimme Aanbiedingen"
+  },
+  "enable_accept_offers": {
+    "message": "Aanbiedingen accepteren inschakelen"
+  },
+  "min_offer_percentage": {
+    "message": "Min. Aanbod"
+  },
+  "counter_offer_percentage": {
+    "message": "Tegenaanbod"
+  },
+  "action_price_round_label": {
+    "message": "Afronding"
+  },
+  "action_smart_offers_table_title": {
+    "message": "Titel"
+  },
+  "action_smart_offers_table_price": {
+    "message": "Prijs"
+  },
+  "action_smart_offers_table_enabled": {
+    "message": "Ingeschakeld"
+  },
+  "action_smart_offers_table_min_offer": {
+    "message": "Min. Aanbod"
+  },
+  "action_smart_offers_table_counter_offer": {
+    "message": "Tegenaanbod"
+  },
+  "action_smart_offers_updating": {
+    "message": "Bijwerken..."
+  },
+  "action_smart_offers_submit": {
+    "message": "Bijwerken"
+  },
+  "automations_local_warning": {
+    "message": "Automatiseringen draaien lokaal in je browser. Als je deze pagina sluit, stoppen ze met draaien."
+  },
+  "automation_feature_not_available": {
+    "message": "Functie niet beschikbaar"
+  },
+  "automation_upgrade_required": {
+    "message": "Deze functie is niet beschikbaar in je abonnement. Als je al hebt geüpgraded, vernieuw dan de automatiseringspagina."
+  },
+  "columns_transaction_id": {
+    "message": "Transactie-ID"
+  },
+  "sort_transaction_id": {
+    "message": "Sorteer op transactie-ID"
+  },
+  "action_download_labels_annotate": {
+    "message": "Schrijf extra informatie op de etiketten (alleen PDF)"
+  },
+  "loading_items": {
+    "message": "Items laden..."
+  },
+  "smart_offers_no_items": {
+    "message": "Geen items met slimme aanbiedingen ingeschakeld gevonden. Configureer slimme aanbiedingen in je kledingkast om ze hier te zien."
+  },
+  "title": {
+    "message": "Titel"
+  },
+  "sku": {
+    "message": "SKU"
+  },
+  "price": {
+    "message": "Prijs"
+  },
+  "min_offer": {
+    "message": "Min. bod"
+  },
+  "counter_offer": {
+    "message": "Tegenbod"
+  },
+  "refresh": {
+    "message": "Vernieuwen"
+  },
+  "global_offer_settings": {
+    "message": "Globale aanbiedingsinstellingen"
+  },
+  "enable_global_offer_settings": {
+    "message": "Globale automatiseringsinstellingen voor aanbiedingen inschakelen"
+  },
+  "global_offer_settings_description": {
+    "message": "Standaard acceptatie-/tegenbodpercentages globaal configureren in plaats van per item"
+  },
+  "warning": {
+    "message": "Waarschuwing"
+  },
+  "global_settings_override_warning": {
+    "message": "Wanneer globale instellingen zijn ingeschakeld, worden per-item tegenbodinstellingen genegeerd. De globale percentages worden gebruikt voor alle items."
+  },
+  "offer_type": {
+    "message": "Aanbiedingstype"
+  },
+  "simple_settings": {
+    "message": "Eenvoudige instellingen"
+  },
+  "tiered_by_price": {
+    "message": "Gelaagd per prijsklasse"
+  },
+  "offer_type_description": {
+    "message": "Kies eenvoudige percentages of prijsgebaseerde niveaus"
+  },
+  "enable_offer_accept_automation": {
+    "message": "Automatische acceptatie van aanbiedingen inschakelen"
+  },
+  "offer_accept_automation_description": {
+    "message": "Aanbiedingen automatisch accepteren op basis van uw geconfigureerde instellingen en drempels"
+  },
+  "enable_counter_offer_automation": {
+    "message": "Automatische tegenbiedingen inschakelen"
+  },
+  "counter_offer_automation_description": {
+    "message": "Automatisch tegenbiedingen doen op basis van uw geconfigureerde instellingen en drempels"
+  },
+  "simple_global_settings": {
+    "message": "Eenvoudige globale instellingen"
+  },
+  "accept_offer_percentage": {
+    "message": "Aanbiedingen accepteren met % korting"
+  },
+  "accept_offer_percentage_description": {
+    "message": "Aanbiedingen automatisch accepteren met dit % korting of minder (bijv. 15% = aanbiedingen met 15% korting accepteren)"
+  },
+  "counter_offer_percentage_description": {
+    "message": "Tegenbod doen met dit % korting wanneer aanbieding acceptatiedrempel overschrijdt (bijv. 15% = tegenbod met 15% korting)"
+  },
+  "tiered_global_settings": {
+    "message": "Gelaagde globale instellingen"
+  },
+  "accept_discount": {
+    "message": "% korting accepteren"
+  },
+  "counter_discount": {
+    "message": "% korting tegenbod"
+  },
+  "settings_saved": {
+    "message": "Instellingen opgeslagen"
+  },
+  "smart_offers_settings_saved_description": {
+    "message": "Uw instellingen voor slimme aanbiedingen automatisering zijn succesvol opgeslagen."
+  },
+  "failed_to_save_settings": {
+    "message": "Kan instellingen niet opslaan. Probeer het opnieuw."
+  },
+  "message_must_be_between_min_and_max_characters": {
+    "message": "Bericht moet tussen {MIN} en {MAX} tekens zijn"
+  },
+  "see_template_examples": {
+    "message": "See more advanced templates here"
+  },
+  "panel_menu_message_template": {
+    "message": "Berichtsjablonen voorbeeld"
+  },
+  "support_dialog_check_announcements": {
+    "message": "Problemen ondervinden? Bekijk onze aankondigingenpagina voor actuele problemen en servicestatus."
+  },
+  "support_dialog_view_announcements": {
+    "message": "Aankondigingen bekijken"
+  },
+  "error_article_repost_title_issue": {
+    "message": "Titelwijziging probleem voor artikel {TITLE}. Vinted staat bepaalde emoji's of herhaalde leestekens (bijv. ..., ?.\\!) niet toe. Pas de tekst van uw titelwijziging aan."
+  },
+  "captcha_resolved": {
+    "message": "Captcha opgelost"
+  },
+  "replace_photos_downloading": {
+    "message": "Foto's downloaden van Dotb..."
+  },
+  "replace_photos_downloaded": {
+    "message": "Foto {CURRENT} van {TOTAL} gedownload"
+  },
+  "replace_photos_uploading": {
+    "message": "Foto's uploaden naar Vinted..."
+  },
+  "replace_photos_uploaded": {
+    "message": "Foto {CURRENT} van {TOTAL} geüpload"
+  },
+  "replace_photos_updating": {
+    "message": "Item bijwerken..."
+  },
+  "replace_photos_complete": {
+    "message": "Voltooid!"
+  },
+  "edit_pictures_deleting_saved": {
+    "message": "Opgeslagen foto's verwijderen ({CURRENT}/{TOTAL})..."
+  },
+  "edit_pictures_saving_vinted": {
+    "message": "Vinted-foto's opslaan ({CURRENT}/{TOTAL})..."
+  },
+  "edit_pictures_title": {
+    "message": "Foto's bewerken"
+  },
+  "edit_pictures_loading": {
+    "message": "Foto's laden..."
+  },
+  "edit_pictures_processing": {
+    "message": "Verwerken..."
+  },
+  "edit_pictures_item": {
+    "message": "Item"
+  },
+  "edit_pictures_saved_dotb": {
+    "message": "Opgeslagen Dotb-foto's"
+  },
+  "edit_pictures_used_when_reposting": {
+    "message": "Gebruikt bij opnieuw plaatsen"
+  },
+  "edit_pictures_delete_warning": {
+    "message": "Waarschuwing: Het verwijderen van opgeslagen foto's is permanent en kan niet ongedaan worden gemaakt."
+  },
+  "edit_pictures_vinted": {
+    "message": "Actieve Vinted-foto's"
+  },
+  "edit_pictures_no_vinted_photos": {
+    "message": "Geen Vinted-foto's"
+  },
+  "edit_pictures_dotb_to_vinted": {
+    "message": "Dotb naar Vinted uploaden"
+  },
+  "edit_pictures_vinted_to_dotb": {
+    "message": "Vinted naar Dotb uploaden"
+  },
+  "action_edit_saved_pictures": {
+    "message": "Opgeslagen foto's bewerken"
+  },
+  "support_how_to_update": {
+    "message": "Hoe bij te werken?"
+  },
+  "edit_pictures_downloading": {
+    "message": "Downloaden {CURRENT} van {TOTAL}..."
+  },
+  "edit_pictures_download_dotb": {
+    "message": "Dotb-afbeeldingen downloaden"
+  },
+  "file_size_error": {
+    "message": "Bestandsgrootte moet kleiner zijn dan {MB} MiB."
+  },
+  "operation_success": {
+    "message": "Bewerking geslaagd"
+  },
+  "item_pictures_updated": {
+    "message": "Foto's van artikel {TITLE} bijgewerkt"
+  },
+  "load_backup_refresh": {
+    "message": "Lijst vernieuwen"
+  },
+  "bulk_edit_title_hide": {
+    "message": "Bulksgewijs verbergen"
+  },
+  "bulk_edit_title_show": {
+    "message": "Bulksgewijs tonen"
+  },
+  "bulk_edit_description_hide": {
+    "message": "Dit verbergt {COUNT} advertenties."
+  },
+  "bulk_edit_description_show": {
+    "message": "Dit toont {COUNT} advertenties."
+  },
+  "bulk_edit_description_hiding": {
+    "message": "Verbergen..."
+  },
+  "bulk_edit_description_showing": {
+    "message": "Tonen..."
+  },
+  "settings_feedback_form_extra_message_placeholder": {
+    "message": "Hoi @username! 😊. Heel erg bedankt voor je aankoop! 😊 Ik heb je een 5-sterren beoordeling gegeven ⭐⭐⭐⭐⭐, en als je meer uit mijn kledingkast wilt kopen, zou ik je graag een kleine korting willen aanbieden! 🛍️"
+  },
+  "settings_feedback_form_extra_message_description": {
+    "message": "Optioneel extra bericht verzonden in het gesprek. @username wordt vervangen door de gebruikersnaam van de koper"
+  },
+  "tiered_by_price_advanced": {
+    "message": "Gelaagd per Prijsbereik Geavanceerd"
+  },
+  "tiered_advanced_global_settings": {
+    "message": "Geavanceerde Globale Instellingen voor Niveaus"
+  },
+  "tier": {
+    "message": "Niveau"
+  },
+  "counter_offers": {
+    "message": "Tegenvoorstellen"
+  },
+  "counter_1st_percentage": {
+    "message": "1e Tegenbod %"
+  },
+  "counter_2nd_percentage": {
+    "message": "2e Tegenbod %"
+  },
+  "counter_3rd_percentage": {
+    "message": "3e Tegenbod %"
+  },
+  "counter_4th_percentage": {
+    "message": "4e Tegenbod %"
+  },
+  "counter_nth_percentage": {
+    "message": "{NUMBER}e Tegenbod %"
+  },
+  "action_download_labels_merge": {
+    "message": "Voeg PDF-labels samen tot één bestand (max. 25 per bestand)"
+  },
+  "action_edit_price": {
+    "message": "Prijs bewerken"
+  },
+  "verification_complete_title": {
+    "message": "Verificatie voltooid"
+  },
+  "verification_complete_description": {
+    "message": "Verificatie geslaagd. Probeer opnieuw te dupliceren."
+  },
+  "verification_iframe_message": {
+    "message": "Verificatie bezig. Dit sluit automatisch over {SECONDS} seconden."
+  },
+  "action_repost_tab_photos_titles": {
+    "message": "Foto's & Titels"
+  },
+  "action_repost_tab_options_price": {
+    "message": "Opties en Prijsreductie"
+  },
+  "action_repost_photo_modifications": {
+    "message": "Fotowijzigingen"
+  },
+  "action_repost_backup_warning": {
+    "message": "Let op! Bij het herplaatsen vanuit een ander account moet je enkele bewerkingen aan de afbeeldingen maken. Bekijk deze"
+  },
+  "guide": {
+    "message": "gids"
+  },
+  "action_repost_photo_tooltip": {
+    "message": "De gekozen wijziging wordt toegepast op alle foto's van alle geselecteerde advertenties"
+  },
+  "no_modification_selected": {
+    "message": "Geen wijziging geselecteerd"
+  },
+  "action_repost_title_modifications": {
+    "message": "Titelwijzigingen"
+  },
+  "action_repost_item_history": {
+    "message": "Herplaatsingsgeschiedenis"
+  },
+  "action_repost_item_4_price_reduction": {
+    "message": "Prijsreductie"
+  },
+  "action_repost_item_reduce_price": {
+    "message": "Prijs verlagen"
+  },
+  "action_repost_item_publication_options": {
+    "message": "Publicatieopties"
+  },
+  "price_preview": {
+    "message": "Prijsvoorbeeld"
+  },
+  "action_previous": {
+    "message": "Vorige"
+  },
+  "action_next": {
+    "message": "Volgende"
+  },
+  "action_repost_item_2_options": {
+    "message": "Publicatieopties"
+  },
+  "no_modifications": {
+    "message": "Geen wijzigingen"
+  },
+  "reupload_warning_dotb": {
+    "message": "Dotb: Gebruik geen Vinted herplaatsing"
+  },
+  "reupload_warning_tooltip": {
+    "message": "Gebruik niet de Vinted-knop om een artikel opnieuw te uploaden. Plaats het in plaats daarvan opnieuw vanuit het verkochte artikel in de Dotb-kledingkast, anders verlies je de tracking."
+  },
+  "action_repost_warning_duplicate_check": {
+    "message": "Waarschuwing: Als je je oorspronkelijke actieve advertentie niet verwijdert voordat je deze opnieuw plaatst, zal Vinted de opnieuw geplaatste advertenties als duplicaten markeren, tenzij je een titelmodificator instelt en de foto's aanzienlijk wijzigt met de editor."
+  },
+  "action_price_table_last_change": {
+    "message": "Laatste wijziging"
+  },
+  "csv_shipping_fee": {
+    "message": "verzendkosten"
+  },
+  "csv_purchase_price": {
+    "message": "aankoopprijs"
+  },
+  "csv_offer_price": {
+    "message": "aanbiedingsprijs (zonder verzend-BTW)"
+  },
+  "csv_buyer_id": {
+    "message": "koper-ID"
+  },
+  "csv_buyer_login": {
+    "message": "koper-login"
+  },
+  "csv_items_titles": {
+    "message": "artikeltitels"
+  },
+  "csv_buyer_email": {
+    "message": "koper-e-mail"
+  },
+  "csv_buyer_name": {
+    "message": "kopernaam"
+  },
+  "csv_buyer_postal_code": {
+    "message": "postcode koper"
+  },
+  "csv_buyer_city": {
+    "message": "stad koper"
+  },
+  "csv_buyer_country": {
+    "message": "land koper"
+  },
+  "csv_buyer_line1": {
+    "message": "adres koper regel 1"
+  },
+  "csv_buyer_line2": {
+    "message": "adres koper regel 2"
+  },
+  "columns_buyer_city": {
+    "message": "Koper Stad"
+  },
+  "columns_buyer_country": {
+    "message": "Koper Land"
+  },
+  "columns_buyer_email": {
+    "message": "Koper E-mail"
+  },
+  "columns_buyer_id": {
+    "message": "Koper ID"
+  },
+  "columns_buyer_line1": {
+    "message": "Koper Adres Regel 1"
+  },
+  "columns_buyer_line2": {
+    "message": "Koper Adres Regel 2"
+  },
+  "columns_buyer_login": {
+    "message": "Koper Login"
+  },
+  "columns_buyer_name": {
+    "message": "Koper Naam"
+  },
+  "columns_buyer_postal_code": {
+    "message": "Koper Postcode"
+  },
+  "columns_items_titles": {
+    "message": "Artikeltitels"
+  },
+  "columns_offer_price": {
+    "message": "Prijs zonder Verzend-BTW"
+  },
+  "sort_offer_price": {
+    "message": "Sorteer op Aanbiedingsprijs"
+  },
+  "one_item_missing_purchase_price": {
+    "message": "Eén artikel mist de aankoopwaarde."
+  },
+  "columns_shipping_fee": {
+    "message": "Verzendkosten"
+  },
+  "sort_shipping_fee": {
+    "message": "Sorteer op Verzendkosten"
+  },
+  "action_load_transactions_completed_title": {
+    "message": "Transacties geladen"
+  },
+  "action_load_transactions_completed_description": {
+    "message": "{COUNT} transactie(s) succesvol geladen."
+  },
+  "action_load_transactions_loading": {
+    "message": "Transacties laden..."
+  },
+  "search_brands": {
+    "message": "Merken zoeken..."
+  },
+  "import_items_success": {
+    "message": "Succesvol {COUNT} artikelen geïmporteerd"
+  },
+  "import_items_error_sku": {
+    "message": "CSV R{LINE} SKU \"{SKU}\" {ERROR}"
+  },
+  "import_items_error_image_download": {
+    "message": "CSV R{LINE} Kan afbeeldingen niet downloaden: {URLS}"
+  },
+  "import_items_save_to_dotb": {
+    "message": "Opslaan in Dotb na import (schakelt SKU, herbevoorrading en andere Dotb-functies in)"
+  },
+  "delay_between_bulk_action": {
+    "message": "Vertraging tussen elke actie"
+  },
+  "delay_between_bulk_action_description": {
+    "message": "Er wordt een willekeurige vertraging gekozen tussen deze twee waarden voor elke publicatieactie."
+  },
+  "delay_between_repost": {
+    "message": "Vertraging tussen herplaatsingen"
+  },
+  "delay_between_repost_description": {
+    "message": "Er wordt een willekeurige vertraging gekozen tussen deze twee waarden voor elke herplaatsing."
+  },
+  "delay_between_import_action_description": {
+    "message": "Er wordt een willekeurige vertraging gekozen tussen deze twee waarden voor elke conceptcreatie."
+  },
+  "verification_open_new_tab": {
+    "message": "Openen in nieuw tabblad"
+  },
+  "rate_limited": {
+    "message": "Snelheidslimiet"
+  },
+  "rate_limit_exceeded": {
+    "message": "Maximale gesprekken bereikt (Vinted-limiet) - binnenkort opnieuw proberen"
+  },
+  "message_optional": {
+    "message": "Bericht (optioneel)"
+  },
+  "message_description_optional": {
+    "message": "Optioneel bericht verzonden naar gebruikers. Laat leeg om alleen een kortingsaanbieding te sturen. @username wordt vervangen door de gebruikersnaam."
+  },
+  "message_or_offer_will_be_sent": {
+    "message": "Dit bericht/aanbieding wordt verzonden op"
+  },
+  "tip_message_optional_with_discount": {
+    "message": "Tip: Je kunt het bericht leeg laten om alleen een kortingsaanbieding te sturen"
+  },
+  "either_message_or_discount_required": {
+    "message": "Een bericht of een kortingsaanbieding moet worden geconfigureerd"
+  },
+  "toast_mark_as_read_error": {
+    "message": "Kon gesprek niet als gelezen markeren. Probeer het later opnieuw."
+  },
+  "action_mark_as_read": {
+    "message": "Markeren als gelezen"
+  },
+  "toast_success": {
+    "message": "Succes"
+  },
+  "toast_mark_as_read_success": {
+    "message": "{COUNT} gesprek(ken) gemarkeerd als gelezen."
+  },
+  "bulk_edit_title_mark_as_read": {
+    "message": "Gesprekken markeren als gelezen?"
+  },
+  "bulk_edit_description_mark_as_read": {
+    "message": "Dit zal {COUNT} gesprek(ken) markeren als gelezen."
+  },
+  "bulk_edit_description_marking_as_read": {
+    "message": "Markeren als gelezen..."
+  },
+  "label_type_printable_label": {
+    "message": "Afdrukbaar Label"
+  },
+  "label_type_digital_label": {
+    "message": "Digitaal Label"
+  },
+  "drop_off_type_parcel_shop": {
+    "message": "Afhaalpunt"
+  },
+  "drop_off_type_locker": {
+    "message": "Kluisje"
+  },
+  "drop_off_type_social_point": {
+    "message": "Ophaalpunt"
+  },
+  "drop_off_type_post_office": {
+    "message": "Postkantoor"
+  },
+  "drop_off_type_mailbox": {
+    "message": "Brievenbus"
+  },
+  "drop_off_type_home": {
+    "message": "Thuis"
+  },
+  "drop_off_type_point": {
+    "message": "Afhaalpunt"
+  },
+  "sort_size": {
+    "message": "Sorteer op maat"
+  },
+  "search_sizes": {
+    "message": "Zoek maten..."
+  },
+  "item_status_boosted": {
+    "message": "geboost"
+  },
+  "item_refreshed": {
+    "message": "Artikel {TITLE} vernieuwd"
+  },
+  "operation_failed": {
+    "message": "Bewerking mislukt"
+  },
+  "item_refresh_failed": {
+    "message": "Artikel vernieuwen mislukt"
+  },
+  "item_saved": {
+    "message": "Artikel {TITLE} opgeslagen"
+  },
+  "item_save_failed": {
+    "message": "Artikel opslaan mislukt"
+  },
+  "link_copied": {
+    "message": "Link gekopieerd naar klembord"
+  },
+  "link_copy_failed": {
+    "message": "Link kopiëren mislukt"
+  },
+  "action_copy_link": {
+    "message": "Link kopiëren"
+  },
+  "items_refreshed": {
+    "message": "{COUNT} artikelen vernieuwd"
+  },
+  "items_saved": {
+    "message": "{COUNT} artikelen opgeslagen"
+  },
+  "alert_select_all_label_options": {
+    "message": "Selecteer alle vereiste opties voordat u downloadt."
+  },
+  "select_placeholder": {
+    "message": "Selecteren..."
+  },
+  "action_download_labels_carrier": {
+    "message": "Vervoerder"
+  },
+  "action_download": {
+    "message": "Downloaden"
+  },
+  "action_download_labels_crop_digital": {
+    "message": "Digitale labels bijsnijden (QR-code PDF)"
+  },
+  "action_download_progress_starting": {
+    "message": "Starten... ({TOORDER} te bestellen, {TODOWNLOAD} te downloaden)"
+  },
+  "action_download_progress_processing": {
+    "message": "Verwerken {CURRENT}/{TOTAL}..."
+  },
+  "action_download_progress_ordering": {
+    "message": "Label bestellen..."
+  },
+  "action_download_progress_ordered": {
+    "message": "Label besteld"
+  },
+  "action_download_progress_downloading": {
+    "message": "Downloaden..."
+  },
+  "action_download_progress_downloaded": {
+    "message": "Gedownload"
+  },
+  "action_download_progress_waiting": {
+    "message": "Wachten {DELAY}s..."
+  },
+  "action_download_progress_retry": {
+    "message": "Opnieuw proberen {ATTEMPT}/{MAX}..."
+  },
+  "action_download_progress_merging": {
+    "message": "{COUNT} PDFs samenvoegen..."
+  },
+  "action_download_progress_error": {
+    "message": "Fout: {ERROR}"
+  },
+  "action_download_progress_complete": {
+    "message": "Voltooid! {DOWNLOADED} gedownload, {FAILED} mislukt"
+  },
+  "columns_active_listing": {
+    "message": "Actieve advertentie"
+  },
+  "not_stocked": {
+    "message": "Niet op voorraad"
+  },
+  "filter_stock_status": {
+    "message": "Voorraadstatus"
+  },
+  "filter_all": {
+    "message": "Alle"
+  },
+  "filter_stocked": {
+    "message": "Op voorraad"
+  },
+  "filter_not_stocked": {
+    "message": "Niet op voorraad"
+  },
+  "status_success": {
+    "message": "Succes"
+  },
+  "status_error": {
+    "message": "Fout"
+  },
+  "status_skipped": {
+    "message": "Overgeslagen"
+  },
+  "status_pending": {
+    "message": "In afwachting"
+  },
+  "error_type_captcha": {
+    "message": "Captcha vereist"
+  },
+  "error_type_2fa": {
+    "message": "2FA-verificatie vereist"
+  },
+  "error_type_title": {
+    "message": "Titelprobleem"
+  },
+  "error_type_outdated": {
+    "message": "Verouderd artikel"
+  },
+  "error_type_not_saved": {
+    "message": "Artikel niet opgeslagen"
+  },
+  "error_type_generic": {
+    "message": "Fout"
+  },
+  "error_msg_captcha": {
+    "message": "Captcha-verificatie vereist"
+  },
+  "error_msg_2fa": {
+    "message": "Je account heeft 2FA-verificatie nodig. Maak een conceptartikel aan om dit te voltooien."
+  },
+  "error_msg_title_issue": {
+    "message": "Titelprobleem. Vinted staat bepaalde emoji's of herhaalde leestekens niet toe."
+  },
+  "error_msg_outdated_article": {
+    "message": "Het opgeslagen artikel is verouderd. Plaats het eerst opnieuw als concept en werk de benodigde velden bij."
+  },
+  "error_msg_not_saved": {
+    "message": "Je kunt alleen verkochte artikelen opnieuw plaatsen die vanuit Dotb zijn opgeslagen."
+  },
+  "error_msg_generic": {
+    "message": "Er is een onbekende fout opgetreden"
+  },
+  "create_draft_item": {
+    "message": "Conceptartikel aanmaken"
+  },
+  "affected_fields": {
+    "message": "Betreffende velden"
+  },
+  "no_restock_events": {
+    "message": "Nog geen herbevoorrading gebeurtenissen"
+  },
+  "restocker_settings_form_repost_settings_description_2": {
+    "message": "Elke aanpassing wordt één keer gebruikt. Als er geen aanpassingen meer zijn, wordt de eerste hergebruikt."
+  },
+  "image_editor_title": {
+    "message": "Afbeeldingseditor"
+  },
+  "sold_listing": {
+    "message": "Verkochte advertentie"
+  },
+  "restocked_listing": {
+    "message": "Opnieuw geplaatste advertentie"
+  },
+  "sort_brand": {
+    "message": "Sorteren op Merk"
+  },
+  "smart_agent_settings": {
+    "message": "AI-agent automatiseringsinstellingen"
+  },
+  "smart_agent": {
+    "message": "Slimme Agent"
+  },
+  "no_message": {
+    "message": "Geen bericht"
+  },
+  "defined_message": {
+    "message": "Gedefinieerd bericht"
+  },
+  "automation_smart_agent_title": {
+    "message": "Slimme Agent"
+  },
+  "automation_smart_agent_description": {
+    "message": "AI-gestuurde automatisering voor intelligente gespreksafhandeling"
+  },
+  "automation_action_taken": {
+    "message": "Actie uitgevoerd"
+  },
+  "automation_max_actions_reached": {
+    "message": "Maximum aantal acties bereikt voor gesprek"
+  },
+  "automation_ai_answer_sent": {
+    "message": "AI-antwoord verzonden"
+  },
+  "automation_ai_answers": {
+    "message": "AI-antwoorden"
+  },
+  "automation_accepted_offers": {
+    "message": "Geaccepteerd"
+  },
+  "action_taken": {
+    "message": "Actie uitgevoerd"
+  },
+  "max_actions_reached": {
+    "message": "Maximum aantal acties bereikt"
+  },
+  "no_credit_remaining": {
+    "message": "Geen tegoed meer"
+  },
+  "ai_answer_sent": {
+    "message": "AI-antwoord verzonden"
+  },
+  "ai_llm_error": {
+    "message": "AI-servicefout"
+  },
+  "ai_rate_limited": {
+    "message": "AI-snelheidslimiet bereikt"
+  },
+  "ai_internal_error": {
+    "message": "AI interne fout"
+  },
+  "captcha_detected": {
+    "message": "Captcha gedetecteerd"
+  },
+  "captcha_resolved_successfully": {
+    "message": "Captcha succesvol opgelost"
+  },
+  "no_ai_credit_remaining": {
+    "message": "Geen AI-tegoed meer."
+  },
+  "buy_credits": {
+    "message": "Koop tegoed"
+  },
+  "ai_service_temporarily_unavailable": {
+    "message": "AI-service tijdelijk niet beschikbaar"
+  },
+  "ai_rate_limited_try_later": {
+    "message": "AI-snelheidslimiet bereikt, probeert later opnieuw"
+  },
+  "ai_internal_error_occurred": {
+    "message": "AI interne fout opgetreden"
+  },
+  "timestamp": {
+    "message": "Tijdstempel"
+  },
+  "no_smart_agent_events_found": {
+    "message": "Geen gebeurtenissen gevonden."
+  },
+  "monday_short": {
+    "message": "M"
+  },
+  "tuesday_short": {
+    "message": "D"
+  },
+  "wednesday_short": {
+    "message": "W"
+  },
+  "thursday_short": {
+    "message": "D"
+  },
+  "friday_short": {
+    "message": "V"
+  },
+  "saturday_short": {
+    "message": "Z"
+  },
+  "sunday_short": {
+    "message": "Z"
+  },
+  "ai_agent_settings": {
+    "message": "AI-agent instellingen"
+  },
+  "enable_agent_automation": {
+    "message": "AI-agent automatisering inschakelen"
+  },
+  "enable_agent_automation_description": {
+    "message": "Sta de AI-agent toe om automatisch te reageren op kopers"
+  },
+  "tone_settings": {
+    "message": "Tooninstellingen"
+  },
+  "tone_professional": {
+    "message": "Professioneel"
+  },
+  "tone_casual": {
+    "message": "Informeel"
+  },
+  "tone_custom": {
+    "message": "Aangepast"
+  },
+  "tone_preset_description": {
+    "message": "Kies hoe de AI-agent communiceert met kopers"
+  },
+  "tone_custom_instructions": {
+    "message": "Aangepaste tooninstructies"
+  },
+  "tone_custom_instructions_placeholder": {
+    "message": ""
+  },
+  "tone_custom_instructions_description": {
+    "message": "Geef gedetailleerde instructies over de gewenste toon en stijl"
+  },
+  "behavior_settings": {
+    "message": "Gedragsinstellingen"
+  },
+  "behavior_mode": {
+    "message": "Reactiegedrag"
+  },
+  "behavior_strict": {
+    "message": "Strikt"
+  },
+  "behavior_safe": {
+    "message": "Veilig"
+  },
+  "behavior_balanced": {
+    "message": "Gebalanceerd"
+  },
+  "behavior_guess": {
+    "message": "Raden"
+  },
+  "behavior_mode_description": {
+    "message": "Bepaalt hoe de AI omgaat met onzekerheid wanneer informatie niet beschikbaar is"
+  },
+  "shipping_policy": {
+    "message": "Verzendbeleid"
+  },
+  "shipping_days": {
+    "message": "Verzenddagen"
+  },
+  "shipping_days_description": {
+    "message": "Selecteer de dagen waarop u doorgaans verzendt"
+  },
+  "same_day_shipping": {
+    "message": "Verzending dezelfde dag"
+  },
+  "same_day_shipping_description": {
+    "message": "Schakel in als u dezelfde dag kunt verzenden. De AI bevestigt alleen verzending dezelfde dag als het verzoek vroeg genoeg op de dag wordt gedaan."
+  },
+  "language_settings": {
+    "message": "Taalinstellingen"
+  },
+  "response_language": {
+    "message": "Antwoordtaal"
+  },
+  "loading": {
+    "message": "Laden..."
+  },
+  "select_language": {
+    "message": "Selecteer een taal"
+  },
+  "response_language_description": {
+    "message": "Kies de taal voor AI-gegenereerde antwoorden"
+  },
+  "product_type_settings": {
+    "message": "Producttype-instellingen"
+  },
+  "product_type": {
+    "message": "Producttype"
+  },
+  "product_type_clothing": {
+    "message": "Kleding"
+  },
+  "product_type_other": {
+    "message": "Anders"
+  },
+  "product_type_description": {
+    "message": "Selecteer het type producten dat u verkoopt voor geoptimaliseerde AI-antwoorden"
+  },
+  "clothing_measurements_location": {
+    "message": "Locatie van maten"
+  },
+  "measurements_in_description": {
+    "message": "In de beschrijving"
+  },
+  "measurements_last_photo": {
+    "message": "Laatste foto"
+  },
+  "measurements_both": {
+    "message": "Beide"
+  },
+  "measurements_not_provided": {
+    "message": "Niet verstrekt"
+  },
+  "clothing_measurements_location_description": {
+    "message": "Waar kopers de maten kunnen vinden in uw advertenties"
+  },
+  "clothing_has_wearing_photos": {
+    "message": "Draagfoto's opnemen"
+  },
+  "clothing_has_wearing_photos_description": {
+    "message": "Vink aan als uw advertenties model/draagfoto's bevatten"
+  },
+  "clothing_washing_policy": {
+    "message": "Was- en verzorgingsbeleid"
+  },
+  "clothing_washing_policy_placeholder": {
+    "message": "bijv. Alle artikelen gewassen en gestreken voor verzending"
+  },
+  "clothing_washing_policy_description": {
+    "message": "Beschrijf uw was- en verzorgingsbeleid voor kledingartikelen"
+  },
+  "product_type_other_details": {
+    "message": "Productdetails"
+  },
+  "product_type_other_details_placeholder": {
+    "message": "bijv. Handgemaakte sieraden, vintage elektronica, verzamelobjecten, enz."
+  },
+  "product_type_other_details_description": {
+    "message": "Beschrijf het type producten dat u verkoopt om de AI te helpen betere antwoorden te geven"
+  },
+  "additional_context": {
+    "message": "Extra context"
+  },
+  "additional_context_label": {
+    "message": "Extra informatie"
+  },
+  "additional_context_placeholder": {
+    "message": "bijv. Momenteel op vakantie tot 1 dec., alle artikelen uit rookvrij huis, enz."
+  },
+  "additional_context_description": {
+    "message": "Voeg eventuele extra informatie toe die u wilt dat de AI-agent weet"
+  },
+  "offer_settings": {
+    "message": "Biedingsinstellingen"
+  },
+  "enable_offer_settings": {
+    "message": "Biedingsautomatisering inschakelen"
+  },
+  "enable_offer_settings_description": {
+    "message": "Automatisch biedingen accepteren of tegenbieden op basis van uw instellingen"
+  },
+  "auto_accept_offers": {
+    "message": "Biedingen automatisch accepteren"
+  },
+  "enabled": {
+    "message": "Ingeschakeld"
+  },
+  "disabled": {
+    "message": "Uitgeschakeld"
+  },
+  "accept_offer_message": {
+    "message": "Biedingsacceptatiebericht"
+  },
+  "accept_offer_message_placeholder": {
+    "message": "Hallo @username! Bedankt voor je bod. Ik accepteer!"
+  },
+  "accept_offer_message_description": {
+    "message": "Dit bericht wordt verzonden wanneer een bod wordt geaccepteerd. @username wordt vervangen door de gebruikersnaam."
+  },
+  "auto_counter_offers": {
+    "message": "Automatische tegenbiedingen"
+  },
+  "smart_agent_ai_answer_limits": {
+    "message": "AI-antwoordlimieten"
+  },
+  "ai_answers_per": {
+    "message": "AI-antwoorden per"
+  },
+  "smart_agent_ai_answer_limits_description": {
+    "message": "Beperk het aantal AI-gegenereerde antwoorden dat naar elke gebruiker wordt gestuurd binnen een specifieke periode. Na het bereiken van de limiet, wacht tot de periode reset voordat u nieuwe AI-antwoorden naar dezelfde gebruiker stuurt."
+  },
+  "saving": {
+    "message": "Opslaan..."
+  },
+  "simple_offer_settings": {
+    "message": "Eenvoudige biedingsinstellingen"
+  },
+  "example": {
+    "message": "bijv.:"
+  },
+  "bundle_offer_accept_percentage_description": {
+    "message": "Accepteer automatisch biedingen met deze korting of minder voor bundels."
+  },
+  "tiered_offer_settings": {
+    "message": "Gelaagde biedingsinstellingen"
+  },
+  "counter_offer_steps": {
+    "message": "Tegenbod-stappen"
+  },
+  "counter_offer_steps_description": {
+    "message": "Definieer kortingsstappen voor tegenbiedingen. Elke stap is een absoluut percentage (0-100%)."
+  },
+  "add_step": {
+    "message": "Stap toevoegen"
+  },
+  "counter_offer_explanation": {
+    "message": "Tegenbiedingen onderhandelen progressief naar uw minimaal acceptabele korting. Voorbeeld met 20% minimale acceptatie en 2 tegenstappen bij 50% en 100%:"
+  },
+  "counter_offer_step_1": {
+    "message": "Koper stelt 30% korting voor (€7 voor artikel van €10) - overschrijdt uw 20% limiet"
+  },
+  "counter_offer_step_2": {
+    "message": "U biedt tegen op 50% van de stappen = 10% korting (€9)"
+  },
+  "counter_offer_step_3": {
+    "message": "Koper biedt tegen met 25% korting - nog steeds boven uw limiet"
+  },
+  "counter_offer_step_4": {
+    "message": "U stuurt eindbod op 100% van de stappen = 20% korting (€8)"
+  },
+  "final_offer": {
+    "message": "Eindbod"
+  },
+  "step_number": {
+    "message": "Stap {NUMBER}"
+  },
+  "final_offer_placeholder": {
+    "message": "Dit is mijn eindbod. Laat het me weten!"
+  },
+  "automation_blocked_title": {
+    "message": "Kan automatisering niet starten"
+  },
+  "automation_blocked_description": {
+    "message": "Stop alstublieft {AUTOMATION} voordat u Smart Offers start."
+  },
+  "automation_no_settings_smart_agent_description": {
+    "message": "Configureer alstublieft uw Smart Agent automatiseringsinstellingen voordat u start."
+  },
+  "automations_smart_agent_events": {
+    "message": "Smart Agent-gebeurtenissen"
+  },
+  "smart_agent_settings_saved_description": {
+    "message": "Uw Smart Agent automatiseringsinstellingen zijn succesvol opgeslagen."
+  },
+  "smart_agent_title": {
+    "message": "Slimme Agent"
+  },
+  "smart_agent_description": {
+    "message": "Configureer AI-gestuurde automatisering voor intelligente gespreksafhandeling"
+  },
+  "automation_settings": {
+    "message": "Automatiseringsinstellingen"
+  },
+  "delay_between_loops": {
+    "message": "Vertraging tussen lussen"
+  },
+  "smart_offers_info_title": {
+    "message": "Gebruik je Smart Agent?"
+  },
+  "smart_offers_info_description": {
+    "message": "Als je Smart Agent gebruikt, heb je Smart Offers niet nodig. Smart Agent regelt al het accepteren van aanbiedingen en tegenbiedingen."
+  },
+  "language_required": {
+    "message": "Taal is verplicht"
+  },
+  "no_automation_events": {
+    "message": "Nog geen gebeurtenissen. Start de automatisering om hier gebeurtenissen te zien."
+  },
+  "delay_between_loops_description": {
+    "message": "Wachttijd tussen het controleren op nieuwe gesprekken"
+  },
+  "automations_item_like_events": {
+    "message": "Item Like Gebeurtenissen"
+  },
+  "automations_smart_offers_events": {
+    "message": "Slimme Aanbiedingen Gebeurtenissen"
+  },
+  "bulk_edit_none": {
+    "message": "Geen"
+  },
+  "per_listing_settings": {
+    "message": "Per advertentie"
+  },
+  "smart_agent_no_items": {
+    "message": "Geen artikelen met bod-instellingen gevonden. Configureer bod-instellingen in je kledingkast om ze hier te zien."
+  },
+  "per_listing_offer_settings": {
+    "message": "Bod-instellingen per advertentie"
+  },
+  "per_listing_offer_settings_description": {
+    "message": "Bodacceptatiedrempels worden per artikel geconfigureerd in je kledingkast. De minimale biedprijs die op elk artikel is ingesteld, wordt gebruikt om te bepalen of een bod moet worden geaccepteerd en voor tegenbiedingen."
+  }
+}
